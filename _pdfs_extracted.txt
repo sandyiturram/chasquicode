@@ -1,0 +1,4433 @@
+
+
+===== uploads/Diagrama de Flujo.pdf =====
+
+
+
+-- 1 of 70 --
+
+2
+Reconocer y luego aplicar métodos representación de
+algoritmos.
+Desarrollar habilidades en programación imperativa: uso de
+variables, tipos de datos, operadores.
+Desarrollar competencias para identificar, y luego
+aplicar, estructuras de control, para aplicaciones de ingeniería.
+Aplicar técnicas de programación para manejo de entrada/salida
+de datos.
+Competencias a desarrollar
+
+-- 2 of 70 --
+
+Algoritmos
+
+-- 3 of 70 --
+
+4
+Secuencia ordenada de pasos, exentos de
+ambigüedad tal que, al llevarse a cabo con
+fidelidad, dará como resultado que se
+realice la tarea para la que se ha diseñado
+en un tiempo finitos.
+¿Qué es un algoritmo?
+
+-- 4 of 70 --
+
+5
+256
++ 128
+384
+¿Cómo resolvemos las operaciones
+aritméticas fundamentales?
+¿Qué es un algoritmo?
+
+-- 5 of 70 --
+
+6
+256
++ 128
+384
+1. Sumar 6 y 8 (6 + 8 = 14)
+2. Anotar 4 y arrastrar 1
+3. Sumar 5 y 2 ( 5 + 2 = 7)
+4. Sumar 7 y 1 (7 + 1 = 8)
+5. Anotar 8
+6. Sumar 2 y 1 (2 + 1 = 3)
+7. Anotar 3
+8. El resultado es 384
+¿Cómo resolvemos las operaciones
+aritméticas fundamentales?
+¿Qué es un algoritmo?
+
+-- 6 of 70 --
+
+7
+¿Qué requieren los algoritmos?
+ENTRADAS SALIDAS
+INSTRUCCIONES
+¿Qué es un algoritmo?
+ 
+TIPOS DE DATOS
+ESTRUCTURAS DE
+CONTROL
+
+-- 7 of 70 --
+
+8
+¿Cómo se relaciona con la programación?
+La programación implica la implementación
+de algoritmos destinados a solucionar
+problemas particulares.
+Un programa informático representa la
+materialización de un algoritmo.
+¿Qué es un algoritmo?
+
+-- 8 of 70 --
+
+9
+¿Programa informático? ¿Qué es eso?
+Secuencia de
+instrucciones
+CódigoDocumento de
+texto plano
+Palabras
+reservadas
+Lenguaje de
+programación
+¿Qué es un algoritmo?
+
+-- 9 of 70 --
+
+10
+La programación es el proceso de diseñar,
+codificar, depurar y mantener un código fuente de
+programas computacionales.
+El código fuente es escrito en un lenguaje de
+programación, que es un conjunto de instrucciones
+y reglas sintácticas y semánticas que utilizan los
+programadores para comunicar a las computadoras
+qué acciones deben realizar.
+¿Qué es un algoritmo?
+
+-- 10 of 70 --
+
+11
+Programación
+Imperativa
+Programación
+Declarativa
+Programación
+Funcional
+Programación
+Orientada a objeto
+Programación
+lógica
+Programación
+Procedural
+Enfoques de programación
+
+-- 11 of 70 --
+
+12
+Analizar el
+problema a resolver
+Determinar los
+pasos o acciones a
+seguir
+Identificar las
+entradas
+Identificar las
+salidas
+Ejecutar los pasos
+definidos
+Revisar los pasos
+definidos
+Resolver el
+problema
+Diseño de un algoritmo… es un algoritmo
+
+-- 12 of 70 --
+
+13
+Uso de aplicación de localización/ubicación para viajes
+¿Cómo llegar a un nuevo destino usando un mapa digital?
+Ejemplo
+
+-- 13 of 70 --
+
+14
+Uso de aplicación de localización/ubicación para viajes
+¿Cómo llegar a un nuevo destino usando un mapa digital?
+Objetivo:
+Llegar a un destino
+desconocido.
+Entrada:
+Ubicación
+actual y destino;
+mapa (o app).
+Proceso:
+Seleccionar la
+ruta, óptima
+según las
+necesidades.
+Proceso:
+Seguir paso a
+paso, la ruta
+seleccionada.
+Condición:
+Si se encuentra un
+obstáculo (como
+una carretera
+cerrada), buscar
+una ruta
+alternativa.
+Salida:
+Destino
+alcanzado.
+.
+Ejemplos
+
+-- 14 of 70 --
+
+Aspectos fundamentales de los algoritmos
+
+-- 15 of 70 --
+
+
+
+-- 16 of 70 --
+
+17
+Variables
+Una variable es un lugar en la memoria del computador
+donde se almacenan datos. Se puede visualizar como una
+“caja”
+Esta caja tiene un identificador, que se llama el nombre
+de la variable.
+Por ejemplo, un nombre válido puede ser:
+nombreEstudiante.
+nombreEstudiante
+Los nombres de las variables deben ser representativos de lo
+que se va a guardar en ellas.
+Además, deben comenzar con una letra o guión bajo. Puede
+contener letras, números o guiones bajos. Python diferencia entre
+mayúsculas y minúsculas. Además, NO se pueden utilizar palabras
+reservadas del lenguaje.
+Ejemplos:
+Correctos: temperatura peso nombre_mascota _velocidadMax
+Incorrectos: 23peso #nombre tiempo.12
+Diferentes: peso Peso PeSo PESO
+Ejemplos:
+Nombres representativos pueden ser edad, mensaje, peso,
+velocidad, etc.
+Nombres NO representativos pueden ser x, n, aa, t, etc.
+Definición
+
+-- 17 of 70 --
+
+
+
+-- 18 of 70 --
+
+19
+Tipos de datos
+Una variable puede guardar diferentes datos, según su tipo:
+Pueden ser números.
+edadEstudiante
+20 Por ejemplo, la figura muestra que la variable edadEstudiante
+tiene almacenado el valor 20 que es de tipo entero.
+temperatura
+38.8 Por ejemplo, la figura muestra que la variable temperatura tiene
+almacenado el valor 38.8, que es de tipo decimal. En
+computación, los decimales se denotan con punto (.), a diferencia
+de lo que conocemos en matemáticas (coma).
+Tipo de datos
+
+-- 19 of 70 --
+
+20
+Tipos de datos
+Una variable puede guardar diferentes datos, según su tipo:
+Pueden ser lógicos. Solo existen dos (VERDADERO o FALSO).
+astronauta
+FALSO Por ejemplo, la figura describe que la variable astronauta tiene
+almacenado el valor FALSO que es de tipo lógico (booleano).
+estudiante
+Por ejemplo, la figura describe que la variable estudiante tiene
+almacenado el valor VERDADERO que es de tipo lógico
+(booleano).
+Tipo de datos
+VERDADERO
+
+-- 20 of 70 --
+
+21
+Tipos de datos
+Una variable puede guardar diferentes datos, según su tipo:
+Pueden ser textos. Se debe tener especial cuidado con las
+comillas.
+ciudad
+“Quillota”
+Por ejemplo, la figura describe que la variable ciudad tiene
+almacenado el valor Quillota que es de tipo texto.
+Reconocemos el texto, pues está envuelto entre comillas.
+autor
+Por ejemplo, la figura describe que la variable autor tiene
+almacenado el valor Stephen King que es de tipo texto.
+Reconocemos el texto, pues está envuelto entre comillas.
+Tipo de datos
+“Stephen King”
+IMPORTANTE:
+Las comillas NO son parte
+del texto en la variable.
+
+-- 21 of 70 --
+
+Medio de representación – Diagrama de Flujo
+
+-- 22 of 70 --
+
+
+
+-- 23 of 70 --
+
+24
+Diagramas de flujo
+1) Símbolos de procesos
+Inicio / Fin
+Representa cualquier tipo de función de procesamiento, por ejemplo, ejecutar
+una operación definida o un grupo de operaciones que resultan en un cambio en
+el valor de una variable.
+Representa una función de tipo decisión que tiene una sola entrada, pero donde
+puede haber dos salidas alternativas, una y sólo una de las cuales puede
+activarse después de la evaluación de las condiciones definidas dentro del
+símbolo.
+Para la representación gráfica de un algoritmo, se puede utilizar un Diagrama de
+Flujo. Este tipo de diagramas está definido en la norma ISO 5807-1985 y se
+componen de tres grandes conjuntos de símbolos: 1) Símbolos de procesos, 2)
+Símbolos de datos y 3) Símbolos de línea.
+
+-- 24 of 70 --
+
+25
+Para la representación gráfica de un algoritmo, se puede utilizar un Diagrama de
+Flujo. Este tipo de diagramas está definido en la norma ISO 5807-1985 y se
+componen de tres grandes conjuntos de símbolos: 1) Símbolos de procesos, 2)
+Símbolos de datos y 3) Símbolos de línea.
+Diagramas de flujo
+Mostrar datos para que puedan ser leídos por humanos. El medio puede ser la
+pantalla, impresora, página web, etc.
+Sirve para especificar valor de variables. En general, se usa para especificar el valor
+de variables que son obtenidos a través de otras secciones del programa o a través
+de una entrada manual de datos, por ejemplo, vía teclado o formulario web.
+2) Símbolos de datos
+
+-- 25 of 70 --
+
+26
+Diagramas de flujo
+3) Símbolos de línea
+Una flecha sólida representa el flujo de datos.
+Una línea segmentada sirve para colocar un comentario en un símbolo para
+aclarar su funcionamiento.
+Para la representación gráfica de un algoritmo, se puede utilizar un Diagrama de
+Flujo. Este tipo de diagramas está definido en la norma ISO 5807-1985 y se
+componen de tres grandes conjuntos de símbolos: 1) Símbolos de procesos, 2)
+Símbolos de datos y 3) Símbolos de línea.
+
+-- 26 of 70 --
+
+27
+Diagramas de flujo
+Diseño de un diagrama de flujo
+1) Todo diagrama de
+flujo tiene un único
+inicio y un único fin.
+2) Si el algoritmo necesita una
+entrada de datos (por ejemplo, a
+través del teclado o de una
+interfaz web), se puede utilizar el
+símbolo
+Los datos se deben almacenar en variables. Sus
+nombres respectivos se colocan dentro del símbolo.
+Este símbolo indica que el algoritmo
+necesita que los valores de las
+variables masa, deltaRapidez e
+deltaTiempo sean ingresados por
+algún medio de entrada
+
+-- 27 of 70 --
+
+28
+Diagramas de flujo
+Diseño de un diagrama de flujo
+3) Para indicar un proceso,
+se debe utilizar el símbolo
+Otros ejemplos, como el cálculo de operaciones
+matemáticas, ya sea aritmética o lógica.
+Almacena o registra el número 23 en la
+variable edad. Más adelante, a esta
+instrucción le llamaremos asignación.
+El proceso resuelve la instrucción
+matemática y el resultado se almacena en
+la variable voltaje. En relación al caso
+anterior, acá la expresión matemática usa el
+contenido de la variable t, que debe estar
+definida previamente
+El texto La velocidad es: se almacena
+en la variable msg.
+
+-- 28 of 70 --
+
+29
+Diagramas de flujo
+Diseño de un diagrama de flujo
+4) Si se requiere una salida
+de datos se debe utilizar el
+símbolo
+Salida de datos es mostrar un mensaje o el
+contenido de una variable, o ambos.
+Este símbolo indica que el algoritmo va
+a mostrar el texto La Fuerza del
+objeto es:, seguido del contenido
+de la variable fuerzaMovil.
+Muestra un texto y el valor de
+una variable llamada
+variable.
+Muestra sólo un texto.
+Muestra sólo el
+contenido de la
+variable llamada
+variable.
+
+-- 29 of 70 --
+
+30
+Diagramas de flujo
+Diseño de un diagrama de flujo
+5) Para implementar decisiones, se
+utiliza el símbolo
+En una comparación lógica, se pueden
+comparar variables entre sí, variables con
+datos específicos, o variables con resultados
+de expresiones. Para esto, se utilizan los operadores
+de comparación.
+La comparación lógica es verdadera si
+la variable usuario es igual al texto
+admin.
+Dentro de él, se especifican las
+comparaciones lógicas necesarias
+para realizar la decisión.
+
+-- 30 of 70 --
+
+31
+Diagramas de flujo
+Diseño de un diagrama de flujo
+Ejemplo
+Una diagrama de flujo es la representación de
+una solución, estructurada como un
+algoritmo.
+Al conocer los símbolos, seremos capaces de
+proveer una solución, representada en
+diagrama de flujo.
+Un diagrama de flujo puede ser ruteado
+(recorrido), paso por paso, desde el inicio,
+hasta el fin.
+
+-- 31 of 70 --
+
+
+
+-- 32 of 70 --
+
+33
+CineUniverse, una empresa dedicada a la proyección de
+películas al público general, le ha solicitado a las y los
+estudiantes de la Facultad de Ingeniería de la
+Universidad de Valparaíso que desarrollen un algoritmo
+para calcular el valor que una persona debe pagar,
+según la cantidad de entradas que necesite.
+Para el evento, existen 2 categorías de entrada: entradas
+para menores de 18 años, a un valor de $2.000 y
+entradas para quienes tengan 18 años o más, a un valor
+de $5.000.
+Ejemplo
+
+-- 33 of 70 --
+
+34
+RESOLUCIÓN
+Ya vimos que lo importante es:
+• Dos (2) categorías de entradas
+• El valor de las entradas es fijo
+El algoritmo debe solicitar al usuario la cantidad de entradas
+por categoría y debe calcular el pago total.
+Un ejemplo:
+• Entrada (lo que se requiere para procesar):
+• Cantidad de entradas de menor a 18 años: 2
+• Cantidad de entradas de 18 años o más: 3
+• Salida (lo que se espera como resultado):
+• El pago total es: 19000
+Ejemplo
+
+-- 34 of 70 --
+
+35
+inicio
+El primer paso en cualquier diseño de algoritmos, es
+indicar cuál es el inicio.
+El elemento inicio define dónde y cómo comienza la
+ejecución del algoritmo, estableciendo un estado inicial
+desde el cual todas las acciones subsiguientes se
+desarrollarán de manera secuencial o a través de una
+lógica predefinida.
+Diseño de un diagrama de flujo
+
+-- 35 of 70 --
+
+36
+inicio
+“Ingresar cantidad de entradas
+de menores de edad:” Luego, el algoritmo necesita que el usuario ingrese la
+cantidad de entradas de menor de edad que se desean
+comprar. Por ello, le indicamos al usuario lo que se
+requiere para continuar.
+El símbolo de escritura permite interactuar con el
+usuario, entregando información de salida del
+algoritmo.
+Diseño de un diagrama de flujo
+
+-- 36 of 70 --
+
+37
+inicio
+“Ingresar cantidad de entradas
+de menores de edad:”
+cant_me
+Una vez indicada la información, el usuario ingresa el
+dato requerido. Este dato será parte fundamental del
+algoritmo, pues permitirá calcular el pago de entradas
+de mayor de edad, dependiendo del valor ingresado.
+El símbolo de lectura también permite interactuar con
+el usuario, recibiendo información de entrada para
+algoritmo.
+La variable cant_me almacenará el valor ingresado.
+Diseño de un diagrama de flujo
+
+-- 37 of 70 --
+
+38
+inicio
+“Ingresar cantidad de entradas
+de menores de edad:”
+cant_me
+“Ingresar cantidad de entradas
+de mayores de edad:”
+Del mismo modo que en el segundo paso, el algoritmo
+necesita que el usuario ingrese la cantidad de
+entradas de mayor de edad que se desean comprar.
+Por ello, le indicamos al usuario lo que se requiere
+para continuar.
+Nuevamente, el símbolo de escritura permite
+interactuar con el usuario, entregando información de
+salida del algoritmo.
+Diseño de un diagrama de flujo
+
+-- 38 of 70 --
+
+39
+inicio
+“Ingresar cantidad de entradas
+de menores de edad:”
+cant_me
+“Ingresar cantidad de entradas
+de mayores de edad:”
+cant_ma
+Una vez indicada la información, el usuario ingresa el
+dato requerido. Este dato será parte fundamental del
+algoritmo, pues permitirá calcular el pago de entradas
+de mayor de edad, dependiendo del valor ingresado.
+Nuevamente, el símbolo de lectura también permite
+interactuar con el usuario, recibiendo información de
+entrada para algoritmo.
+La variable cant_me almacenará el valor ingresado.
+Diseño de un diagrama de flujo
+
+-- 39 of 70 --
+
+40
+inicio
+“Ingresar cantidad de entradas
+de menores de edad:”
+cant_me
+“Ingresar cantidad de entradas
+de mayores de edad:”
+cant_ma
+pago_me = cant_me * 2000
+Para calcular el pago total, primero debemos calcular el
+pago de las entradas de menores de edad.
+El proceso se desarrolla como sigue:
+• Se multiplica cant_me por 2000. Recordar que la variable
+cant_me almacena el valor ingresado. Para la
+multiplicación, utilizamos el símbolo * (asterisco).
+• El resultado de la multiplicación se guarda (asigna) en
+pago_me.
+Diseño de un diagrama de flujo
+
+-- 40 of 70 --
+
+41
+inicio
+“Ingresar cantidad de entradas
+de menores de edad:”
+cant_me
+“Ingresar cantidad de entradas
+de mayores de edad:”
+cant_ma
+pago_me = cant_me * 2000
+pago_ma = cant_ma * 5000
+Ahora, debemos calcular el valor de pago de las
+entradas de mayores de edad.
+El proceso se desarrolla como sigue:
+• Se multiplica cant_ma por 5000. Recordar que la variable
+cant_ma almacena el valor ingresado. Para la
+multiplicación, utilizamos el símbolo * (asterisco).
+• El resultado de la multiplicación se guarda (asigna) en
+pago_ma.
+Diseño de un diagrama de flujo
+
+-- 41 of 70 --
+
+42
+inicio
+“Ingresar cantidad de entradas
+de menores de edad:”
+cant_me
+“Ingresar cantidad de entradas
+de mayores de edad:”
+cant_ma
+pago_me = cant_me * 2000
+pago_ma = cant_ma * 5000
+pago = pago_me + pago_ma
+El siguiente paso es calcular el pago final.
+El proceso se desarrolla como sigue:
+• Se suman los resultados almacenados en pago_me y
+pago_ma. Para la suma, utilizamos el símbolo + (adición).
+• El resultado de la suma se guarda (asigna) en la variable
+pago.
+Diseño de un diagrama de flujo
+
+-- 42 of 70 --
+
+43
+inicio
+“Ingresar cantidad de entradas
+de menores de edad:”
+cant_me
+“Ingresar cantidad de entradas
+de mayores de edad:”
+cant_ma
+pago_me = cant_me * 2000
+pago_ma = cant_ma * 5000
+pago = pago_me + pago_ma
+“El pago total es:”, pago
+Para finalizar el procedimiento de pago, se debe
+entregar el resultado calculado.
+Recurrimos al símbolo de escritura, para mostrar el
+resultado final.
+Diseño de un diagrama de flujo
+
+-- 43 of 70 --
+
+44
+inicio
+“Ingresar cantidad de entradas
+de menores de edad:”
+cant_me
+“Ingresar cantidad de entradas
+de mayores de edad:”
+cant_ma
+pago_me = cant_me * 2000
+pago_ma = cant_ma * 5000
+pago = pago_me + pago_ma
+fin
+“El pago total es:”, pago
+Para término del algoritmo, cerramos con el símbolo
+de finalización.
+El elemento de finalización señala la conclusión de la
+ejecución del algoritmo y asegura que todas las
+acciones han sido completadas y los objetivos
+alcanzados.
+Este punto final indica que se ha llegado a una
+solución.
+Diseño de un diagrama de flujo
+
+-- 44 of 70 --
+
+45
+LibroFest, una cadena de librerías con gran presencia en la comunidad,
+ha solicitado a las y los estudiantes de la Facultad de Ingeniería de la
+Universidad de Valparaíso que desarrollen un algoritmo para gestionar el
+sistema de descuentos en la venta de libros.
+Se debe considerar que hay tres tipos de descuentos: uno para
+estudiantes, con un 15% de descuento sobre el precio de lista, otra para
+docentes, con un descuento de 20%, y otro para miembros del club de
+lectura, con un 25% de descuento. Para competir con las empresas
+digitales, la librería vende todos sus libros al mismo valor, equivalente a
+5000.
+El algoritmo debe calcular y mostrar el precio final, después de aplicar
+los descuentos correspondientes.
+Ejercicios
+
+-- 45 of 70 --
+
+46
+Ejercicios
+La empresa HealthyLife produce pulseras inteligentes que, entre otras
+funcionalidades, pueden contar los pasos de una persona a lo largo del
+día. Para fomentar la actividad física, desean incorporar una
+característica que permita a los usuarios conocer la distancia que han
+caminado en kilómetros, dado que la pulsera solo mide la distancia en
+pasos. Se conoce que, en promedio, un paso equivale a 80 centímetros.
+El usuario debe ingresar el número de pasos y el algoritmo debe
+mostrar la cantidad de kilómetros caminados.
+La empresa solicita a las y los estudiantes de la Facultad de Ingeniería
+de la Universidad de Valparaíso que desarrollen un algoritmo que provea
+la información requerida.
+
+-- 46 of 70 --
+
+47
+Ejercicios
+ParkFast, una empresa de estacionamientos, desea implementar un
+sistema simplificado para calcular el costo de estacionamiento de sus
+clientes. El sistema debe calcular el monto a pagar por el cliente,
+basándose en la hora y minuto de entrada y la hora y minuto de salida
+del estacionamiento, con un costo fijo de 15 pesos por minuto.
+La empresa solicita a las y los estudiantes de la Facultad de Ingeniería
+de la Universidad de Valparaíso, que desarrollen el algoeitmo que permita
+realizar el cobro del estacionamiento. Asuma que la entrada y salida
+ocurren dentro del mismo día.
+
+-- 47 of 70 --
+
+Python básico
+
+-- 48 of 70 --
+
+
+
+-- 49 of 70 --
+
+50
+Python
+En esta asignatura se aprenderá a utilizar un lenguaje de
+programación llamada Python.
+Python es uno de los lenguajes más populares del
+mundo; de hecho, según algunas métricas, podría
+ser el lenguaje de programación más popular del
+mundo.
+Índice TIOBE Marzo 2025
+Además, tiene una gran cantidad de
+funcionalidades ya desarrolladas (bibliotecas)
+que lo hacen útil para una amplia gama de
+problemas en computación científica, ciencia de
+datos, desarrollo web y mucho más.
+Bibliotecas
+Son colecciones de código preescrito creadas por otros
+programadores para resolver problemas comunes o
+proporcionar funcionalidad adicional.
+En lugar de empezar desde cero y escribir todo uno mismo,
+se pueden usar estas bibliotecas para ahorrar tiempo y
+esfuerzo.
+
+-- 50 of 70 --
+
+51
+Python
+Los lenguajes humanos, como el inglés o el español, se pueden utilizar para hablar de
+muchas ideas complejas. Sin embargo, los lenguajes de programación sólo sirven para una
+cosa: dar instrucciones a una computadora para resolver un problema. Para escribir
+instrucciones en un lenguaje de programación (programa), es necesario conocer sus reglas.
+Estas reglas son su sintaxis y su semántica.
+Reglas
+Un lenguaje para computadores
+Sintaxis
+Semántica
+Incluye gramática, ortografía, puntuación
+Incluye que lo se escribe tenga sentido, lógica e intención.
+Programas son texto
+Cuando se escribe un programa en Python, simplemente se está escribiendo un texto. Ese texto debe ser un texto válido para Python y
+cumplir con todas sus reglas de sintaxis. Pero eso significa que no es muy diferente de una receta que se podría escribir en un lenguaje
+humano.
+
+-- 51 of 70 --
+
+52
+Python
+Un lenguaje para computadores
+EJEMPLOS: Sintaxis y Semántica
+El ladrar puede. AmiGabLe es !Perro¡
+Esta oración no está en español gramaticalmente correcto, por lo que la rechazamos. De
+manera similar, en Python, usamos símbolos, espacios y palabras de maneras muy
+precisas. Si se usan incorrectamente, se obtendrá un "error de sintaxis". Es común cometer
+errores de sintaxis a medida que se aprende a programar.
+El azul avanzar rabia auto con.
+Aunque la oración que se muestra aquí sigue reglas gramaticales, no tiene ningún sentido.
+Esta es la idea de la semántica: las reglas relacionadas con el significado. Es muy fácil
+escribir oraciones perfectamente válidas en Python que, en el mejor de los casos, no logran
+nada y, en el peor, dañan las cosas. Se debe pensar críticamente al programar para
+reconocer cuándo se ha escrito instrucciones que no tienen sentido.
+
+-- 52 of 70 --
+
+53
+Python
+Ambiente de desarrollo
+En esta asignatura, se utilizará un entorno de programación que simplifica la escritura de
+programas y le permite ejecutarlos con un sólo click. Por lo general, cuando ejecuta un
+programa, se verá algún resultado visual, pero este no siempre será el caso.
+Un entorno de programación es una herramienta de software que ayuda a crear programas.
+Tiene tres partes: un editor, un intérprete y una consola. El editor es donde se escribe el
+código. El intérprete es lo que ejecuta su código. La consola es donde ve lo que hace su
+código.
+En esta asignatura, se utilizará Visual Studio Code (VSC) como ambiente de desarrollo.
+
+-- 53 of 70 --
+
+54
+Python
+Palabras reservadas
+Python, al igual que otros lenguajes de programación, posee palabras reservadas. Estas
+palabras son el vocabulario básico del lenguaje.
+import class pass yield from as print
+input def return and or not if elif
+else for while continue break in try
+except finally raise del is assert lambda
+global exec with
+Muchas de estas palabras serán estudiadas en esta asignatura.
+
+-- 54 of 70 --
+
+55
+Python
+Utilizando un programa
+Una vez que un programa está escrito según las reglas del lenguaje Python, el programa
+puede ejecutarse. Esto significa que el computador leerá el texto del programa línea por
+línea y realizará cada paso. Esto es como seguir los pasos de una receta o instrucciones; al
+igual que un humano, la computadora realizará cada paso uno a la vez.
+Vocabulario
+Cuando se quiere utilizar un programa, se dice que el programa está "ejecutado". También un programa
+terminará por sí solo, o se tendrá que detener en forma manual. En este caso, se dice que hay que “matar”
+un programa.
+Ejecutar: Realizar cada paso de un programa línea por línea
+Matar: Detener un programa
+
+-- 55 of 70 --
+
+
+
+-- 56 of 70 --
+
+57
+Variables
+Variables
+Recordemos que:
+Una variable es un lugar en la memoria del computador donde se almacenan datos. Se puede
+visualizar como una “caja”
+Esta caja tiene un identificador, que se llama el nombre de la variable.
+Ejemplos:
+Correctos: temperatura peso nombre_mascota _velocidadMax
+Incorrectos: 23peso #nombre tiempo.12
+Diferentes: peso Peso PeSo PESO
+Además, deben comenzar con una letra o guión bajo. Puede
+contener letras, números o guiones bajos. Python diferencia entre
+mayúsculas y minúsculas. Además, NO se pueden utilizar palabras
+reservadas del lenguaje.
+Los nombres de las variables deben ser representativos de lo que se va a guardar en ellas.
+Por ejemplo, un nombre válido puede ser: nombreEstudiante.
+
+-- 57 of 70 --
+
+58
+Tipos de datos
+Tipos de datos
+Recordemos que:
+Un tipo de dato define el conjunto de valores que una variable puede almacenar y las
+operaciones que se pueden realizar sobre esos valores.
+edadEstudiante
+20
+temperatura
+38.8
+astronauta
+FALSO
+ciudad
+“Quillota”
+respuesta
+
+-- 58 of 70 --
+
+59
+Tipos de datos
+Tipos de datos
+Recordemos que:
+Un tipo de dato define el conjunto de valores que una variable puede almacenar y las
+operaciones que se pueden realizar sobre esos valores.
+edadEstudiante
+20
+temperatura
+38.8
+astronauta
+FALSO
+ciudad
+“Quillota”
+respuesta
+¿Y si no hay un valor
+en la variable?
+
+-- 59 of 70 --
+
+60
+Variables
+Fase de declaración de la variable
+Primero de crea sólo “la caja” que almacenará el dato.
+Proceso de creación
+ciudad
+ciudad: str
+Código Python
+El código mostrado "avisa" que la variable ciudad es de tipo str (string o texto). Más adelante, se verá que
+algunas declaraciones no son necesarias. Por por ahora, su uso será obligatorio.
+
+-- 60 of 70 --
+
+61
+Variables
+Fase de asignación
+Luego, se le asigna un valor a la variable creada.
+Proceso de creación
+ciudad
+ciudad : str
+ciudad = "Quillota"
+Código Python
+El código asigna el texto (o str) “Quillota” a la variable ciudad.
+"Quillota"
+ciudad
+“Quillota”
+
+-- 61 of 70 --
+
+62
+Variables
+Asignar valor
+Ciudad : str
+ciudad = "Quillota"
+Código Python
+ciudad
+“Quillota”
+“Quillota”
+Dato a
+almacenar
+Símbolo de
+asignación
+Nombre de la
+variable
+Tipo de
+datos
+
+-- 62 of 70 --
+
+63
+Variables
+Entendiendo qué son los valores
+Es fácil asignar valores a variables. Sin embargo, es muy difícil comprender inmediatamente
+lo que significan esos valores. Depende de la persona que programa, comunicar el
+significado de los valores. Por ejemplo, el valor 10 podría usarse para representar:
+Es importante entender que los valores
+por sí solos no tienen significado.
+• la edad de una persona.
+• la edad de un perro.
+• la cantidad de micros que han pasado sin
+detenerse por un paradero.
+Ejercicio:
+¿Qué representa específicamente el valor 24?
+o La cantidad de galletas que quedan.
+o No hay forma de saberlo sin más información.
+o La cantidad de horas que tiene un día.
+Debido a lo anterior, las variables deben
+tener nombres significativos.
+
+-- 63 of 70 --
+
+64
+Asignaciones
+Esquema general
+variable
+= Expresión
+Una asignación consiste en una instrucción que contiene el símbolo =.
+Este símbolo divide la instrucción en dos lados. El lado derecho tiene una expresión y el
+lado izquierdo, una variable que almacena el resultado de dicha expresión
+texto = "esta es una oración"
+Ejemplos:
+x = 10
+y = x + 30
+x = 30
+x = x * 2
+En programación, existen
+distintos tipos de expresiones:
+Expresiones
+Aritméticas
+Expresiones
+Relacionales
+Expresiones
+Lógicas
+
+-- 64 of 70 --
+
+
+
+-- 65 of 70 --
+
+66
+Expresiones
+Una Expresión Aritmética es una combinación de números, operadores
+aritméticos y, a veces, variables que se evalúan para producir un resultado
+numérico. Estas expresiones utilizan operadores aritméticos básicos como:
+Operador
+aritmético Operación
++ Adición
+- Sustracción
+* Multiplicación
+/ División
+// División entera
+** Potencia
+% Módulo
+El operador % retorna el resto de una división entera.
+total = (5 + 3) * 2
+Ejemplo:
+En este caso, la expresión (5 + 3) * 2 se evalúa
+primero sumando 5 y 3, y luego multiplicando el
+resultado por 2, dando como resultado 16. Este
+último valor se almacena en la variable total.
+Expresiones aritméticas
+Prioridad de los operadores:
+Operadores dentro de paréntesis
+Potencias
+Multiplicación, División y Módulo
+Adición y Sustracción
+De izquierda a derecha
+
+-- 66 of 70 --
+
+67
+Expresiones
+Una Expresión Relacional es una combinación de valores, variables y operadores
+relacionales que se evalúan para determinar una relación entre ellos. Estas expresiones
+devuelven un valor booleano (True o False). Operador
+relacional Operación
+== Verifica si dos valores son
+iguales.
+!= Verifica si dos valores son
+diferentes.
+> Verifica si el valor de la
+izquierda es mayor que el de
+la derecha.
+< Verifica si el valor de la
+izquierda es menor que el de
+la derecha.
+>= Verifica si el valor de la
+izquierda es mayor o igual
+que el de la derecha.
+<= Verifica si el valor de la
+izquierda es menor o igual
+que el de la derecha.
+a = 5
+b = 3
+resultado = a > b
+Ejemplo:
+En este caso, la expresión a > b se evalúa y devuelve True
+porque 5 es mayor que 3. Por lo tanto, la variable resultado
+contiene el valor booleano True.
+Expresiones relacionales
+Prioridad de los operadores:
+Siempre de izquierda a derecha
+
+-- 67 of 70 --
+
+68
+Expresiones
+Una Expresión Lógica es una combinación de valores booleanos, variables y operadores
+lógicos que se evalúan para producir un resultado booleano (true o false).
+Operador
+lógico Operación
+not Invierte el valor de verdad de
+la expresión (devuelve True si
+es falsa, y viceversa).
+and Devuelve True si ambas
+expresiones son verdaderas.
+or Devuelve True si al menos
+una de las expresiones es
+verdadera.
+a = True
+b = False
+resultado = a and b
+Ejemplo:
+En este caso, a and b se evalúa como False porque sólo una
+de las dos variables es verdadera. Por lo tanto, la variable
+resultado contiene el valor booleano False.
+Expresiones lógicas
+Prioridad de los operadores:
+not
+and
+or
+
+-- 68 of 70 --
+
+69
+Resolver para N = 2
+15 + 59 * 75 / 9 < 2 ** 3 ** 2 and (15 + 59) * 75 % N == 1
+Ejercicio de reglas de precedencia
+
+-- 69 of 70 --
+
+70
+Resolver para N = 2
+15 + 59 * 75 / 9 < 2 ** 3 ** 2 and (15 + 59) * 75 % N == 1
+15 + 59 * 75 / 9 < 2 ** 3 ** 2 and 74 * 75 % N == 1
+15 + 59 * 75 / 9 < 2 ** 9 and 74 * 75 % N == 1
+15 + 59 * 75 / 9 < 512 and 74 * 75 % N == 1
+15 + 4425 / 9 < 512 and 74 * 75 % N == 1
+15 + 491 < 512 and 74 * 75 % N == 1
+15 + 491 < 512 and 5550 % N == 1
+15 + 491 < 512 and 5550 % 2 == 1
+15 + 491 < 512 and 0 == 1
+506 < 512 and 0 == 1
+True and 0 == 1
+True and False
+False
+Ejercicio de reglas de precedencia
+
+-- 70 of 70 --
+
+
+
+===== uploads/Diagrama a Codigo.pdf =====
+
+Python básico
+
+-- 1 of 66 --
+
+
+
+-- 2 of 66 --
+
+3
+Python
+En esta asignatura se aprenderá a utilizar un lenguaje de
+programación llamada Python.
+Python es uno de los lenguajes más populares del
+mundo; de hecho, según algunas métricas, podría
+ser el lenguaje de programación más popular del
+mundo.
+Índice TIOBE Marzo 2025
+Además, tiene una gran cantidad de
+funcionalidades ya desarrolladas (bibliotecas)
+que lo hacen útil para una amplia gama de
+problemas en computación científica, ciencia de
+datos, desarrollo web y mucho más.
+Bibliotecas
+Son colecciones de código preescrito creadas por otros
+programadores para resolver problemas comunes o
+proporcionar funcionalidad adicional.
+En lugar de empezar desde cero y escribir todo uno mismo,
+se pueden usar estas bibliotecas para ahorrar tiempo y
+esfuerzo.
+
+-- 3 of 66 --
+
+4
+Python
+Los lenguajes humanos, como el inglés o el español, se pueden utilizar para hablar de
+muchas ideas complejas. Sin embargo, los lenguajes de programación sólo sirven para una
+cosa: dar instrucciones a una computadora para resolver un problema. Para escribir
+instrucciones en un lenguaje de programación (programa), es necesario conocer sus reglas.
+Estas reglas son su sintaxis y su semántica.
+Reglas
+Un lenguaje para computadores
+Sintaxis
+Semántica
+Incluye gramática, ortografía, puntuación
+Incluye que lo se escribe tenga sentido, lógica e intención.
+Programas son texto
+Cuando se escribe un programa en Python, simplemente se está escribiendo un texto. Ese texto debe ser un texto válido para Python y
+cumplir con todas sus reglas de sintaxis. Pero eso significa que no es muy diferente de una receta que se podría escribir en un lenguaje
+humano.
+
+-- 4 of 66 --
+
+5
+Python
+Un lenguaje para computadores
+EJEMPLOS: Sintaxis y Semántica
+El ladrar puede. AmiGabLe es !Perro¡
+Esta oración no está en español gramaticalmente correcto, por lo que la rechazamos. De
+manera similar, en Python, usamos símbolos, espacios y palabras de maneras muy
+precisas. Si se usan incorrectamente, se obtendrá un "error de sintaxis". Es común cometer
+errores de sintaxis a medida que se aprende a programar.
+El azul avanzar rabia auto con.
+Aunque la oración que se muestra aquí sigue reglas gramaticales, no tiene ningún sentido.
+Esta es la idea de la semántica: las reglas relacionadas con el significado. Es muy fácil
+escribir oraciones perfectamente válidas en Python que, en el mejor de los casos, no logran
+nada y, en el peor, dañan las cosas. Se debe pensar críticamente al programar para
+reconocer cuándo se ha escrito instrucciones que no tienen sentido.
+
+-- 5 of 66 --
+
+6
+Python
+Ambiente de desarrollo
+En esta asignatura, se utilizará un entorno de programación que simplifica la escritura de
+programas y le permite ejecutarlos con un sólo click. Por lo general, cuando ejecuta un
+programa, se verá algún resultado visual, pero este no siempre será el caso.
+Un entorno de programación es una herramienta de software que ayuda a crear programas.
+Tiene tres partes: un editor, un intérprete y una consola. El editor es donde se escribe el
+código. El intérprete es lo que ejecuta su código. La consola es donde ve lo que hace su
+código.
+En esta asignatura, se utilizará Visual Studio Code (VSC) como ambiente de desarrollo.
+
+-- 6 of 66 --
+
+7
+Python
+Palabras reservadas
+Python, al igual que otros lenguajes de programación, posee palabras reservadas. Estas
+palabras son el vocabulario básico del lenguaje.
+import class pass yield from as print
+input def return and or not if elif
+else for while continue break in try
+except finally raise del is assert lambda
+global exec with
+Muchas de estas palabras serán estudiadas en esta asignatura.
+
+-- 7 of 66 --
+
+8
+Python
+Utilizando un programa
+Una vez que un programa está escrito según las reglas del lenguaje Python, el programa
+puede ejecutarse. Esto significa que el computador leerá el texto del programa línea por
+línea y realizará cada paso. Esto es como seguir los pasos de una receta o instrucciones; al
+igual que un humano, la computadora realizará cada paso uno a la vez.
+Vocabulario
+Cuando se quiere utilizar un programa, se dice que el programa está "ejecutado". También un programa
+terminará por sí solo, o se tendrá que detener en forma manual. En este caso, se dice que hay que “matar”
+un programa.
+Ejecutar: Realizar cada paso de un programa línea por línea
+Matar: Detener un programa
+
+-- 8 of 66 --
+
+9
+Python
+Interacción básica
+En Python, para mostrar mensajes, se utiliza la función print(). Por ejemplo, el código:
+print("Este es un mensaje de prueba")
+mostrará en la consola el texto Este es una mensaje de prueba (sin las comillas).
+Mostrar mensajes
+Ingresar datos
+En Python, para ingresar datos, se utiliza la función input(). Por ejemplo, el código:
+colorFavorito = input("¿Cuál es tu color favorito?")
+print("Tu color favorito es", colorFavorito) Más adelante, se explicará
+en detalle el funcionamiento
+de este ejemplo.
+mostrará en la consola el texto ¿Cuál es tu color favorito? (sin las comillas) y quedará a la
+espera que se ingrese una respuesta. Luego, muestra el texto ingresado.
+
+-- 9 of 66 --
+
+
+
+-- 10 of 66 --
+
+11
+Mostrando valores
+Una vez que se han introducido datos en el computador, se debe hacer algo con esos
+valores. Una acción muy sencilla es mostrarlos.
+Cuando se escriben valores directamente en el código, se llaman "valores literales", en
+lugar de recibirlos desde variables. Los valores se escriben literalmente en el código. A
+veces, también se llama "codificar un valor de forma rígida". Los valores codificados de
+forma rígida son útiles para desarrollar programas simples. Sin embargo, no son muy
+interesantes por sí solos.
+Valores literales
+print(74)
+print(45.89)
+print("Programación es fácil")
+74
+45.89
+Programación es fácil
+Código Python Salida
+
+-- 11 of 66 --
+
+12
+Mostrando valores
+Para mostrar el contenido de una variable,
+se debe utilizar su nombre. Por ejemplo:
+Variables
+edad = 24
+print(edad)
+24
+Código Python Salida
+Para que la salida sea
+explicativa, se puede acompañar
+por un texto (string). Por ejemplo:
+edad = 24
+print("La edad es:", edad)
+La edad es: 24
+Código Python Salida
+Además, Python utiliza la expresión f"" para referirse a un f-string (formatted string literal). Los f-
+strings permiten incluir expresiones dentro de las llaves {} que se evalúan cuando el programa de
+ejecuta. Por ejemplo:
+edad = 24
+print(f"La edad es: {edad}")
+La edad es: 24
+Código Python Salida
+
+-- 12 of 66 --
+
+Entrada de datos
+
+-- 13 of 66 --
+
+14
+Entrada de datos
+La función input() permite la interacción directa entre el usuario y el programa. Permite al
+programa recibir datos de entrada proporcionados por el usuario en tiempo de ejecución (cuando
+el programa se está ejecutando).
+Todo lo que input() recibe se procesa como
+un string (cadena de caracteres). Esto es
+independiente si el usuario introduce números,
+texto u otro tipo de datos.
+Cuando se necesita asignar la entrada a una
+variable de tipo entera o de punto flotante, es
+necesario utilizar las funciones de conversión de
+tipos de datos int() o float().
+edad = int(input("Ingresa tu edad: "))
+edadLimite = edad * 3
+print(f"El triple de tu edad es {edadLimite}")
+Función input()
+Ejemplo:
+
+-- 14 of 66 --
+
+15
+Entrada de datos
+edad = int(input("Ingresa tu edad: "))
+Función input()
+La función input retorna SIEMPRE un texto.
+Esto es, SIEMPRE retorna un string.
+Si se ingresa, por ejemplo, 24, Python lo
+interpresa como un texto:
+edad = int("24")
+Finalmente, Python convierte el string "24" al
+entero 24.
+edad = 24
+La función int transforma el texto (str) a
+entero (int)
+
+-- 15 of 66 --
+
+16
+Entrada de datos
+temp = float(input("Ingresa la temperatura: "))
+Función input()
+La función input retorna SIEMPRE un texto.
+Esto es, SIEMPRE retorna un string.
+Si se ingresa, por ejemplo, 19.8, Python lo
+interpresa como un texto:
+temp = int("19.8")
+Finalmente, Python convierte el string ”19.8" al
+decimal 19.8.
+temp = 19.8
+La función float transforma el texto (str) a
+decimal o también llamado flotante (float)
+Recordar que: en computación, el decimal se
+expresa con punto (.) y no con coma.
+
+-- 16 of 66 --
+
+Ejemplo de implementación
+
+-- 17 of 66 --
+
+18
+Entrada de datos
+Ejemplo
+print("Ingrese el valor de x")
+x = float(input())
+print("Ingrese los valores de m y c:")
+m = float(input())
+c = float(input())
+y = m*x + c
+print(f"El resultado es: {y}")
+Evaluación de la función lineal: y = mx +c
+
+-- 18 of 66 --
+
+19
+Entrada de datos
+Ejemplo
+Evaluación de la función lineal: y = mx +c
+print("Ingrese el valor de x")
+x = float(input())
+print("Ingrese los valores de m y c:")
+m = float(input())
+c = float(input())
+y = m*x + c
+print(f"El resultado es: {y}")
+
+-- 19 of 66 --
+
+20
+Entrada de datos
+Ejemplo
+Evaluación de la función lineal: y = mx +c
+print("Ingrese el valor de x")
+x = float(input())
+print("Ingrese los valores de m y c:")
+m = float(input())
+c = float(input())
+y = m*x + c
+print(f"El resultado es: {y}")
+
+-- 20 of 66 --
+
+21
+Entrada de datos
+Ejemplo
+Evaluación de la función lineal: y = mx +c
+print("Ingrese el valor de x")
+x = float(input())
+print("Ingrese los valores de m y c:")
+m = float(input())
+c = float(input())
+y = m*x + c
+print(f"El resultado es: {y}")
+
+-- 21 of 66 --
+
+22
+Entrada de datos
+Ejemplo
+Evaluación de la función lineal: y = mx +c
+print("Ingrese el valor de x")
+x = float(input())
+print("Ingrese los valores de m y c:")
+m = float(input())
+c = float(input())
+y = m*x + c
+print(f"El resultado es: {y}")
+
+-- 22 of 66 --
+
+23
+Entrada de datos
+Ejemplo
+Evaluación de la función lineal: y = mx +c
+print("Ingrese el valor de x")
+x = float(input())
+print("Ingrese los valores de m y c:")
+m = float(input())
+c = float(input())
+y = m*x + c
+print(f"El resultado es: {y}")
+
+-- 23 of 66 --
+
+24
+Entrada de datos
+Ejemplo
+Evaluación de la función lineal: y = mx +c
+print("Ingrese el valor de x")
+x = float(input())
+print("Ingrese los valores de m y c:")
+m = float(input())
+c = float(input())
+y = m*x + c
+print(f"El resultado es: {y}")
+
+-- 24 of 66 --
+
+Estructuras selectivas simples (if - then)
+
+-- 25 of 66 --
+
+26
+Estructuras selectivas simples
+Estructura IF-THEN
+Permite que un bloque de instrucciones (puede ser sólo
+una) sea ejecutado si y sólo si una expresión lógica es
+verdadera. Si la expresión lógica es falsa se salta ese
+bloque de instrucciones y se ejecuta la primera sentencia
+ejecutable que está fuera de la estructura.
+Diagrama de flujo
+Estructura IF-THEN
+
+-- 26 of 66 --
+
+27
+Estructuras selectivas simples
+Estructura IF-THEN
+Se debe recordar que según la norma ISO 5807:1985 no hay reglas sobre la
+posición de la rama “Sí” y “No” en el símbolo de decisión.
+a) b)
+Los diagramas de flujo a) y b) son equivalentes y válidos.
+
+-- 27 of 66 --
+
+28
+Estructuras selectivas simples
+Sintaxis estructura IF-THEN en Python
+if condición:
+instruccion1
+instrucción2
+...
+instruccionN
+#...resto del programa
+
+-- 28 of 66 --
+
+29
+Estructuras selectivas simples
+Sintaxis estructura IF-THEN en Python
+if condición:
+instruccion1
+instrucción2
+...
+instruccionN
+#...resto del programa
+
+-- 29 of 66 --
+
+30
+Estructuras selectivas simples
+Sintaxis estructura IF-THEN en Python
+if condición:
+instruccion1
+instrucción2
+...
+instruccionN
+#...resto del programa
+
+-- 30 of 66 --
+
+31
+Estructuras selectivas simples
+Sintaxis estructura IF-THEN en Python
+if condición:
+instruccion1
+instrucción2
+...
+instruccionN
+#...resto del programa
+
+-- 31 of 66 --
+
+32
+Estructuras selectivas simples
+Sintaxis estructura IF-THEN en Python
+if condición:
+instruccion1
+instrucción2
+...
+instruccionN
+#...resto del programa
+El bloque de instrucciones DEBE estar
+indentado.
+
+-- 32 of 66 --
+
+33
+Estructuras selectivas simples
+Sintaxis estructura IF-THEN en Python
+if condición:
+instruccion1
+instrucción2
+...
+instruccionN
+#...resto del programa
+
+-- 33 of 66 --
+
+34
+Estructuras selectivas simples
+Las expresiones lógicas hacen una pregunta a través de operadores de
+comparación y generan dos resultados: verdadero o falso que se utiliza para
+controlar el flujo del programa.
+El resultado verdadero indica que el flujo sigue por la rama “Sí”. El resultado
+lógico falso indica que el flujo sigue por la rama “No”.
+Los operadores de comparación tienen en cuenta las variables, pero no las
+cambian.
+RECUERDE: Use 4 espacios o 1 tabulador para las
+instrucciones bajo la condición (indentación) [1].
+[1] https://peps.python.org/pep-0008/#indentation
+
+-- 34 of 66 --
+
+35
+print("Ingrese un número")
+x = int(input())
+if (x < 20):
+print("Es menor que 20")
+if (x < 10):
+print("Es menor que 10")
+Estructuras selectivas simples
+EjemploDiagrama
+de flujo
+Implementación en Python
+
+-- 35 of 66 --
+
+36
+print("Ingrese un número")
+x = int(input())
+if (x < 20):
+print("Es menor que 20")
+if (x < 10):
+print("Es menor que 10")
+Estructuras selectivas simples
+EjemploDiagrama
+de flujo
+Implementación en Python
+
+-- 36 of 66 --
+
+37
+Estructuras selectivas simples
+EjemploDiagrama
+de flujo
+Implementación en Python
+Indentación
+Luego de la estructura de control, usar
+4 espacios o, en forma opcional, un
+tabulador [1]
+[1] https://peps.python.org/pep-0008/#indentation
+print("Ingrese un número")
+x = int(input())
+if (x < 20):
+print("Es menor que 20")
+if (x < 10):
+print("Es menor que 10")
+
+-- 37 of 66 --
+
+38
+Ejemplos de implementaciones en Python
+if x == 5 :
+print("Igual a 5")
+if x > 4 :
+print("Mayor a 4")
+if x >= 5 :
+print("Mayor o igual a 5")
+if x < 6 :
+print("Menor a 6")
+if x <= 5 :
+print("Menor o igual a 5")
+if x != 6 :
+print("Diferente a 6")
+
+-- 38 of 66 --
+
+39
+Indentación
+Aumentar la indentación después de las instrucciones if, elif, else, while,
+for... (después de : ).
+Mantener la indentación para indicar la amplitud del bloque (aquellas líneas que
+se verán afectadas por if, elif, else, while, for, ...).
+Reducir la indentación para volver al nivel de las líneas de las instrucciones
+previas, indicando así el final del bloque.
+Pyhton ignorará las líneas en blanco, pues no afectan a la indentación.
+Respecto a la indentación, los comentarios en las líneas se ignoran.
+
+-- 39 of 66 --
+
+40
+x = int(input("Ingrese un número"))
+if x < 20:
+print("Es menor que 20")
+if x < 10:
+print("También es menor que 10”)
+Ejemplo 2Diagrama
+de flujo
+Implementación en Python
+
+-- 40 of 66 --
+
+41
+x = int(input("Ingrese un número"))
+if x < 20:
+print("Es menor que 20")
+if x < 10:
+print("También es menor que 10”)
+Ejemplo 2Diagrama
+de flujo
+Implementación en Python3
+El programa tiene dos grandes secciones:
+1) Ingreso de datos
+2) Instrucciones que se deben realizar si el número ingreso
+cumple con la condición dada (que sea menor que 20)
+2
+1
+1
+2
+
+-- 41 of 66 --
+
+42
+x = int(input("Ingrese un número"))
+if x < 20:
+print("Es menor que 20")
+if x < 10:
+print("También es menor que 10”)
+Ejemplo 2Diagrama
+de flujo
+Implementación en Python3
+La rama verdadera de la condición x < 20 está compuesta por
+las instrucciones print() y un condicional nuevo (x < 10).
+
+-- 42 of 66 --
+
+43
+x = int(input("Ingrese un número"))
+if x < 20:
+print("Es menor que 20")
+if x < 10:
+print("También es menor que 10”)
+Ejemplo 2Diagrama
+de flujo
+Implementación en Python3
+
+-- 43 of 66 --
+
+44
+x = int(input("Ingrese un número"))
+if x < 20:
+print("Es menor que 20")
+if x < 10:
+print("También es menor que 10”)
+Ejemplo 2Diagrama
+de flujo
+Implementación en Python3
+
+-- 44 of 66 --
+
+Estructuras selectivas dobles (if - then - else)
+
+-- 45 of 66 --
+
+46
+Estructuras selectivas dobles
+Estructura IF-THEN-ELSE
+Permite que un bloque de instrucciones (puede ser sólo una) sea ejecutado si
+y sólo si la condiciób lógica es verdadera. Si la condición lógica es falsa se
+salta ese bloque de instrucciones y se ejecuta un segundo bloque de
+instrucciones.
+Diagrama de flujo Estructura
+IF-THEN-ELSE
+
+-- 46 of 66 --
+
+47
+Estructuras selectivas dobles
+Estructura IF-THEN-ELSE
+Situaciones donde se requiere que se ejecuten ciertas
+instrucciones cuando si una expresión lógica es verdadera
+y otra otras instrucciones distintas si la expresión es falsa.
+Es como una bifurcación en el flujo: se puede
+elegir una u otra dirección, pero no ambas.
+Uso
+
+-- 47 of 66 --
+
+48
+Estructuras selectivas dobles
+Estructura IF-THEN-ELSE
+Se debe recordar que según la norma ISO 5807:1985 no hay reglas sobre la
+posición de la rama “Sí” y “No” en el símbolo de decisión.
+a) b)
+Los diagramas de flujo a), b) y c) son
+equivalentes y válidos.
+c)
+
+-- 48 of 66 --
+
+49
+Estructuras selectivas dobles
+Sintaxis estructura IF-THEN-ELSE en
+Python
+if condición:
+instrucción1
+...
+instrucciónN
+else:
+instrucción1
+...
+instrucciónN
+#...resto del programa
+
+-- 49 of 66 --
+
+50
+Estructuras selectivas dobles
+Sintaxis estructura IF-THEN-ELSE en
+Python
+if condición:
+instrucción1
+...
+instrucciónN
+else:
+instrucción1
+...
+instrucciónN
+#...resto del programa
+
+-- 50 of 66 --
+
+51
+Estructuras selectivas dobles
+Sintaxis estructura IF-THEN-ELSE en
+Python
+if condición:
+instrucción1
+...
+instrucciónN
+else:
+instrucción1
+...
+instrucciónN
+#...resto del programa
+
+-- 51 of 66 --
+
+52
+Estructuras selectivas dobles
+Sintaxis estructura IF-THEN-ELSE en
+Python
+if condición:
+instrucción1
+...
+instrucciónN
+else:
+instrucción1
+...
+instrucciónN
+#...resto del programa
+El bloque de instrucciones DEBE estar
+indentado.
+
+-- 52 of 66 --
+
+53
+Estructuras selectivas dobles
+Sintaxis estructura IF-THEN-ELSE en
+Python
+if condición:
+instrucción1
+...
+instrucciónN
+else:
+instrucción1
+...
+instrucciónN
+#...resto del programa
+
+-- 53 of 66 --
+
+54
+Estructuras selectivas dobles
+Sintaxis estructura IF-THEN-ELSE en
+Python
+if condición:
+instrucción1
+...
+instrucciónN
+else:
+instrucción1
+...
+instrucciónN
+#...resto del programa
+El bloque de instrucciones DEBE estar
+indentado.
+
+-- 54 of 66 --
+
+55
+Estructuras selectivas dobles
+Sintaxis estructura IF-THEN-ELSE en
+Python
+if condición:
+instrucción1
+...
+instrucciónN
+else:
+instrucción1
+...
+instrucciónN
+#...resto del programa
+
+-- 55 of 66 --
+
+56
+numero = int(input("Ingrese un número:"))
+if numero > 2:
+print("El número es mayor que 2")
+else:
+print("El número es menor o igual que 2")
+Estructuras selectivas dobles
+Implementación en Python
+Ejemplo 1
+Estructura IF-THEN-ELSE
+
+-- 56 of 66 --
+
+57
+numero = int(input("Ingrese un número:"))
+if numero > 2:
+print("El número es mayor que 2")
+else:
+print("El número es menor o igual que 2")
+Estructuras selectivas dobles
+Implementación en Python
+Ejemplo 1
+Estructura IF-THEN-ELSE
+
+-- 57 of 66 --
+
+58
+numero = int(input("Ingrese un número:"))
+if numero > 2:
+print("El número es mayor que 2")
+else:
+print("El número es menor o igual que 2")
+Estructuras selectivas dobles
+Implementación en Python
+Ejemplo 1
+Estructura IF-THEN-ELSE
+
+-- 58 of 66 --
+
+59
+numero = int(input("Ingrese un número:"))
+if numero > 2:
+print("El número es mayor que 2")
+else:
+print("El número es menor o igual que 2")
+Estructuras selectivas dobles
+Implementación en Python
+Ejemplo 1
+Estructura IF-THEN-ELSE
+
+-- 59 of 66 --
+
+60
+numero = int(input("Ingrese un número:"))
+if numero > 2:
+print("El número es mayor que 2")
+else:
+print("El número es menor o igual que 2")
+Estructuras selectivas dobles
+Implementación en Python
+Ejemplo 1
+Estructura IF-THEN-ELSE
+
+-- 60 of 66 --
+
+Estructuras selectivas multidireccional (if, then, else-if, else)
+
+-- 61 of 66 --
+
+62
+print("Ingrese un número")
+x = int(input())
+if x < 2:
+print("Pequeño")
+else:
+if x < 10:
+print("Mediano")
+else:
+print("Grande")
+print("Ingrese un número")
+x = int(input())
+if x < 2:
+print("Pequeño")
+elif x < 10:
+print("Mediano")
+else:
+print("Grande")
+Selectivas multidireccional
+Implementación versión A Implementación versión B
+Ejemplo
+
+-- 62 of 66 --
+
+Ejercicios
+
+-- 63 of 66 --
+
+64
+Ejercicios
+Desarrolle el diagrama de flujo de un algoritmo que le pida al usuario un número entero y
+muestre si es par o impar. Luego, escriba el programa en Python.
+Desarrolle el diagrama de flujo de un algoritmo que le pida al usuario ingresar un día de la
+semana (número) e imprima una glosa (lunes, martes, miércoles, …, domingo). Si el día
+ingresado no corresponde, el programa debe imprimir un mensaje de error. Luego, escriba
+el programa en Python.
+Para tributar un determinado impuesto se debe ser mayor de 18 años y tener ingresos
+iguales o superiores a 1 millón mensual. Desarrolle el diagrama de flujo de un algoritmo
+que le pregunte al usuario su edad y su ingreso mensual, y luego muestre si el usuario
+tiene que tributar o no. Luego, escriba el programa en Python.
+1
+2
+3
+
+-- 64 of 66 --
+
+65
+Ejercicios
+Desarrolle el diagrama de flujo que le pida al usuario su renta anual y muestre el impuesto
+que le corresponde. Luego, escriba el programa en Python.
+4
+Considere la siguiente información:
+Los tramos impositivos para la declaración de la renta son los siguientes:
+I. Menos de 500 mil, el impuesto es de 5%.
+II. Entre 500 mill y 1 millón, el impuesto es de 15%.
+III. Entre 1 millón y 1 millón 500 mil, el impuesto es de 20%
+IV. Entre 1 millón 500 mil y 2 millones 500 mil, el impuesto es de 30%
+V. Más de 2 millones 500 mil, el impuesto es de 45%.
+
+-- 65 of 66 --
+
+66
+Ejercicios
+Un año es bisiesto si es múltiplo de 4, exceptuando los múltiplos de 100, que sólo son
+bisiestos cuando son múltiplos además de 400. Por ejemplo, el año 1400 no fue bisiesto,
+pero el año 2016 sí lo fue. El año 2024 si es bisiesto, al igual que no lo será el 2100. Sin
+embargo, el 2040, si será bisiesto.
+5
+a) Desarrolle el diagrama de flujo del algoritmo que solicite un año e indique
+si fue, es o será bisiesto, o lo contrario (no fue, no es o no será).
+b) Escriba el programa en Python.
+Ingrese el año: 2018
+El año 2018 NO fue bisiesto
+Ingrese el año: 2016
+El año 2016 SI fue bisiesto
+Ingrese el año: 1400
+El año 1400 NO fue bisiesto
+Ingrese el año: 2024
+El año 2024 SI es bisiesto
+Ingrese el año: 2100
+El año 2100 NO será bisiesto
+Ingrese el año: 2048
+El año 2048 SI será bisiesto
+Algunas posibles salidas:
+
+-- 66 of 66 --
+
+
+
+===== uploads/Guia 1 - Ejercicios Estructuras Selectivas.pdf =====
+
+IBT 114 - Principios de Computación y Programación
+Ejercicios - Estructuras Selectivas
+Ejercicio 1: Acceso a centro deportivo
+En un centro deportivo, los usuarios pueden ingresar presentando su cédula de identidad. Solo pueden
+acceder al recinto personas mayores de 14 años. Además, si la persona es mayor de edad (18 años o
+más), debe pagar una entrada de $5000. Si es menor de edad (entre 14 y 17 años inclusive), paga $3000.
+Aquellos que no cumplan con el requisito de edad mínima no pueden ingresar.
+Esquema de solución (complete el código necesario y elimine pass):
+edad = int(input("Ingrese la edad: "))
+if edad >= 14:
+print("Acceso permitido")
+if edad >= 18:
+pass # indicar valor entrada adulto
+else:
+pass # indicar valor entrada menor de edad
+else:
+pass # indicar que no puede ingresar
+Ejercicio 2: Evaluación de signos vitales
+Durante los meses de otoño e invierno, el Ministerio de Salud refuerza las campañas de prevención ante
+enfermedades respiratorias. Como parte del protocolo de ingreso a espacios cerrados, se requiere un control
+de signos vitales a todas las personas.
+Se han definido dos parámetros que deben ser verificados:
+• Temperatura corporal: es adecuada cuando está entre 36.1 °C y 37.2 °C.
+• Frecuencia respiratoria: es adecuada cuando está entre 12 y 20 respiraciones por minuto.
+Si ambos parámetros están dentro del rango normal, se autoriza el ingreso. Si alguno falla, se debe indicar la
+recomendación correspondiente.
+Esquema de solución (complete el código necesario y elimine pass):
+t = float(input("Ingrese temperatura corporal (C): "))
+if 36.1 <= t <= 37.2:
+f = int(input("Ingrese frecuencia respiratoria (resp/min): "))
+if 12 <= f <= 20:
+pass # indicar que el ingreso está autorizado
+else:
+pass # indicar que la frecuencia está fuera del rango
+else:
+pass # indicar que la temperatura está fuera del rango
+Ejercicio 3: Evaluación de condiciones ambientales en faena minera
+subterránea
+
+-- 1 of 2 --
+
+En una faena minera subterránea, el personal debe pasar por una evaluación ambiental antes de ingresar.
+Los tres factores críticos para autorizar el ingreso son:
+1. Concentración de monóxido de carbono (CO): Debe ser igual o inferior a 25 ppm.
+2. Nivel de oxígeno (On): Debe estar entre 19.5 % y 23.5 %.
+3. Temperatura ambiental: Debe estar por debajo de los 30 °C.
+Si los tres parámetros son seguros, se permite el ingreso. Si alguno no lo es, se debe denegar el ingreso e
+indicar el motivo.
+Ejercicio 4: Cálculo de tarifa por descarga de carga en un muelle artesanal
+En la costa central de Chile, un muelle artesanal comunitario regula la descarga de productos del mar. Cada
+vez que un barco llega con carga, debe pagar una tarifa de uso del muelle. Se ha establecido el siguiente
+sistema de tarifas:
+• La tarifa base es de $200 por kilo de carga descargada.
+• Si el peso total es exactamente múltiplo de 100, se aplica un descuento de $1000.
+• El sistema solo acepta cargas entre 100 y 3000 kilogramos.
+Ejercicio 5: Cálculo de masa de una sustancia y evaluación de seguridad
+En el laboratorio de CieNat, los estudiantes trabajan con sustancias sólidas para comprender cómo se
+relacionan densidad, volumen y masa. Se calcula la masa con la fórmula:
+masa = densidad × volumen
+Si la masa supera los 500 gramos, la sustancia no puede ser manipulada directamente. Solo se aceptan
+valores dentro de los rangos permitidos:
+• Densidad: entre 0.1 g/cm³ y 20 g/cm³
+• Volumen: entre 10 cm³ y 500 cm³
+
+-- 2 of 2 --
+
+
+
+===== uploads/04 - Mientras.pdf =====
+
+Unidad 2: Estructuras repetitivas
+
+-- 1 of 64 --
+
+2
+Estructuras repetitivas
+
+-- 2 of 64 --
+
+3
+Estructuras repetitivas
+
+-- 3 of 64 --
+
+4
+Estructuras repetitivas
+
+-- 4 of 64 --
+
+Unidad 2: Estructuras repetitivas WHILE
+
+-- 5 of 64 --
+
+6
+Estructuras repetitivas While
+En general, los bucles tienen variables de control que cambian cada vez que se recorre el bloque de
+repetición. A menudo esas variables de control recorren una secuencia de números.
+1)Se evalúa la expresión lógica.
+2)Si es verdadera se ejecutan las operaciones que se
+indican por la rama “Sí”. Estas operaciones se
+denominan “Cuerpo del bucle WHILE” o “Bloque de
+repetición”. Finalmente, una línea al final del bloque de
+repetición la conecta con la parte superior de la
+estructura repetitiva.
+3)En caso de que sea falsa, continúa por la rama “No” y
+sale de la estructura repetitiva para continuar con la
+ejecución del resto de las instrucciones del algoritmo.
+4)En caso de que la expresión sea siempre verdadera, se
+trata de un bucle repetitivo infinito.
+Diagrama de flujo While
+Debido a que los bucles MIENTRAS continúan hasta que la expresión lógica sea falsa, se denominan
+“Bucles indefinidos”
+Algoritmo estructura WHILE
+
+-- 6 of 64 --
+
+7
+Estructuras repetitivas While
+Se debe recordar que según la norma ISO 5807:1985 no hay reglas sobre la posición de la rama “Sí” y
+“No” en el símbolo de decisión.
+b) c)
+Los diagramas de flujo a), b) y c) son equivalentes y válidos.
+RECOMENDADO
+a)
+
+-- 7 of 64 --
+
+8
+Estructuras repetitivas While
+Ejemplo 1
+
+-- 8 of 64 --
+
+9
+Estructuras repetitivas While
+Ejemplo 1 1) Inicialmente, la
+variable n se le asigna el
+valor 5.
+Salida:
+
+-- 9 of 64 --
+
+10
+Estructuras repetitivas While
+Ejemplo 1
+2) La condición que se está evaluando
+es Verdadera, por lo que el flujo toma
+la dirección de la rama “Sí”.
+Salida:	1) Inicialmente, la
+variable n se le asigna el
+valor 5.
+n = 5
+
+-- 10 of 64 --
+
+11
+Estructuras repetitivas While
+Ejemplo 1
+3) Muestra en pantalla el
+string “n= ” seguido del
+contenido de la variable n:
+n= 5
+Salida:
+n = 5
+
+-- 11 of 64 --
+
+12
+Estructuras repetitivas While
+Ejemplo 1
+4) Resta 1 al contenido de la variable n y este valor se lo
+asigna nuevamente a la misma variable.
+Ahora n <- 4
+n= 5
+Salida:
+n = 4
+
+-- 12 of 64 --
+
+13
+Estructuras repetitivas While
+Ejemplo 1
+5) Luego, el flujo del programa retorna justo antes de la
+decisión.
+n= 5
+Salida:
+n = 4
+
+-- 13 of 64 --
+
+14
+Estructuras repetitivas While
+Ejemplo 1
+6) Debido a que el valor de n es 4,
+la condición que se está
+evaluando es Verdadera, por lo
+que el flujo toma la dirección de la
+rama “Sí”.
+n= 5
+Salida:
+n = 4
+
+-- 14 of 64 --
+
+15
+Estructuras repetitivas While
+Ejemplo 1
+7) Muestra en pantalla el
+string “n= ” seguido del
+contenido de la variable n:
+8) Resta 1 al contenido de la variable n y este valor se lo
+asigna nuevamente a la misma variable.
+Ahora n <- 3
+n= 5
+n= 4
+Salida:
+n = 4
+n = 3
+
+-- 15 of 64 --
+
+16
+Estructuras repetitivas While
+Ejemplo 1
+9) Luego, el flujo del programa retorna justo antes de la
+decisión.
+n= 5
+n= 4
+Salida:
+n = 3
+
+-- 16 of 64 --
+
+17
+Estructuras repetitivas While
+Ejemplo 1
+10) Debido a que el valor de n es 3,
+la condición que se está evaluando
+es Verdadera, por lo que el flujo
+toma de nuevo la dirección de la
+rama “Sí”.
+n= 5
+n= 4
+Salida:
+n = 3
+
+-- 17 of 64 --
+
+18
+Estructuras repetitivas While
+Ejemplo 1
+n= 5
+n= 4
+n= 3
+Salida:
+11) Muestra en pantalla el
+string “n= ” seguido del
+contenido de la variable n:
+12) Resta 1 al contenido de la variable n y este valor se lo
+asigna nuevamente a la misma variable.
+Ahora n <- 2
+n = 3
+n = 2
+
+-- 18 of 64 --
+
+19
+Estructuras repetitivas While
+Ejemplo 1
+n= 5
+n= 4
+n= 3
+Salida:
+13) Luego, el flujo del programa retorna justo antes de la
+decisión.
+n = 2
+
+-- 19 of 64 --
+
+20
+Estructuras repetitivas While
+Ejemplo 1
+14) Debido a que el valor de n es
+2, la condición que se está
+evaluando es Verdadera, por lo
+que el flujo toma de nuevo la
+dirección de la rama “Sí”.
+n= 5
+n= 4
+n= 3
+Salida:
+n = 2
+
+-- 20 of 64 --
+
+21
+Estructuras repetitivas While
+Ejemplo 1
+n= 5
+n= 4
+n= 3
+n= 2
+Salida:
+15) Muestra en pantalla el
+string “n= ” seguido del
+contenido de la variable n:
+16) Resta 1 al contenido de la variable n y este valor se lo
+asigna nuevamente a la misma variable.
+Ahora n <- 1
+n = 2
+n = 1
+
+-- 21 of 64 --
+
+22
+Estructuras repetitivas While
+Ejemplo 1
+n= 5
+n= 4
+n= 3
+n= 2
+Salida:
+17) Luego, el flujo del programa retorna justo antes de la
+decisión.
+n = 1
+
+-- 22 of 64 --
+
+23
+Estructuras repetitivas While
+Ejemplo 1
+18) Debido a que el valor de n es
+1, la condición que se está
+evaluando es Verdadera, por lo
+que el flujo toma de nuevo la
+dirección de la rama “Sí”.
+n= 5
+n= 4
+n= 3
+n= 2
+Salida:
+n = 1
+
+-- 23 of 64 --
+
+24
+Estructuras repetitivas While
+Ejemplo 1
+n= 5
+n= 4
+n= 3
+n= 2
+n= 1
+Salida:
+19) Muestra en pantalla el
+string “n= ” seguido del
+contenido de la variable n:
+20) Resta 1 al contenido de la variable n y este valor se lo
+asigna nuevamente a la misma variable.
+Ahora n <- 0
+n = 1
+n = 0
+
+-- 24 of 64 --
+
+25
+Estructuras repetitivas While
+Ejemplo 1
+n= 5
+n= 4
+n= 3
+n= 2
+n= 1
+Salida:
+21) Luego, el flujo del programa retorna justo antes de la
+decisión.
+n = 0
+
+-- 25 of 64 --
+
+26
+Estructuras repetitivas While
+Ejemplo 1
+22) Debido a que el contenido de n es
+0, la condición de la decisión ahora es
+falsa, por lo que el flujo toma la
+dirección de la rama “No”.
+n= 5
+n= 4
+n= 3
+n= 2
+n= 1
+Salida:
+n = 0
+
+-- 26 of 64 --
+
+27
+Estructuras repetitivas While
+Ejemplo 1
+23) Muestra el string “Fin”
+n= 5
+n= 4
+n= 3
+n= 2
+n= 1
+Fin
+Salida:
+
+-- 27 of 64 --
+
+28
+Estructuras repetitivas While
+Ejemplo 1
+24) Termina
+n= 5
+n= 4
+n= 3
+n= 2
+n= 1
+Fin
+Salida:
+
+-- 28 of 64 --
+
+29
+Estructuras repetitivas While
+Ejemplo 2 Salida:
+
+-- 29 of 64 --
+
+30
+Estructuras repetitivas While
+1) Inicialmente, la variable n se
+le asigna el valor 5.
+Ejemplo 2 Salida:
+
+-- 30 of 64 --
+
+31
+Estructuras repetitivas While
+1) Inicialmente, la variable n se
+le asigna el valor 5.
+Ejemplo 2 Salida:
+2) La condición que se está
+avaluando es Verdadera, por lo que
+el flujo toma la dirección de la rama
+“Sí”.
+
+-- 31 of 64 --
+
+32
+Estructuras repetitivas While
+Ejemplo 2
+3) Las instrucciones de la rama
+“Sí” no modifican el contenido
+de la variable n.
+Hola
+Juan
+Salida:
+
+-- 32 of 64 --
+
+33
+Estructuras repetitivas While
+Ejemplo 2
+4) Luego, el flujo del programa se devuelve justo antes de la
+decisión. Se debe observar que ninguna de las instrucciones
+del flujo “Sí” modifica el contenido de la variable n.
+Hola
+Juan
+Salida:
+
+-- 33 of 64 --
+
+34
+Estructuras repetitivas While
+Ejemplo 2
+Hola
+Juan
+Salida:
+5) Debido a lo mencionado, la
+condición que se está avaluando
+es siempre Verdadera, por lo que
+el flujo siempre toma la dirección
+de la rama “Sí”.
+
+-- 34 of 64 --
+
+35
+Estructuras repetitivas While
+Ejemplo 2
+6) Esto significa que las
+instrucciones de la rama
+“Sí” se van a repetir
+infinitamente.
+Hola
+Juan
+Hola
+Juan
+Hola
+Juan
+...
+...
+Salida:
+
+-- 35 of 64 --
+
+Unidad 2: Estructuras repetitivas WHILE
+Ejercicios Resueltos
+
+-- 36 of 64 --
+
+37
+Estructuras repetitivas While	
+Ejercicios resueltos
+Desarrolle un diagrama de flujo y luego implemente en Python3, de un
+programa que reciba un número mayor a 0 y menor a 10.
+Mientras el usuario ingrese un valor fuera de ese rango, el programa debe
+indicar que es un error y debe volver a solicitarlo.
+Validación de un número
+
+-- 37 of 64 --
+
+38
+Estructuras repetitivas
+ While
+Validación de un número
+
+-- 38 of 64 --
+
+39
+Estructuras repetitivas
+ While
+Si bien este diagrama de flujo es una solución al
+problema, la estructura repetitiva no se ajusta a la
+estructura de un WHILE.
+Validación de un número
+
+-- 39 of 64 --
+
+40
+Estructuras repetitivas
+ While
+Validación de un número
+
+-- 40 of 64 --
+
+41
+Estructuras repetitivas While	
+Ejercicios resueltos
+Validación de un número
+La variable noValido sirve para detectar si
+efectivamente el número ingresado es
+correcto. Inicia, asumiendo que no lo es.
+Esta variable es una “variable de control”, que se encarga
+de salir del ciclo de repetición.
+
+-- 41 of 64 --
+
+42
+Estructuras repetitivas While	
+Ejercicios resueltos
+Implementación en Python3
+noValido = True
+Validación de un número
+
+-- 42 of 64 --
+
+43
+Estructuras repetitivas While	
+Ejercicios resueltos
+Implementación en Python3
+noValido = True
+while noValido:
+Validación de un número
+
+-- 43 of 64 --
+
+44
+Estructuras repetitivas While	
+Ejercicios resueltos
+Implementación en Python3
+noValido = True
+while noValido:
+print(“Ingrese un ...”)
+num = int(input())
+Validación de un número
+
+-- 44 of 64 --
+
+45
+Estructuras repetitivas While	
+Ejercicios resueltos
+Implementación en Python3
+noValido = True
+while noValido:
+print(“Ingrese un ...”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+Validación de un número
+
+-- 45 of 64 --
+
+46
+Estructuras repetitivas While	
+Ejercicios resueltos
+Implementación en Python3
+noValido = True
+while noValido:
+print(“Ingrese un ...”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+print(“El número”, num, ...)
+Validación de un número
+
+-- 46 of 64 --
+
+47
+Estructuras repetitivas While	
+Ejercicios resueltos
+Implementación en Python3
+Si bien el código implementación es correcto desde el punto de vista del
+diseño del diagrama de flujo, presenta una característica negativa:
+Puede estar sujeto a errores cuando se ejecute en el computador, ya que el usuario puede ingresar cualquier string desde la
+consola, no sólo cadenas que contengan dígitos.
+noValido = True
+while noValido:
+print(“Ingrese un número entre 1 y 9”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+print(“El número”, num, “es correcto”)
+Validación de un número
+
+-- 47 of 64 --
+
+48
+Estructuras repetitivas While	
+Ejercicios resueltos
+Ejecución con entradas esperadas. Esto es, que el usuario ingrese
+solamente números.
+Validación de un número
+Ejemplo de ejecuciones
+noValido = True
+while noValido:
+print(“Ingrese un número entre 1 y 9”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+print(“El número”, num, “es correcto”)
+Ingrese un número entre 1 y 9: -10
+Error
+Ingrese un número entre 1 y 9: 20
+Error
+Ingrese un número entre 1 y 9: 4
+El número 4 es correcto
+Salida:
+
+-- 48 of 64 --
+
+49
+Estructuras repetitivas While	
+Ejercicios resueltos
+Ingrese un número entre 1 y 9: 20e3
+Traceback (most recent call last):
+File ”./while02.py", line 4, in
+<module>
+num = int(input())
+^^^^^^^^^^^^
+ValueError: invalid literal for int()
+with base 10: '20e3'
+Ejecución con entradas no esperadas. Esto es, que el usuario ingrese
+cualquier tipo de entrada.
+Salida:Validación de un número
+Ejemplo de ejecuciones
+noValido = True
+while noValido:
+print(“Ingrese un número entre 1 y 9”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+print(“El número”, num, “es correcto”)
+
+-- 49 of 64 --
+
+50
+Ingrese un número entre 1 y 9: 20e3
+Traceback (most recent call last):
+File ”./while02.py", line 4, in
+<module>
+num = int(input())
+^^^^^^^^^^^^
+ValueError: invalid literal for int()
+with base 10: '20e3'
+Estructuras repetitivas While	
+Ejercicios resueltos
+Este es un error de Python3: no pudo convertir la entrada ingresada (“20e3”) en un entero.
+Se debe verificar que el string entregado por input() se
+pueda convertir adecuadamente.
+Para evitar este tipo de errores, se puede utilizar el
+bloque de detección de errores try/except.
+Validación de un número
+Ejemplo de ejecuciones
+noValido = True
+while noValido:
+print(“Ingrese un número entre 1 y 9”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+print(“El número”, num, “es correcto”)
+Salida:
+
+-- 50 of 64 --
+
+51
+Estructuras repetitivas While	
+Ejercicios resueltos
+1) Inicialización de la variable de control del ciclo de
+repetición while.
+Validación de un número
+Explicación de la implementación final
+noValido = True
+while noValido:
+try:
+print(“Ingrese un número entre 1 y 9”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+except:
+print(“Error. Entrada no válida”)
+print(“El número”, num, “es correcto”)
+
+-- 51 of 64 --
+
+52
+Estructuras repetitivas While	
+Ejercicios resueltos
+2) Mientras la entrada no sea la correcta, repetir las
+siguientes instrucciones
+Validación de un número
+Explicación de la implementación final
+noValido = True
+while noValido:
+try:
+print(“Ingrese un número entre 1 y 9”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+except:
+print(“Error. Entrada no válida”)
+print(“El número”, num, “es correcto”)
+
+-- 52 of 64 --
+
+53
+Estructuras repetitivas While	
+Ejercicios resueltos
+3) la intrucción try permite ejecutar las
+instrucciones del bloque A. Si un error ocurre, se
+genera una excepción y se ejecuta el código que
+se localiza en la instrucción except (bloque B)
+A
+B
+Validación de un número
+Explicación de la implementación final
+noValido = True
+while noValido:
+try:
+print(“Ingrese un número entre 1 y 9”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+except:
+print(“Error. Entrada no válida”)
+print(“El número”, num, “es correcto”)
+
+-- 53 of 64 --
+
+54
+Estructuras repetitivas While	
+Ejercicios resueltos
+ 
+4) Realice la entrada de datos y realice la
+conversión
+Validación de un número
+Explicación de la implementación final
+noValido = True
+while noValido:
+try:
+print(“Ingrese un número entre 1 y 9”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+except:
+print(“Error. Entrada no válida”)
+print(“El número”, num, “es correcto”)
+
+-- 54 of 64 --
+
+55
+Estructuras repetitivas While	
+Ejercicios resueltos
+5) Comprueba que el número esté dentro del
+rango solicitado. Si lo está, actualice la variable
+noValido a False para permitir que el ciclo
+termine. Si el dato está fuera del rango, muestre
+un mensaje de error y no actualiza la variable, es
+decir, sigue en True.
+Validación de un número
+Explicación de la implementación final
+noValido = True
+while noValido:
+try:
+print(“Ingrese un número entre 1 y 9”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+except:
+print(“Error. Entrada no válida”)
+print(“El número”, num, “es correcto”)
+
+-- 55 of 64 --
+
+56
+Estructuras repetitivas While	
+Ejercicios resueltos
+7) Si el número ingresado es correcto
+(noValido == False) finalice el programa con
+un mensaje.
+Validación de un número
+Explicación de la implementación final
+noValido = True
+while noValido:
+try:
+print(“Ingrese un número entre 1 y 9”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+except:
+print(“Error. Entrada no válida”)
+print(“El número”, num, “es correcto”)
+
+-- 56 of 64 --
+
+57
+Estructuras repetitivas While	
+Ejercicios resueltos
+Ingrese un número entre 1 y 9:-10
+Error
+Ingrese un número entre 1 y 9: 30
+Error
+Ingrese un número entre 1 y 9: ere
+Error. Entrada no válida
+Ingrese un número: $R0-4·?
+Error. Entrada no válida
+Ingrese un número: 7
+El número 7 es correcto
+Ejecución con distintos tipos de entradas para probar el comportamiento del programa.
+Salida:Validación de un número
+Ejecución de la implementación final
+noValido = True
+while noValido:
+try:
+print(“Ingrese un número entre 1 y 9”)
+num = int(input())
+if num >= 1 and num <= 9:
+noValido = False
+else:
+print(“Error”)
+except:
+print(“Error. Entrada no válida”)
+print(“El número”, num, “es correcto”)
+
+-- 57 of 64 --
+
+Ejercicios resueltos
+
+-- 58 of 64 --
+
+59
+Estructuras repetitivas While	
+Ejercicios resueltos
+Implemente un programa en Python3 que reciba un número mayor a cero,
+extraiga sus dígitos y lo invierta. Si se ingresa un número distinto o se ingresa
+algo que no sea un número, se debe indicar error y se debe volver a solicitar.
+Ingrese un número: 2023
+3202
+Ingrese un número: 12345678
+87654321
+Ingrese un número: 2o2e
+Error.
+Ingrese un número: hg$#
+Error.
+Ingrese un número: 01
+1
+Algunas salidas:
+Invertir un número
+
+-- 59 of 64 --
+
+60
+Estructuras repetitivas While	
+Ejercicios resueltos
+A nivel de diseño, el algoritmo debe tener dos etapas:
+1) Ingresar y validar el número
+2) Invertir dicho número
+1
+2
+Invertir un número
+
+-- 60 of 64 --
+
+61
+Estructuras repetitivas While	
+Ejercicios resueltos
+Invertir un número
+
+-- 61 of 64 --
+
+62
+Estructuras repetitivas While	
+Ejercicios resueltos
+noValido = True
+while noValido:
+try:
+print(“Ingrese un número:”)
+num = int (input())
+if num > 0:
+noValido = False
+else:
+print(“Número fuera del rango permitido”)
+except:
+print(“Error. La entrada no es un número”)
+ni = 0
+while num > 0:
+d = num % 10
+ni = ni * 10 + d
+num = num // 10
+print(“numero invertido: ”, ni)
+Invertir un número
+
+-- 62 of 64 --
+
+63
+Estructuras repetitivas While	
+Ejercicios resueltos
+Ejemplo:
+Número ingresado: 1230456099
+Contar la cantidad de ceros: 2
+Sumar los dígitos del número ingresado: 39
+A la suma anterior, sumar la cantidad de ceros: 39 + 2 = 41
+El digito escondido es: 41 % 10 = 1
+Un dígito escondido es un elemento que se descubre de un número entero mayor que cero, ingresado
+por el usuario. El dígito se calcula de la siguiente manera:
+o Contar la cantidad de ceros que tiene el número.
+o Sumar los dígitos del número.
+o A la suma anterior, sumar la cantidad de ceros.
+o Sumar los dígitos de esta suma final.
+o Finalmente, extraer el dígito con el módulo del 10.
+Descubre el dígito
+
+-- 63 of 64 --
+
+64
+Estructuras repetitivas While	
+Ejercicios resueltos
+noValido = True
+while noValido:
+try:
+print(“Ingrese un número:”)
+numero = int (input())
+if(numero > 0):
+noValido = False
+else:
+print(“Número fuera de rango”)
+except:
+print(“Error. La entrada no es un número”)
+cont_ceros = 0
+suma = 0
+while numero > 0:
+digito = numero % 10
+numero = numero // 10
+suma = suma + digito
+if digito == 0:
+cont_ceros = cont_ceros + 1
+suma = suma + cont_ceros
+digito_escondido = suma % 10
+print("Digito escondido: ", digito_escondido )
+Descubre el dígito
+
+-- 64 of 64 --
+
+
+
+===== uploads/IBT114_Unidad2_Ejercicios_Mientras.pdf =====
+
+IBT 114 - Principios de Computación y Programación
+Ejercicios - Estructuras Repetitivas Mientras
+Ejercicio 1: Total de emisiones diarias de una planta
+Una planta industrial registra cada hora la cantidad de toneladas de CO2 emitidas a la atmósfera
+(un valor entre 0 y 9). Las mediciones de un día completo se concatenan en un único número
+entero positivo.
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a cero, lo
+valide, y muestre la total de toneladas emitidas durante el día (es decir, la suma de todos los
+dígitos del número ingresado).
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Procesar las mediciones y mostrar el total emitido.
+Detalle de entrada y salida:
+$> Ingrese las mediciones: 12345
+Total emitido: 15 toneladas
+$> Ingrese las mediciones: 90909
+Total emitido: 27 toneladas
+$> Ingrese las mediciones: -100
+El dato ingresado es incorrecto
+Ingrese las mediciones: co2
+El dato ingresado es incorrecto
+Ingrese las mediciones: 11111
+Total emitido: 5 toneladas
+Solución Ejercicio: Código Python
+
+-- 1 of 18 --
+
+def leer_numero_valido() -> int:
+noValido: bool
+numero: int
+noValido = True
+while noValido:
+try:
+numero = int(input("Ingrese las mediciones: "))
+if numero > 0:
+noValido = False
+else:
+print("El dato ingresado es incorrecto")
+except:
+print("El dato ingresado es incorrecto")
+return numero
+def sumar_emisiones(numero: int):
+digito: int
+suma: int
+suma = 0
+while numero > 0:
+digito = numero % 10
+suma = suma + digito
+numero = numero // 10
+print("Total emitido:", suma, "toneladas")
+# Programa principal
+numero: int
+numero = leer_numero_valido()
+sumar_emisiones(numero)
+Ejercicio 2: Suma de latidos válidos en señal cardíaca
+Un equipo de monitoreo cardíaco registra una secuencia de latidos como un único número entero
+positivo donde cada dígito representa la intensidad del latido (de 0 a 9). Por configuración del
+equipo, los latidos con intensidad 0 son artefactos de ruido y deben descartarse del cálculo.
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a cero, lo
+valide, y calcule la suma total de las intensidades de los latidos válidos (es decir, sumando solo
+los dígitos distintos de cero).
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Procesar la señal y mostrar la suma de las intensidades válidas.
+Detalle de entrada y salida:
+
+-- 2 of 18 --
+
+$> Ingrese la señal cardíaca: 12345
+Suma de intensidades válidas: 15
+$> Ingrese la señal cardíaca: 3050709
+Suma de intensidades válidas: 24
+$> Ingrese la señal cardíaca: 0
+El dato ingresado es incorrecto
+Ingrese la señal cardíaca: ecg
+El dato ingresado es incorrecto
+Ingrese la señal cardíaca: 7777
+Suma de intensidades válidas: 28
+Solución Ejercicio: Código Python
+def leer_numero_valido() -> int:
+noValido: bool
+numero: int
+noValido = True
+while noValido:
+try:
+numero = int(input("Ingrese la senal cardiaca: "))
+if numero > 0:
+noValido = False
+else:
+print("El dato ingresado es incorrecto")
+except:
+print("El dato ingresado es incorrecto")
+return numero
+def sumar_latidos(numero: int):
+digito: int
+suma: int
+suma = 0
+while numero > 0:
+digito = numero % 10
+if digito != 0:
+suma = suma + digito
+numero = numero // 10
+print("Suma de intensidades validas:", suma)
+# Programa principal
+numero: int
+numero = leer_numero_valido()
+sumar_latidos(numero)
+Ejercicio 3: Conteo de productos defectuosos
+En una línea de producción se inspeccionan productos uno a uno y se registra el resultado de cada
+inspección como un dígito de un código numérico: 0 significa que el producto fue aprobado,
+mientras que cualquier dígito del 1 al 9 indica el tipo de defecto encontrado.
+
+-- 3 of 18 --
+
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a cero (el
+código de inspección), lo valide, y muestre la cantidad total de productos defectuosos (es decir,
+cuántos dígitos del código son distintos de cero).
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Procesar el código y mostrar la cantidad de productos defectuosos.
+Detalle de entrada y salida:
+$> Ingrese el código de inspección: 102030
+Productos defectuosos: 3
+$> Ingrese el código de inspección: 999
+Productos defectuosos: 3
+$> Ingrese el código de inspección: -5
+El dato ingresado es incorrecto
+Ingrese el código de inspección: abc
+El dato ingresado es incorrecto
+Ingrese el código de inspección: 1000
+Productos defectuosos: 1
+Solución Ejercicio: Código Python
+def leer_numero_valido() -> int:
+noValido: bool
+numero: int
+noValido = True
+while noValido:
+try:
+numero = int(input("Ingrese el codigo de inspeccion: "))
+if numero > 0:
+noValido = False
+else:
+print("El dato ingresado es incorrecto")
+except:
+print("El dato ingresado es incorrecto")
+return numero
+def contar_defectuosos(numero: int):
+digito: int
+cont: int
+cont = 0
+while numero > 0:
+digito = numero % 10
+if digito != 0:
+cont = cont + 1
+numero = numero // 10
+print("Productos defectuosos:", cont)
+# Programa principal
+numero: int
+numero = leer_numero_valido()
+contar_defectuosos(numero)
+
+-- 4 of 18 --
+
+Ejercicio 4: Conteo de sensores activos en una red IoT
+En una red de sensores IoT cada dispositivo reporta su estado como un dígito: 1 si está activo y
+enviando datos, o cualquier otro dígito (0 al 9) si presenta algún tipo de inactividad o falla. El estado
+de toda la red se representa como un único número entero positivo donde cada dígito corresponde
+a un sensor.
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a cero, lo
+valide, y muestre la cantidad de sensores activos (es decir, la cantidad de dígitos iguales a 1).
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Procesar el estado de la red y mostrar la cantidad de sensores activos.
+Detalle de entrada y salida:
+$> Ingrese el estado de la red: 10110101
+Sensores activos: 5
+$> Ingrese el estado de la red: 22221
+Sensores activos: 1
+$> Ingrese el estado de la red: 0
+El dato ingresado es incorrecto
+Ingrese el estado de la red: red
+El dato ingresado es incorrecto
+Ingrese el estado de la red: 999
+Sensores activos: 0
+Solución Ejercicio: Código Python
+
+-- 5 of 18 --
+
+def leer_numero_valido() -> int:
+noValido: bool
+numero: int
+noValido = True
+while noValido:
+try:
+numero = int(input("Ingrese el estado de la red: "))
+if numero > 0:
+noValido = False
+else:
+print("El dato ingresado es incorrecto")
+except:
+print("El dato ingresado es incorrecto")
+return numero
+def contar_activos(numero: int):
+digito: int
+cont: int
+cont = 0
+while numero > 0:
+digito = numero % 10
+if digito == 1:
+cont = cont + 1
+numero = numero // 10
+print("Sensores activos:", cont)
+# Programa principal
+numero: int
+numero = leer_numero_valido()
+contar_activos(numero)
+Ejercicio 5: Promedio de profundidades en sondeo oceánico
+Un equipo de sondeo oceánico realiza varias mediciones de profundidad durante una jornada y las
+concatena en un único número entero, donde cada dígito representa la profundidad medida en una
+decena de metros (de 0 a 9).
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a cero, lo
+valide, y muestre el promedio entero (división entera) de las profundidades registradas.
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Procesar el sondeo y mostrar el promedio entero de las profundidades.
+Detalle de entrada y salida:
+
+-- 6 of 18 --
+
+$> Ingrese el sondeo: 24681
+Promedio de profundidades: 4
+$> Ingrese el sondeo: 9999
+Promedio de profundidades: 9
+$> Ingrese el sondeo: -1
+El dato ingresado es incorrecto
+Ingrese el sondeo: mar
+El dato ingresado es incorrecto
+Ingrese el sondeo: 135
+Promedio de profundidades: 3
+Solución Ejercicio: Código Python
+def leer_numero_valido() -> int:
+noValido: bool
+numero: int
+noValido = True
+while noValido:
+try:
+numero = int(input("Ingrese el sondeo: "))
+if numero > 0:
+noValido = False
+else:
+print("El dato ingresado es incorrecto")
+except:
+print("El dato ingresado es incorrecto")
+return numero
+def calcular_promedio(numero: int):
+digito: int
+suma: int
+cont: int
+promedio: int
+suma = 0
+cont = 0
+while numero > 0:
+digito = numero % 10
+suma = suma + digito
+cont = cont + 1
+numero = numero // 10
+promedio = suma // cont
+print("Promedio de profundidades:", promedio)
+# Programa principal
+numero: int
+numero = leer_numero_valido()
+calcular_promedio(numero)
+Ejercicio 6: Productos con stock crítico en bodega
+
+-- 7 of 18 --
+
+El sistema de inventario de una bodega registra cada hora la cantidad de unidades disponibles de
+varios productos. Cada lectura es un dígito del 0 al 9 (en decenas de unidades) y todas las lecturas
+se almacenan en un único número entero positivo. Un producto está en STOCK CRÍTICO cuando
+su lectura es estrictamente menor a 3.
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a cero, lo
+valide, y muestre la cantidad de productos en stock crítico.
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Procesar el inventario y mostrar la cantidad de productos críticos.
+Detalle de entrada y salida:
+$> Ingrese el inventario: 24578
+Productos en stock crítico: 1
+$> Ingrese el inventario: 12012
+Productos en stock crítico: 5
+$> Ingrese el inventario: -3
+El dato ingresado es incorrecto
+Ingrese el inventario: stock
+El dato ingresado es incorrecto
+Ingrese el inventario: 99999
+Productos en stock crítico: 0
+Solución Ejercicio: Código Python
+
+-- 8 of 18 --
+
+def leer_numero_valido() -> int:
+noValido: bool
+numero: int
+noValido = True
+while noValido:
+try:
+numero = int(input("Ingrese el inventario: "))
+if numero > 0:
+noValido = False
+else:
+print("El dato ingresado es incorrecto")
+except:
+print("El dato ingresado es incorrecto")
+return numero
+def contar_criticos(numero: int):
+digito: int
+cont: int
+cont = 0
+while numero > 0:
+digito = numero % 10
+if digito < 3:
+cont = cont + 1
+numero = numero // 10
+print("Productos en stock critico:", cont)
+# Programa principal
+numero: int
+numero = leer_numero_valido()
+contar_criticos(numero)
+Ejercicio 7: Días con calidad ambiental aceptable
+Una estación ambiental registra diariamente un índice de calidad del aire en una escala del 0 al 9.
+Los registros de un período se almacenan en un único número entero positivo, donde cada dígito
+corresponde a un día. Un día se considera con CALIDAD ACEPTABLE cuando su índice está
+entre 1 y 4 (ambos inclusive); los demás valores indican calidad mala (5 a 9) o sin medición (0).
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a cero, lo
+valide, y muestre la cantidad de días con calidad aceptable.
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Procesar los registros y mostrar la cantidad de días con calidad aceptable.
+Detalle de entrada y salida:
+
+-- 9 of 18 --
+
+$> Ingrese los registros: 1234567
+Días con calidad aceptable: 4
+$> Ingrese los registros: 5555
+Días con calidad aceptable: 0
+$> Ingrese los registros: -10
+El dato ingresado es incorrecto
+Ingrese los registros: aire
+El dato ingresado es incorrecto
+Ingrese los registros: 4321
+Días con calidad aceptable: 4
+Solución Ejercicio: Código Python
+def leer_numero_valido() -> int:
+noValido: bool
+numero: int
+noValido = True
+while noValido:
+try:
+numero = int(input("Ingrese los registros: "))
+if numero > 0:
+noValido = False
+else:
+print("El dato ingresado es incorrecto")
+except:
+print("El dato ingresado es incorrecto")
+return numero
+def contar_aceptables(numero: int):
+digito: int
+cont: int
+cont = 0
+while numero > 0:
+digito = numero % 10
+if digito >= 1 and digito <= 4:
+cont = cont + 1
+numero = numero // 10
+print("Dias con calidad aceptable:", cont)
+# Programa principal
+numero: int
+numero = leer_numero_valido()
+contar_aceptables(numero)
+Ejercicio 8: Carga máxima registrada en estructura
+En el monitoreo de un puente, varios sensores registran la carga (en toneladas) que soporta cada
+uno de sus pilares. Las mediciones se almacenan como un único número entero positivo donde
+cada dígito (de 0 a 9) representa la carga registrada por un sensor.
+
+-- 10 of 18 --
+
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a cero, lo
+valide, y muestre la carga máxima registrada entre todos los sensores (es decir, el dígito más
+grande del número).
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Procesar las mediciones y mostrar la carga máxima.
+Detalle de entrada y salida:
+$> Ingrese las mediciones: 23741
+Carga máxima: 7
+$> Ingrese las mediciones: 11111
+Carga máxima: 1
+$> Ingrese las mediciones: -50
+El dato ingresado es incorrecto
+Ingrese las mediciones: pilar
+El dato ingresado es incorrecto
+Ingrese las mediciones: 305
+Carga máxima: 5
+Ejercicio 9: Dosis mínima en tratamiento médico
+En un tratamiento médico de varios días, cada día se administra una dosis del medicamento
+expresada en una escala simplificada del 1 al 9. Las dosis de todo el tratamiento se concatenan en
+un único número entero positivo donde cada dígito representa la dosis del día correspondiente.
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a cero, lo
+valide, y muestre la dosis mínima administrada durante el tratamiento (el dígito más pequeño).
+Para simplificar, considere que el tratamiento no contiene dígitos 0.
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Procesar el tratamiento y mostrar la dosis mínima.
+Detalle de entrada y salida:
+$> Ingrese el tratamiento: 76548
+Dosis mínima: 4
+$> Ingrese el tratamiento: 33333
+Dosis mínima: 3
+$> Ingrese el tratamiento: -2
+El dato ingresado es incorrecto
+Ingrese el tratamiento: dosis
+El dato ingresado es incorrecto
+Ingrese el tratamiento: 951
+Dosis mínima: 1
+
+-- 11 of 18 --
+
+Ejercicio 10: Detector de dígitos pares e impares
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a cero. Una
+vez que se obtiene un número válido, el programa debe examinar cada dígito del número y
+determinar la suma de los dígitos pares y la suma de los dígitos impares. Finalmente, el
+programa debe mostrar dichas cantidades.
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Determinar si un dígito es par o impar.
+• Procesar el número y mostrar la suma de dígitos pares y la suma de dígitos impares.
+Detalle de entrada y salida:
+$> Ingrese el número a validar: 123456
+Suma par: 12
+Suma impar: 9
+$> Ingrese el número a validar: 111111
+Suma par: 0
+Suma impar: 6
+$> Ingrese el número a validar: 1000101080
+Suma par: 8
+Suma impar: 3
+Ejercicio 11: Verificador de dígitos mayores y menores a 5
+Una empresa de telecomunicaciones está revisando códigos de verificación que constan de
+números enteros positivos. Cada dígito del código representa un nivel de señal registrado (del 0 al
+9). Para evaluar la calidad general de la señal, la empresa necesita saber:
+• Cuántos dígitos del código son mayores o iguales a 5 (alta señal).
+• Cuántos dígitos son menores a 5 (baja señal).
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a cero, lo
+valide, y muestre ambos conteos.
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Determinar si un dígito es mayor o igual a 5.
+• Procesar el código y mostrar las cantidades de dígitos altos y bajos.
+Detalle de entrada y salida:
+
+-- 12 of 18 --
+
+$> Ingrese el código de verificación: 678923
+Alta señal: 4
+Baja señal: 2
+$> Ingrese el código de verificación: 4512
+Alta señal: 1
+Baja señal: 3
+$> Ingrese el código de verificación: 99999
+Alta señal: 5
+Baja señal: 0
+Ejercicio 12: Registro de asistencia
+En una jornada de evaluación presencial, los estudiantes ingresan a las salas mediante un código
+numérico de asistencia. Cada dígito del código representa un módulo de participación que el
+estudiante debe completar. Un código es válido si la suma de los módulos completados (la suma
+de sus dígitos) es divisible por la cantidad de módulos (es decir, por la cantidad de dígitos del
+código).
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Procesar el número y mostrar si el código numérico es válido o no.
+Detalle de entrada y salida:
+$> Ingrese el código a validar: 112233
+El código es válido
+$> Ingrese el número a validar: 23457
+El código no es válido
+$> Ingrese el número a validar: 123456
+El código es válido
+Ejercicio 13: Registro de producción de una planta de reciclaje
+En una planta de reciclaje, cada máquina de procesamiento genera un código numérico diario que
+resume su producción. Cada dígito del código representa la cantidad de unidades recicladas de un
+tipo de material. El código se considera eficiente si la suma de todos los dígitos reciclados es
+mayor o igual al doble de la cantidad de dígitos impares.
+Funciones a desarrollar:
+• Validar que sea número entero positivo mayor a 0.
+• Procesar el código y mostrar si la jornada fue eficiente o ineficiente.
+Detalle de entrada y salida:
+
+-- 13 of 18 --
+
+$> Ingrese el código de verificación: 5273
+Suma total: 17
+Cantidad de impares: 3
+La jornada fue eficiente
+$> Ingrese el código de verificación: 1111
+Suma total: 4
+Cantidad de impares: 4
+La jornada fue ineficiente
+$> Ingrese el código de verificación: 5775
+Suma total: 24
+Cantidad de impares: 4
+La jornada fue eficiente
+Ejercicio 14: Panel de LEDs
+Jane Doe quiere configurar un panel electrónico que muestre distintos números usando LEDs. Sin
+embargo, no tiene muchos LEDs disponibles y desea saber si podrá representar correctamente los
+valores que necesita. La distribución de LEDs por dígito es la siguiente:
+• Los dígitos 0, 6 y 9 requieren 6 LEDs.
+• El dígito 1 requiere 2 LEDs.
+• Los dígitos 2, 3 y 5 requieren 5 LEDs.
+• El dígito 4 requiere 4 LEDs.
+• El dígito 7 requiere 3 LEDs.
+• El dígito 8 requiere 7 LEDs.
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a cero, lo
+valide, y muestre la cantidad total de LEDs necesarios para representar el número ingresado.
+Funciones a desarrollar:
+• Validar que sea número entero positivo.
+• Calcular el número de LEDs requerido para un dígito.
+• Procesar el número y mostrar la suma total de LEDs.
+Detalle de entrada y salida:
+$> Ingrese el número a validar: 115380
+LEDs requeridos: 27
+$> Ingrese el número a validar: 2819311
+LEDs requeridos: 29
+$> Ingrese el número a validar: 23456
+LEDs requeridos: 25
+Ejercicio 15: Verificador de código simétrico
+
+-- 14 of 18 --
+
+En un curso de ciencias básicas, cada experimento queda registrado con un código numérico en
+una base de datos del laboratorio. Un código de identificación es considerado simétrico si el primer
+dígito y el último dígito del número son iguales.
+Desarrolle un algoritmo que pida al usuario ingresar un número entero positivo mayor a nueve (el
+código). El programa debe validar el código ingresado. Si no es válido, debe mostrar un mensaje de
+error y volver a solicitarlo.
+Funciones a desarrollar:
+• Validar que sea número entero positivo mayor a 9.
+• Procesar el código y mostrar si es o no un código simétrico.
+Detalle de entrada y salida:
+$> Ingrese el código de verificación: 678923
+No es un código simétrico
+$> Ingrese el código de verificación: 45124
+Es un código simétrico
+$> Ingrese el código de verificación: 99999
+Es un código simétrico
+Ejercicio 16: Validación de notas de asignatura
+En la asignatura Fundamentos de Programación, los profesores llevan un registro numérico por
+estudiante, en el que cada dígito representa la nota obtenida en una evaluación parcial. Todas las
+notas están en una escala de 1 a 7. Por ejemplo, el número 567132 representa seis evaluaciones
+con notas 5, 6, 7, 1, 3 y 2 respectivamente.
+Para facilitar el análisis del rendimiento estudiantil, se desea calcular:
+• Cuántas evaluaciones fueron aprobadas con nota destacada (nota mayor o igual a 6).
+• Cuál fue el promedio de todas las evaluaciones, redondeado al entero más cercano.
+NOTA: Los dígitos 0, 8 y 9 no deben ser considerados en los cálculos.
+Funciones a desarrollar:
+• Validar que sea número entero positivo mayor a 0.
+• Procesar el registro de notas y mostrar la cantidad de notas destacadas y el promedio
+redondeado.
+Detalle de entrada y salida:
+
+-- 15 of 18 --
+
+$> Ingrese el registro de notas: 567132
+Notas destacadas (mayores o iguales a 6): 2
+Promedio de notas: 4
+$> Ingrese el registro de notas: 249
+Notas destacadas (mayores o iguales a 6): 0
+Promedio de notas: 3
+$> Ingrese el registro de notas: 577567
+Notas destacadas (mayores o iguales a 6): 4
+Promedio de notas: 6
+Ejercicio 17: Verificación de autenticidad de mensajes
+Un algoritmo que simula seguridad por suma de verificación funciona de la siguiente forma: dado un
+número entero positivo mayor a cero, se aplica el siguiente procedimiento:
+• Sumar todos los dígitos impares.
+• Multiplicar el resultado de la suma por 3.
+• Sumar todos los dígitos pares.
+• Sumar los dos resultados anteriores.
+• Si el resultado final es divisible por 7, entonces el número es válido; de lo contrario, es
+inválido.
+Funciones a desarrollar:
+• Validar que sea número entero positivo mayor a cero.
+• Determinar si un dígito es par o impar.
+• Verificar la autenticidad del número.
+Detalle de entrada y salida:
+$> Ingrese el número a validar: 3972487486
+El número es inválido
+$> Ingrese el número a validar: 1870860362
+El número es válido
+Ejercicio 18: Validación de número de serie (electrónica de
+consumo)
+En la industria de la electrónica de consumo, los fabricantes validan los números de serie mediante
+el siguiente algoritmo diseñado por Jane Doe:
+• Multiplicar por 3 los dígitos pares, y sumar 1 a los impares.
+• Si el resultado de alguna operación supera 9, restar 9 al resultado.
+• Sumar todos los resultados obtenidos.
+• Si el total es divisible por 7, el número de serie es válido.
+
+-- 16 of 18 --
+
+El número debe ser un entero positivo mayor a 9.
+Detalle de entrada y salida:
+$> Ingrese el número a validar: 23455678900812
+Es un número inválido
+$> Ingrese el número a validar: 12345567890081
+Es un número válido
+Ejercicio 19: Validación de número de tarjeta (algoritmo de Luhn)
+El algoritmo de Luhn es un método de suma de comprobación utilizado para validar números de
+tarjetas de crédito y débito. El número debe ser un entero mayor a 9. El procedimiento es el
+siguiente:
+• Se multiplica por dos cada dos dígitos, comenzando por el penúltimo, de derecha a izquierda.
+• Si un dígito multiplicado por dos da como resultado un número mayor a 9, se resta 9 al
+resultado.
+• Sumar todos los resultados.
+• Si el resto de la división entera entre 10 es cero, el número original es válido.
+Detalle de entrada y salida:
+$> Ingrese el número de la tarjeta: 3972487486
+Es un número válido
+$> Ingrese el número de la tarjeta: 93232143
+Es un número inválido
+Ejercicio 20: Validación de identidad - RUN chileno
+En la universidad, las y los estudiantes deben ingresar su RUN para acceder al sistema de
+diagnósticos institucionales en línea. Se debe implementar el algoritmo oficial de validación del
+RUN chileno utilizando su dígito verificador (DV).
+El algoritmo es el siguiente: dado el número (entre 1.000.000 y 99.999.999), se multiplica cada
+dígito desde el último hasta el primero por los factores 2, 3, 4, 5, 6, 7, 2, 3, ... (el ciclo se reinicia en
+2 cuando llega a 7). Se suman todos los productos. Luego se calcula r = suma % 11, y el DV es 11
+- r.
+Funciones a desarrollar:
+• Validar que el número cumpla con los rangos (mayor a 999.999 y menor o igual a 99.999.999).
+• Procesar el RUN y mostrar el dígito verificador.
+Detalle de entrada y salida:
+
+-- 17 of 18 --
+
+$> Ingrese el RUN: 12345678
+El DV es 5
+$> Ingrese el RUN: 123-4
+El dato ingresado es incorrecto
+Ingrese el RUN: 500000
+El dato ingresado es incorrecto
+
+-- 18 of 18 --
+
+
+
+===== uploads/guia_while_digitos.pdf =====
+
+IBT 114 · Principios de Computación y Programación
+Guía de Ejercicios — Ciclo while y Dígitos
+Trazado paso a paso con tablas de seguimiento
+Cada ejercicio muestra el código, la pregunta, el trazado iteración a iteración y la respuesta final. La técnica
+principal consiste en extraer el último dígito con numero % 10 y descartar ese dígito con numero // 10.
+Ejercicio 1 — Imprimir dígitos
+¿Cuál es la salida del siguiente código?
+numero = 2083
+while numero > 0:
+digito = numero % 10
+print(digito)
+numero = numero // 10
+Trazado:
+Iteración numero (entrada) digito = numero % 10 Imprime numero (salida)
+1 2083 3 3 208
+2 208 8 8 20
+3 20 0 0 2
+4 2 2 2 0 → termina
+Respuesta: imprime 3 / 8 / 0 / 2 (cada uno en una línea)
+Ejercicio 2 — Suma de dígitos pares
+¿Cuál es el valor final de la variable acc?
+numero = 4231
+acc = 0
+while numero > 0:
+digito = numero % 10
+r = digito % 2
+if r == 0:
+acc = acc + digito
+numero = numero // 10
+print(acc)
+Suma los dígitos cuyo resto al dividir por 2 es 0 (dígitos pares).
+Iter. digito r = digito%2 ¿Suma? acc
+1 1 1 No 0
+2 3 1 No 0
+3 2 0 Sí 2
+
+-- 1 of 4 --
+
+Iter. digito r = digito%2 ¿Suma? acc
+4 4 0 Sí 6
+Respuesta: acc = 6
+Ejercicio 3 — Contar dígitos mayores que 5
+¿Qué valor imprime el siguiente código?
+numero = 763125
+cont = 0
+while numero > 0:
+digito = numero % 10
+if digito > 5:
+cont = cont + 1
+numero = numero // 10
+print(cont)
+Ejercicio 4 — Contar dígitos pares con variable x
+¿Qué valor toma la variable x al final?
+numero = 84267
+x = 0
+while numero > 0:
+r = numero % 10
+r = r % 2
+if r == 0:
+x = x + 1
+numero = numero // 10
+print(x)
+Ejercicio 5 — Suma de todos los dígitos
+¿Qué imprime el siguiente código?
+numero = 9012
+suma = 0
+while numero > 0:
+digito = numero % 10
+suma = suma + digito
+numero = numero // 10
+print(suma)
+Ejercicio 6 — Suma de dígitos impares
+¿Cuál es la salida del código?
+numero = 3214
+acc = 0
+while numero > 0:
+digito = numero % 10
+
+-- 2 of 4 --
+
+r = digito % 2
+if r == 1:
+acc = acc + digito
+numero = numero // 10
+print(acc)
+Ejercicio 7 — Contar ceros
+¿Qué imprime el siguiente código?
+numero = 30102
+cont = 0
+while numero > 0:
+r = numero % 10
+if r == 0:
+cont = cont + 1
+numero = numero // 10
+print(cont)
+Ejercicio 8 — Construir número con while < 1000
+¿Qué se imprime al ejecutar este código?
+numero = 4
+cont = 0
+while numero < 1000:
+numero = numero * 10 + 1
+cont = cont + 1
+print(cont)
+Ejercicio 9 — Suma dígitos con numero%10 inline
+¿Qué valor se imprime?
+numero = 555
+acc = 0
+while numero > 0:
+acc = acc + (numero % 10)
+numero = numero // 10
+print(acc)
+Ejercicio 10 — Comparar primer y último dígito
+¿Qué hace este código?
+numero = 4563
+y = numero % 10
+while numero > 0:
+x = numero
+numero = numero // 10
+if x == y:
+print('SI')
+
+-- 3 of 4 --
+
+else:
+print('NO')
+
+-- 4 of 4 --
+
+
+
+===== uploads/Funciones.pdf =====
+
+Funciones - Qué son y cómo utilizarlas
+
+-- 1 of 28 --
+
+2
+Funciones
+Las funciones son fragmentos de código reutilizables. Una
+vez que el código está incluido en una función, se puede
+usar en otros lugares del código. Primero, se explica
+cómo a usar funciones. Más adelante se explica cómo
+implementarlas.
+Qué son
+
+-- 2 of 28 --
+
+3
+Funciones
+Cuando se quiere utilizar una función, se dice que se
+“llama” o “invoca” dicha función.
+Cómo usar una función
+Existen dos partes esenciales para
+llamar a una función:
+Nombre de la función.
+Paréntesis que siguen al
+nombre.
+print(“Hola mundo”)
+Esta es una función y para
+utilizarla, se deben colocar
+paréntesis después del
+nombre
+Para llamar a una función, se DEBE agregar paréntesis. De lo contrario, simplemente se está refiriendo al nombre de
+la función en lugar de ejecutarla. Los paréntesis son los que hacen que esto sea una llamada de función y no sólo
+mencionar el nombre de la función.
+
+-- 3 of 28 --
+
+4
+Funciones
+Cómo usar una función - Argumentos
+Una de las características más útiles de las funciones son los argumentos. Los argumentos son valores que se dan a funciones
+que afectan el comportamiento de la función. Los argumentos de una función se colocan dentro de paréntesis y cada uno está
+separado por una coma. Se dice que estos argumentos se "pasan" a la función.
+# Un sólo argumento
+round(4.3)
+# tres argumentos
+print(”Primero", ”Segundo", ”Tercero")
+# Sin argumentos – muestra una línea en blanco
+print()
+Las llamadas a funciones no siempre requieren argumentos.
+El último ejemplo muestra cómo la función print no se le
+pasa ningún argumento. Pero la función funciona igual, pero
+mostrará una línea vacía.
+La cantidad de argumentos depende de la función y de lo que desee hacer con la función. Algunas
+funciones toman un argumento todo el tiempo, otras toman múltiples argumentos a veces y todo lo
+demás.
+Ejemplos
+
+-- 4 of 28 --
+
+5
+Funciones
+Cómo usar una función – Valores de retorno
+Las llamadas a funciones devuelven valores, al igual que las operaciones. Las funciones pueden devolver cualquier tipo de
+valor: cadena, booleano, entero, etc. Mentalmente, cuando se llama a una función, se puede imaginar que el resultado
+reemplaza toda la llamada a la función.
+# Llama a la función. El resultado que se retorna
+# es asignado a una variable
+valor = round(3.9)
+# Ahora se puede mostrar, actualizar, etc.
+print(valor)
+valor = valor * 2
+print(valor)
+Ejemplo Ejercicios
+Suponga que la función perroLadra retorna el string “Guau”.
+¿Cuál es el valor de la variable x después que la línea es
+ejecutada?
+x = perroLadra() + perroLadra() + perroLadra()
+Suponga que la función doble retorna el argumento
+multiplicado por 2. ¿Cuál es el valor de la variable x después
+que la línea es ejecutada?
+x = doble(5) + doble(8) + doble(2)
+
+-- 5 of 28 --
+
+6
+Funciones
+Función como una caja negra
+Una función como una caja negra*. Es posible que no se pueda ver el interior de la caja para saber cómo funciona, pero no es
+necesario. Los argumentos son las perillas y botones en el exterior de la caja que permiten controlar su funcionamiento interno.
+Los valores devueltos son como una ranura que dispensa los resultados de la función.
+*https://en.wikipedia.org/wiki/Black_box
+Python tiene muchas funciones integradas. Estas
+funciones operan bajo el concepto de caja negra.Por
+ejemplo:
+abs: Calcula el valor absoluto de un número.
+bool: convierte un valor a booleano.
+int: convierte un valor en un número entero.
+pow: eleva un número a la potencia de otro número.
+len: Determina la longitud de un string.
+y muchos otras...
+
+-- 6 of 28 --
+
+7
+Funciones
+Funciones y programas
+Un programa y una función son similares, pero no exactamente iguales. Ambos tienen el mismo patrón "Entrada-Proceso-
+Salida". Sin embargo, las funciones suelen ser mucho más pequeñas y están destinadas a realizar una única tarea específica.
+En términos generales, un programa llamará a muchas funciones diferentes para procesar todas sus entradas y convertirlas en
+salidas.
+procesamiento	Entradas Salida
+Función 1
+procesamiento	Entradas Salida
+Función 2
+procesamiento	Entradas Salida
+Función 3
+Entradas
+programa
+Salidas
+programa
+Programa
+
+-- 7 of 28 --
+
+8
+Funciones
+Resumen
+• Hay dos partes esenciales para llamar a una función: el nombre de la función y los paréntesis.
+• Los paréntesis son absolutamente esenciales para llamar a una función.
+• Por lo general, cuando se llama a una función, también se le pasa argumentos colocándolos entre
+paréntesis, para que la función pueda manipular los argumentos.
+• Las funciones devuelven un valor cuando terminan de evaluarse, que se sustituye como una
+operación.
+• Las funciones son esencialmente versiones más pequeñas de programas creados para una única
+tarea específica.
+• Los programas suelen estar compuestos por muchas llamadas a funciones.
+• Las funciones pueden tratarse como una caja negra cuyo interior no puede ver y que transforma los
+valores de entrada; Incluso si no sabe cómo funciona esta caja, aún se puede usar para hacer tareas
+de cómputo.
+
+-- 8 of 28 --
+
+Funciones - Implementación de funciones
+
+-- 9 of 28 --
+
+10
+Definición de funciones
+Estructura para crear una función
+def nombre(parámetro 1: tipo_de_dato, parámetro 2: tipo_de_dato) -> tipo_de_dato:
+#
+# instrucciones que pertenecen
+# a la función.
+#
+
+-- 10 of 28 --
+
+11
+Definición de funciones
+Estructura para crear una función
+Esta línea de código se llama
+“La cabecera de la función”
+def nombre(parámetro 1: tipo_de_dato, parámetro 2: tipo_de_dato) -> tipo_de_dato:
+#
+# instrucciones que pertenecen
+# a la función.
+#
+
+-- 11 of 28 --
+
+12
+def nombre(parámetro 1: tipo_de_dato, parámetro 2: tipo_de_dato) -> tipo_de_dato:
+#
+# instrucciones que pertenecen
+# a la función.
+#
+Definición de funciones
+ 
+Palabra reservada def. Es una
+abreviación de define.1
+Estructura para crear una función
+
+-- 12 of 28 --
+
+13
+def nombre(parámetro 1: tipo_de_dato, parámetro 2: tipo_de_dato) -> tipo_de_dato:
+#
+# instrucciones que pertenecen
+# a la función.
+#
+Definición de funciones
+ Especificar el nombre de la función	2
+Normalmente, se utiliza un verbo como nombre de la función. El nombre
+ayuda a otros programadores a comprender qué hace la función. Nombrar
+una función es como nombrar una variable: solo puedes usar letras,
+números y guiones bajos, y no puede comenzar con un número.
+Estructura para crear una función
+
+-- 13 of 28 --
+
+14
+def nombre(parámetro 1: tipo_de_dato, parámetro 2: tipo_de_dato) -> tipo_de_dato:
+#
+# instrucciones que pertenecen
+# a la función.
+#
+Definición de funciones
+Estructura para crear una función
+Colocar paréntesis ( )	2
+
+-- 14 of 28 --
+
+15
+def nombre(parámetro 1: tipo_de_dato, parámetro 2: tipo_de_dato) -> tipo_de_dato:
+#
+# instrucciones que pertenecen
+# a la función.
+#
+Definición de funciones
+ Especificar los parámetros de los paréntesis, si corresponde	3
+Estructura para crear una función
+
+-- 15 of 28 --
+
+16
+def nombre(parámetro 1: tipo_de_dato, parámetro 2: tipo_de_dato) -> tipo_de_dato:
+#
+# instrucciones que pertenecen
+# a la función.
+#
+Definición de funciones
+ Cada parámetro tiene un nombre y un tipo de dato	4
+Estructura para crear una función
+
+-- 16 of 28 --
+
+17
+def nombre(parámetro 1: tipo_de_dato, parámetro 2: tipo_de_dato) -> tipo_de_dato:
+#
+# instrucciones que pertenecen
+# a la función.
+#
+Definición de funciones
+ 
+Si la función retorna un valor, se agrega una
+flecha (->) y el tipo de dato que retorna. 5
+Estructura para crear una función
+
+-- 17 of 28 --
+
+18
+def nombre(parámetro 1: tipo_de_dato, parámetro 2: tipo_de_dato) -> tipo_de_dato:
+#
+# instrucciones que pertenecen
+# a la función.
+#
+Definición de funciones
+ la definición de la función termina con el símbolo ‘dos puntos’ (:) 6
+Estructura para crear una función
+
+-- 18 of 28 --
+
+19
+def nombre(parámetro 1: tipo_de_dato, parámetro 2: tipo_de_dato) -> tipo_de_dato:
+#
+# instrucciones que pertenecen
+# a la función.
+#
+Definición de funciones
+ 
+Finalmente se agrega el cuerpo de la función.
+Son las instrucciones que realizará la función.7
+Cuando se llama a una función, se ejecuta el código almacenado en el cuerpo de la
+función. Todo lo que esté "dentro" del cuerpo debe estar identando. Esto es, debe
+tener una sangría de 4 espacios. El cuerpo debe estar existir; en otras palabras, no
+puede estar vacío. Si se quiere crear una función sin instrucciones (por ejemplo,
+para implementarla después), se debe colocar como única instrucción la palabra
+pass.
+Estructura para crear una función
+def validarUsuario(nombre: str) -> bool:
+pass
+Ejemplo función vacía
+
+-- 19 of 28 --
+
+20
+def nombre(parámetro 1: tipo_de_dato, parámetro 2: tipo_de_dato) -> tipo_de_dato:
+#
+# instrucciones que pertenecen
+# a la función.
+#
+Definición de funciones
+ 
+Finalmente se agrega el cuerpo de la función.
+Son las instrucciones que realizará la función.7
+El cuerpo de la función contiene, en general, la implementación de un algoritmo.
+Esto significa que, según lo que se necesite, se deben incluir variables, palabras
+reservadas y otras estructuras que se verán en la asignatura.
+Estructura para crear una función
+
+-- 20 of 28 --
+
+Funciones - Llamadas a funciones, parámetros y argumentos
+
+-- 21 of 28 --
+
+22
+Llamar a funciones
+Una vez que se haya definido una función, se puede usarla llamando a dicha función. Como se hizo antes, se
+combina el nombre de la función con paréntesis de llamada. En en ejemplo, se llama a la función add5 dos
+veces, primero pasando el argumento 10 y luego llamándola nuevamente con el argumento 3.
+Cómo llamar a una función creada
+def add5(a_number: int) -> int:
+return a_number + 5
+prueba01 = add5(10)
+prueba02 = add5(3)
+print(f"Resultado prueba 2: {prueba02}")
+Cuando se llama a una función, el flujo de control salta al
+encabezado de la función, donde los argumentos se asignan
+a los parámetros. Luego, el cuerpo de la función se ejecuta
+línea por línea hasta que se encuentra una declaración de
+retorno o la función se queda sin líneas en su cuerpo. El
+cuerpo de la función realiza el procesamiento.
+Ejercicio
+¿En qué orden se ejecutarán las siguientes líneas de código?
+1: def f(x:i nt) -> int:
+2: x = x + 1
+3: return x
+4: val = 0
+5: y = f(val)
+6: print(y)
+a) 4, 1, 4, 5, 1, 2, 3, 5, 6
+b) 4, 5, 1, 2, 3, 5, 6
+c) 1, 2, 3, 4, 5, 6
+d) 1, 4, 5, 6
+
+-- 22 of 28 --
+
+23
+Parámetros y argumentos
+Cuando define una función, es opcional agregar
+parámetros a su encabezado. Estos parámetros tomarán
+el valor de los argumentos cuando se llame a la función.
+Cada argumento coincide exactamente con un parámetro
+def restar(dato1: int, dato2: int) -> int:
+return dato1 – dato2
+print(restar(3, 8))
+print(restar(-2, 5))
+resultado = restar(-10, 10)
+print(resultado)
+En esta llamada a la función restar, el parámetro
+dato1 toma el valor 3, mientras que el parámetro
+dato2 toma el valor 8. El valor retornado se
+muestra en pantalla.
+En esta llamada a la función restar, el parámetro
+dato1 toma el valor -2, mientras que el parámetro
+dato2 toma el valor 5. El valor retornado se
+muestra en pantalla.
+En esta llamada a la función restar, el parámetro
+dato1 toma el valor -10, mientras que el
+parámetro dato2 toma el valor 10. El valor
+retornado se almacena en la variable resultado.
+Un argumento es un valor que se pasa (o envía) a la
+función a través de un parámetro a modo de entrada
+cuando se invoca la función.
+Ejemplo
+
+-- 23 of 28 --
+
+24
+Parámetros y tipos de datos
+A cada parámetro se le debe especificar su tipo de dato, por ejemplo int, str, float, bool. Cada vez que se
+llame a esa función, los argumentos deben coincidir con el tipo de datos del parámetro respectivo.
+def obtener_rapidez(distancia: int, tiempo: int) -> float:
+rapidez = distancia / tiempo
+return rapidez
+print(obtener_rapidez(6, 2))
+print(obtener_rapidez(3, 8))
+El parámetro distancia es del tipo integer
+El parámetro tiempo es del tipo integer
+
+-- 24 of 28 --
+
+25
+def obtener_rapidez(distancia: int, tiempo: int) -> float:
+rapidez = distancia / tiempo
+return rapidez
+print(obtener_rapidez(6, 2))
+print(obtener_rapidez(3, 8))
+Valor de retorno
+Al definir una función, puede hacer que devuelva un valor. La mayoría de las funciones devuelven algún tipo de
+valor. Para que Python devuelva valores, se utiliza la intrucción "return". El tipo de datos del valor que
+devuelve la función se establece usando la flecha y el tipo de datos en el encabezado.
+Se debe tener en consideración que es la instrucción return la que hace que se devuelva un valor; el
+encabezado simplemente describe lo que se debe devolver. Al igual que los parámetros, Python no comprobará
+que el tipo del valor devuelto coincida con el tipo de retorno en el encabezado. Se espera que estas piezas
+coincidan correctamente y es responsabilidad de la persona que está programando que esto suceda.
+El valor que retorna la función es un flotante.
+
+-- 25 of 28 --
+
+26
+Variables en una función
+En programación, los ámbitos describen una región de código donde existen o no existen variables.
+En un programa, el alcance de una variable indica durante cuánto tiempo está disponible esa
+variable. Esto también se conoce como "duración" o "visibilidad" de una variable. Cuando un
+programa ya no está dentro del alcance, esa variable ya no está disponible.
+Ámbito de una variable
+Ámbito Global
+Las variables definidas en un nivel superior se conocen como variables globales. Una vez que se
+define una variable, está disponible en las líneas subsiguientes. Esa variable existe hasta el final del
+programa. En el programa que se muestra, la variable de calificacion comienza su existencia en
+la segunda línea y está disponible hasta el final del programa.
+print("Inicio del programa")
+calificacion = 64
+calificacion = calificacion + 5
+print(f"Calificación : {calificacion}")
+
+-- 26 of 28 --
+
+27
+Variables en una función
+Ámbito de una variable
+Ámbito local
+Cada función tiene su propio ámbito local. Las variables que se definen como parámetros o dentro de
+una función se mantienen hasta que la función termina. Estas son variables locales. Las variables
+definidas en una función no están disponibles fuera de la función.
+def calcularPonderacion(nota: float, peso: float) -> float:
+notaPonderada = nota * peso
+return notaPonderada
+nota = 6.5
+pesoNota = 0.3
+print(calcularPonderacion(nota, pesoNota))
+Esto simplifica la lectura de cualquier función: solo debe preocuparse por las cosas definidas en la
+función misma. En el programa que se muestra aquí, las variables locales son nota, peso y
+notaPonderada, porque todas están definidas dentro del cuerpo de la función o como parámetros.
+Por otro lado, las variables nota y pesoNota son variables globales.
+
+-- 27 of 28 --
+
+28
+Resumen
+Se pueden definir funciones propias utilizando la palabra clave def en Python.
+Las funciones tienen dos partes: el encabezado y el cuerpo.
+El encabezado de una función incluye el nombre de la función, sus parámetros y su tipo de retorno esperado.
+El cuerpo de una función es una secuencia de una o más declaraciones que se ejecutan cuando se llama a la
+función.
+Las funciones tienen parámetros, que son nombres formales dados a los argumentos que se pasan en las
+llamadas a la función.
+Cada parámetro tiene un nombre y su tipo de datos esperado.
+Los nombres de funciones siguen las mismas reglas que los nombres de variables, pero normalmente deben
+incluir verbos.
+La definición de funciones tiene varias ventajas clave:
+• Reutilización de código para no tener que escribir las mismas declaraciones repetidamente.
+• Es más fácil depurar un fragmento de código aislado del resto del programa.
+• Descomposición limpia para descomponer un programa en partes más pequeñas sin tenerlo todo en
+mente a la vez.
+Una vez que se ha definido una función, se puede llamar a la función usando el nombre de la función, paréntesis
+y cualquier argumento que sea necesario.
+Cuando comienza una llamada a una función, la ejecución salta al encabezado. Cada argumento se asigna a un
+parámetro. Luego, el cuerpo se ejecuta línea por línea.
+Una función puede devolver un valor mediante una instrucción return. Esta instrucción finaliza la función y la
+ejecución regresa al lugar donde se llamó originalmente la función.
+
+-- 28 of 28 --
+
+
+
+===== uploads/Guia 2 Funciones.pdf =====
+
+IBT 114 - Principios de Computación y Programación
+Ejercicios - Funciones y Estructuras Selectivas
+Ejercicio 1: Nutrición y Salud
+Una clínica nutricional ha solicitado desarrollar una aplicación que permita a sus pacientes conocer
+indicadores importantes sobre su salud. Se deben implementar en Python dos funciones usando
+variables, parámetros, retorno de valores y operaciones aritméticas.
+• Índice de masa corporal (IMC): Cree la función calcular_imc(peso, altura) que
+reciba el peso en kilogramos (tipo float) y la altura en metros (tipo float), y retorne el IMC
+(tipo float).
+IMC = peso / altura2
+Ejemplo: persona de 70 kg y 1,75 m → IMC ≈ 22,86
+• Gasto energético basal (Harris-Benedict): Cree la función gasto_basal(peso,
+altura, edad) que reciba el peso en kg (tipo float), la altura en metros (tipo float) y la
+edad (tipo int), y retorne el gasto basal diario en kcal (tipo int). Nota: la fórmula requiere la
+altura en centímetros.
+GEB = 88,362 + (13,397 * peso) + (4,799 * alturacm) − (5,677 * edad)
+Ejemplo: persona de 70 kg, 1,75 m y 18 años → GEB ≈ 1763,791 kcal, se redondea a 1764 kcal/día
+Esquema de solución (complete el código necesario y elimine pass):
+def calcular_imc(peso, altura):
+pass # retornar IMC = peso / altura²
+def gasto_basal(peso, altura, edad):
+pass # retornar GEB redondeado (usar altura en cm)
+# Pruebas:
+print(calcular_imc(70, 1.75)) # debería mostrar 22.857...
+print(gasto_basal(70, 1.75, 18)) # debería mostrar 1764
+Ejercicio 2: Economía y Finanzas
+Una institución financiera local busca desarrollar una aplicación en Python que permita a sus
+clientes calcular rápidamente intereses de ahorros, cuotas de préstamos y conversión de divisas.
+Se solicita implementar tres funciones.
+• Interés simple: Cree la función interes_simple(capital, tasa, tiempo) que reciba
+un capital inicial, una tasa anual de interés y un periodo en años, y retorne el interés generado.
+Interés = Capital * Tasa * Tiempo
+Ejemplo: capital $2.000, tasa 3% (0,03), 4 años → interés $240
+• Cuota mensual sin intereses: Cree la función cuota_mensual(prestamo, meses) que
+reciba el monto del préstamo y la cantidad de meses, y retorne el valor de cada cuota mensual.
+Cuota = Préstamo / Meses
+
+-- 1 of 3 --
+
+Ejemplo: préstamo $1.200 en 12 meses → cuota mensual $100
+• Conversión monetaria: Cree la función conversion_moneda(monto, tasa_cambio)
+que reciba un monto en moneda local y una tasa de cambio, y retorne el valor convertido a
+moneda extranjera.
+Monto convertido = Monto / tasa_cambio
+Ejemplo: $85.000 pesos chilenos con tasa de cambio $850 CLP/USD → $100 dólares
+Esquema de solución (complete el código necesario y elimine pass):
+def interes_simple(capital, tasa, tiempo):
+pass # retornar Capital * Tasa * Tiempo
+def cuota_mensual(prestamo, meses):
+pass # retornar Prestamo / Meses
+def conversion_moneda(monto, tasa_cambio):
+pass # retornar Monto / tasa_cambio
+# Pruebas:
+print(interes_simple(2000, 0.03, 4)) # debería mostrar 240.0
+print(cuota_mensual(1200, 12)) # debería mostrar 100.0
+print(conversion_moneda(85000, 850)) # debería mostrar 100.0
+Ejercicio 3: Construcción y Arquitectura
+Una pequeña empresa constructora busca desarrollar una aplicación que permita calcular
+fácilmente ciertos recursos necesarios en obras pequeñas y reformas caseras. Para apoyar esta
+iniciativa, se solicita implementar dos funciones.
+• Costo total de cerámicas para piso: Cree la función costo_ceramica(largo, ancho,
+rendimiento_caja, precio_por_caja) que calcule el costo total necesario para
+comprar cerámicas que cubrirán un piso rectangular. El costo debe ser redondeado.
+Costo = (Largo * Ancho / rendimiento_caja) * precio_por_caja
+Ejemplo: piso 5 m * 4 m, cajas que rinden 2 m²/caja, precio $15.000/caja → costo total $150.000
+• Volumen de concreto para columnas cilíndricas: Cree la función
+volumen_columna(radio, altura) que calcule el volumen total de concreto para
+construir una columna cilíndrica dado su radio y su altura en metros. Usar π = 3,141592.
+Volumen = π * radio2 * altura
+Ejemplo: radio 0,2 m y altura 3 m → volumen ≈ 0,377 m³
+Ejercicio 4: Rendimiento Académico
+Un colegio necesita una aplicación que permita clasificar el rendimiento de sus estudiantes a partir
+de su nota final (escala de 1,0 a 7,0). Cree la función clasificar_nota(nota) que reciba la
+nota como float y retorne un str con la categoría correspondiente. Si la nota está fuera del rango
+válido, la función debe retornar un mensaje de error.
+• Si la nota está fuera del rango 1,0 – 7,0, retornar que el valor ingresado no es válido.
+
+-- 2 of 3 --
+
+• Reprobado: nota menor a 4,0.
+• Aprobado: nota entre 4,0 y 5,4 (inclusive).
+• Aprobado con mérito: nota entre 5,5 y 6,4 (inclusive).
+• Aprobado con distinción: nota igual o mayor a 6,5.
+Ejemplo: nota 3,8 → Reprobado | nota 5,7 → Aprobado con mérito | nota 6,9 → Aprobado con
+distinción
+Ejercicio 5: Tarifa de Estacionamiento
+Un estacionamiento público cobra según el tiempo de permanencia del vehículo. Cree la función
+calcular_tarifa(horas) que reciba la cantidad de horas (tipo float) y retorne el monto a
+pagar (tipo int). Si el valor ingresado es menor o igual a cero, la función debe retornar un mensaje
+de error. Las tarifas son las siguientes:
+• Hasta 1 hora: tarifa mínima de $500.
+• Entre 1 y 3 horas: $500 + $300 por cada hora adicional sobre la primera.
+• Entre 3 y 8 horas: $1.100 + $200 por cada hora adicional sobre las tres primeras.
+• Más de 8 horas: tarifa máxima diaria fija de $3.000.
+Ejemplo: 0,5 horas → $500 | 2 horas → $800 | 5 horas → $1.500 | 10 horas → $3.000
+Ejercicio 6: Categoría de Atleta en Carrera de 10K
+Una organización deportiva desea clasificar a los participantes de una carrera de 10 kilómetros
+según su tiempo de llegada. Cree la función clasificar_atleta(minutos) que reciba el
+tiempo en minutos (tipo float) y retorne un str con la categoría del atleta. Si el tiempo ingresado
+es menor o igual a cero, la función debe retornar un mensaje de error. Las categorías son:
+• Si el tiempo ingresado es igual o menor a cero, retornar que el valor no es válido.
+• Élite: tiempo menor o igual a 35 minutos.
+• Avanzado: tiempo entre 35 y 49 minutos (inclusive).
+• Intermedio: tiempo entre 50 y 70 minutos (inclusive).
+• Principiante: tiempo mayor a 70 minutos.
+Ejemplo: 32 minutos → Élite | 48 minutos → Avanzado | 65 minutos → Intermedio | 85 minutos →
+Principiante
+
+-- 3 of 3 --
+
