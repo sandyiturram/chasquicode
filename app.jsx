@@ -1044,11 +1044,17 @@ function App() {
     return <Welcome onStart={() => { localStorage.setItem('welcomed', '1'); setWelcomed(true); }} />;
   }
 
+  const goHome = () => {
+    localStorage.removeItem('welcomed');
+    setWelcomed(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   const currentModule = window.MODULES[moduleIdx];
 
   return (
     <div>
-      <TopBar progress={progress} />
+      <TopBar progress={progress} onHome={goHome} />
       <div className="app">
         <aside className="sidebar">
           <h3>Ruta de aprendizaje</h3>
@@ -1099,16 +1105,16 @@ function App() {
   );
 }
 
-function TopBar({ progress }) {
+function TopBar({ progress, onHome }) {
   return (
     <div className="topbar">
-      <div className="brand">
+      <button className="brand" onClick={onHome} aria-label="Volver al inicio" type="button">
         <div className="brand-logo"><img src="assets/colibri.png" alt="" /></div>
         <div className="brand-text">
           <div className="brand-name">Chasquicode</div>
           <div className="brand-tagline">Paso a paso. Línea a línea.</div>
         </div>
-      </div>
+      </button>
       <div className="stats">
         <div className="stat streak"><span className="icon">🔥</span>{progress.streak}</div>
         <div className="stat xp"><span className="icon">⭐</span>{progress.xp} XP</div>
@@ -1121,7 +1127,7 @@ function TopBar({ progress }) {
 function Welcome({ onStart }) {
   return (
     <div>
-      <TopBar progress={{ streak: 1, xp: 0, hearts: 5 }} />
+      <TopBar progress={{ streak: 1, xp: 0, hearts: 5 }} onHome={() => {}} />
       <div className="welcome">
         <div className="mascot"><img src="assets/colibri.png" alt="Colibrí" /></div>
         <div className="welcome-kicker">Paso a paso. Línea a línea.</div>

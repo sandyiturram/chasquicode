@@ -226,6 +226,16 @@ window.MODULES = [
           { type: 'note', text: '⚠️ MUY IMPORTANTE: input() SIEMPRE devuelve TEXTO (str). Si necesitas un número, debes convertirlo con int() o float().' },
           { type: 'code', text: 'edad = int(input("Tu edad: "))    # convierte a entero\naltura = float(input("Altura: ")) # convierte a decimal' },
         ]
+      },
+      {
+        title: 'Leer → calcular → mostrar',
+        body: [
+          { type: 'p', text: 'El patrón más común en cualquier programa es **leer datos**, **hacer un cálculo**, y **mostrar el resultado**. Combinamos `input()`, los operadores aritméticos básicos (`+`, `-`, `*`, `/`) y `print()`.' },
+          { type: 'code', text: '# 1) LEER: pide los datos al usuario\nbase = float(input("Precio base: "))\ncant = int(input("Cantidad: "))\n\n# 2) CALCULAR: opera con las variables\ntotal = base * cant\n\n# 3) MOSTRAR: muestra el resultado\nprint("Total a pagar:", total)' },
+          { type: 'p', text: 'También puedes hacer el cálculo **directamente dentro de print()**, sin usar una variable intermedia:' },
+          { type: 'code', text: 'edad = int(input("Tu edad: "))\nprint("El doble es:", edad * 2)\nprint("En 10 años tendrás:", edad + 10)' },
+          { type: 'note', text: 'Los operadores `+`, `-`, `*`, `/` ya los conoces de matemáticas. En el próximo módulo veremos otros más (`//`, `%`, `**`) y reglas de prioridad.' },
+        ]
       }
     ],
     exercises: [
@@ -262,32 +272,32 @@ window.MODULES = [
       },
       {
         kind: 'free',
-        title: 'Pulsera HealthyLife — pasos a kilómetros',
-        statement: 'La pulsera registra pasos. Cada paso equivale a 80 cm. Pide la cantidad de pasos y muestra los kilómetros caminados (1 km = 100000 cm).',
-        starter: 'pasos = int(input("Cantidad de pasos: "))\n# Cada paso = 80 cm, 1 km = 100000 cm\n___',
+        title: 'Tienda de café — gramos a kilos',
+        statement: 'La tienda Sabor Andino vende café a granel en bolsas de 75 gramos. Pide la cantidad de bolsas y muestra cuántos kilos son en total (1 kg = 1000 g).',
+        starter: 'bolsas = int(input("Cantidad de bolsas: "))\n# Cada bolsa = 75 g, 1 kg = 1000 g\n___',
         tests: [
-          { inputs: ['1250'], expected: '1.0' },
-          { inputs: ['2500'], expected: '2.0' },
+          { inputs: ['40'], expected: '3.0' },
+          { inputs: ['80'], expected: '6.0' },
         ],
         hints: [
-          'Centímetros totales = pasos × 80.',
-          'Kilómetros = centímetros / 100000.',
-          'print(pasos * 80 / 100000)'
+          'Gramos totales = bolsas × 75.',
+          'Kilos = gramos / 1000.',
+          'print(bolsas * 75 / 1000)'
         ],
       },
       {
         kind: 'free',
-        title: 'Función lineal y = m·x + c',
-        statement: 'Pide los valores de m, x y c (decimales) y muestra el resultado de y = m·x + c.',
-        starter: 'm = float(input("m: "))\nx = float(input("x: "))\nc = float(input("c: "))\n___',
+        title: 'Delivery — cobro base + distancia',
+        statement: 'Una app de delivery cobra una tarifa **base** más una tarifa por **kilómetro** recorrido. Pide la base, los km y la tarifa por km (todos decimales) y muestra el costo total: costo = base + km × tarifa.',
+        starter: 'base = float(input("Tarifa base: "))\nkm = float(input("Distancia (km): "))\ntarifa = float(input("Tarifa por km: "))\n___',
         tests: [
-          { inputs: ['2', '3', '1'], expected: '7.0' },
-          { inputs: ['0.5', '4', '2'], expected: '4.0' },
+          { inputs: ['1500', '4', '350'], expected: '2900.0' },
+          { inputs: ['1000', '2.5', '500'], expected: '2250.0' },
         ],
         hints: [
-          'Sustituye en la fórmula: y = m * x + c.',
-          'Usa print para mostrar y.',
-          'y = m * x + c\\nprint(y)'
+          'Aplica la fórmula: costo = base + km * tarifa.',
+          'Guarda el resultado en una variable y luego imprímelo con print.',
+          'costo = base + km * tarifa\nprint(costo)'
         ],
       }
     ]
@@ -361,33 +371,33 @@ window.MODULES = [
       },
       {
         kind: 'free',
-        title: 'CineUniverse — calcula el total',
-        statement: 'Pide la cantidad de entradas de menores (cant_me) y de mayores (cant_ma). Calcula y muestra el pago total sabiendo que menores pagan $2000 y mayores $5000.',
-        starter: 'cant_me = int(input("Menores: "))\ncant_ma = int(input("Mayores: "))\n# Calcula pago total y muéstralo\n___',
+        title: 'Festival de música — venta de entradas',
+        statement: 'Un festival vende entradas Generales a $8500 y entradas VIP a $25000. Pide la cantidad de cada tipo y muestra la recaudación total.',
+        starter: 'gen = int(input("Generales: "))\nvip = int(input("VIP: "))\n# Calcula el total recaudado y muéstralo\n___',
         tests: [
-          { inputs: ['2', '3'], expected: '19000' },
-          { inputs: ['0', '4'], expected: '20000' },
-          { inputs: ['5', '0'], expected: '10000' },
+          { inputs: ['10', '3'], expected: '160000' },
+          { inputs: ['0', '5'], expected: '125000' },
+          { inputs: ['20', '0'], expected: '170000' },
         ],
         hints: [
-          'Pago menores = cant_me × 2000.',
-          'Pago mayores = cant_ma × 5000.',
-          'pago = cant_me * 2000 + cant_ma * 5000\\nprint(pago)'
+          'Recaudación generales = gen × 8500.',
+          'Recaudación VIP = vip × 25000.',
+          'total = gen * 8500 + vip * 25000\nprint(total)'
         ],
       },
       {
         kind: 'free',
-        title: 'ParkFast — cobro por minuto',
-        statement: 'Pide hora y minuto de entrada y salida. Calcula los minutos totales transcurridos y multiplica por $15 (costo por minuto). Asume mismo día.',
-        starter: 'h1 = int(input("Hora entrada: "))\nm1 = int(input("Min entrada: "))\nh2 = int(input("Hora salida: "))\nm2 = int(input("Min salida: "))\n# Calcula minutos totales y el costo\n___',
+        title: 'Cargador eléctrico — cobro por minuto',
+        statement: 'Una estación de carga para autos eléctricos cobra $80 por cada minuto enchufado. Pide la hora y minuto de inicio y de término de la carga (mismo día) y muestra el cobro total.',
+        starter: 'h1 = int(input("Hora inicio: "))\nm1 = int(input("Min inicio: "))\nh2 = int(input("Hora término: "))\nm2 = int(input("Min término: "))\n# Calcula minutos totales y el cobro a $80/min\n___',
         tests: [
-          { inputs: ['10', '0', '11', '0'], expected: '900' },
-          { inputs: ['8', '30', '10', '0'], expected: '1350' },
+          { inputs: ['10', '0', '11', '0'], expected: '4800' },
+          { inputs: ['8', '30', '10', '0'], expected: '7200' },
         ],
         hints: [
-          'Total minutos = (h2*60 + m2) - (h1*60 + m1).',
-          'Cobro = total_min × 15.',
-          'min_total = (h2 - h1) * 60 + (m2 - m1)\\nprint(min_total * 15)'
+          'Minutos totales = (h2*60 + m2) - (h1*60 + m1).',
+          'Cobro = minutos × 80.',
+          'mins = (h2 - h1) * 60 + (m2 - m1)\nprint(mins * 80)'
         ],
       }
     ]
@@ -446,38 +456,38 @@ window.MODULES = [
       },
       {
         kind: 'fill',
-        title: 'Comparación encadenada — temperatura normal',
-        statement: 'Si la temperatura está entre 36.1 y 37.2 (inclusive), muestra "Temperatura normal".',
-        template: 't = float(input())\nif ___1___ <= t <= ___2___:\n    print("Temperatura normal")',
+        title: 'Comparación encadenada — batería óptima del dron',
+        statement: 'Un dron solo puede volar de forma óptima cuando su batería está entre 30% y 90% (inclusive). Si está en ese rango, muestra "Vuelo óptimo".',
+        template: 'b = float(input())\nif ___1___ <= b <= ___2___:\n    print("Vuelo óptimo")',
         blanks: [
-          { id: 1, placeholder: 'mín', solutions: ['36.1'], hint: 'Valor mínimo permitido.' },
-          { id: 2, placeholder: 'máx', solutions: ['37.2'], hint: 'Valor máximo permitido.' },
+          { id: 1, placeholder: 'mín', solutions: ['30'], hint: 'Batería mínima permitida.' },
+          { id: 2, placeholder: 'máx', solutions: ['90'], hint: 'Batería máxima permitida.' },
         ],
         tests: [
-          { inputs: ['36.5'], expected: 'Temperatura normal' },
-          { inputs: ['37.2'], expected: 'Temperatura normal' },
-          { inputs: ['38'], expected: '' },
-          { inputs: ['35'], expected: '' },
+          { inputs: ['55'], expected: 'Vuelo óptimo' },
+          { inputs: ['90'], expected: 'Vuelo óptimo' },
+          { inputs: ['95'], expected: '' },
+          { inputs: ['20'], expected: '' },
         ],
         hints: [
           'Python permite escribir min <= variable <= max.',
-          'El mínimo es 36.1 y el máximo 37.2.',
-          'if 36.1 <= t <= 37.2:'
+          'El mínimo es 30 y el máximo 90.',
+          'if 30 <= b <= 90:'
         ]
       },
       {
         kind: 'free',
-        title: 'Acceso a centro deportivo',
-        statement: 'Pide la edad. Si es mayor o igual a 14, muestra "Acceso permitido". Si además es mayor o igual a 18, muestra "Entrada: 5000". Si está entre 14 y 17 muestra "Entrada: 3000". (No uses else aún, solo if anidados).',
-        starter: 'edad = int(input("Edad: "))\nif ___:\n    print("Acceso permitido")\n    # Si es mayor de 18, paga 5000\n    if ___:\n        print(___)\n    # Si NO es mayor de 18 pero pasó la primera condición, paga 3000\n    if ___:\n        print(___)\n',
+        title: 'Inscripción a torneo de e-sports',
+        statement: 'Para inscribirse a un torneo de videojuegos, la edad mínima es 13 años. Si la persona puede inscribirse, muestra "Inscripción permitida". Si además es mayor o igual a 18, muestra "Categoría: Adulto $12000". Si está entre 13 y 17 muestra "Categoría: Junior $6000". (No uses else, solo if anidados).',
+        starter: 'edad = int(input("Edad: "))\nif ___:\n    print("Inscripción permitida")\n    # Si es mayor o igual a 18, paga 12000\n    if ___:\n        print(___)\n    # Si NO es mayor de 18 pero pasó la primera condición, paga 6000\n    if ___:\n        print(___)\n',
         tests: [
-          { inputs: ['20'], expected: 'Acceso permitido\nEntrada: 5000' },
-          { inputs: ['16'], expected: 'Acceso permitido\nEntrada: 3000' },
+          { inputs: ['22'], expected: 'Inscripción permitida\nCategoría: Adulto $12000' },
+          { inputs: ['15'], expected: 'Inscripción permitida\nCategoría: Junior $6000' },
         ],
         hints: [
-          'El primer if filtra por edad >= 14.',
+          'El primer if filtra por edad >= 13.',
           'Adentro, otro if con edad >= 18 imprime el precio adulto.',
-          'Y otro if con edad < 18 imprime el precio menor.'
+          'Y otro if con edad < 18 imprime el precio junior.'
         ]
       }
     ]
@@ -532,86 +542,86 @@ window.MODULES = [
       },
       {
         kind: 'fill',
-        title: 'Día de la semana',
-        statement: 'Pide un número del 1 al 7 y muestra el nombre del día. Si está fuera de rango, muestra "Día inválido".',
-        template: 'd = int(input())\nif d == 1:\n    print("Lunes")\nelif d == 2:\n    print("Martes")\nelif d == 3:\n    print(___1___)\nelif d == 4:\n    print("Jueves")\nelif d == 5:\n    print("Viernes")\nelif d == 6:\n    print("Sábado")\nelif ___2___:\n    print("Domingo")\nelse:\n    print(___3___)',
+        title: 'Mes del año',
+        statement: 'Pide un número del 1 al 12 y muestra el nombre del mes. Si está fuera de rango, muestra "Mes inválido".',
+        template: 'm = int(input())\nif m == 1:\n    print("Enero")\nelif m == 2:\n    print("Febrero")\nelif m == 3:\n    print(___1___)\nelif m == 4:\n    print("Abril")\nelif m == 5:\n    print("Mayo")\nelif m == 6:\n    print("Junio")\nelif m == 7:\n    print("Julio")\nelif m == 8:\n    print("Agosto")\nelif m == 9:\n    print("Septiembre")\nelif m == 10:\n    print("Octubre")\nelif m == 11:\n    print("Noviembre")\nelif ___2___:\n    print("Diciembre")\nelse:\n    print(___3___)',
         blanks: [
-          { id: 1, solutions: ['"Miércoles"', "'Miércoles'", '"Miercoles"', "'Miercoles'"], hint: 'Día 3 de la semana.', accept: 'any' },
-          { id: 2, solutions: ['d == 7'], hint: 'Compara d con 7.' },
-          { id: 3, solutions: ['"Día inválido"', "'Día inválido'", '"Dia invalido"', "'Dia invalido'"], hint: 'Mensaje de error.', accept: 'any' },
+          { id: 1, solutions: ['"Marzo"', "'Marzo'"], hint: 'Mes 3 del año.', accept: 'any' },
+          { id: 2, solutions: ['m == 12'], hint: 'Compara m con 12.' },
+          { id: 3, solutions: ['"Mes inválido"', "'Mes inválido'", '"Mes invalido"', "'Mes invalido'"], hint: 'Mensaje de error.', accept: 'any' },
         ],
         tests: [
-          { inputs: ['1'], expected: 'Lunes' },
-          { inputs: ['7'], expected: 'Domingo' },
-          { inputs: ['9'], expected: 'Día inválido' },
+          { inputs: ['1'], expected: 'Enero' },
+          { inputs: ['12'], expected: 'Diciembre' },
+          { inputs: ['15'], expected: 'Mes inválido' },
         ],
-        hints: ['Cada elif compara d con un número específico.', 'else captura todos los valores no contemplados.', 'elif d == 7: print("Domingo")']
+        hints: ['Cada elif compara m con un número específico.', 'else captura todos los valores no contemplados.', 'elif m == 12: print("Diciembre")']
       },
       {
         kind: 'free',
-        title: '¿Debe tributar?',
-        statement: 'Pide edad e ingreso mensual. Si la edad es 18 o más Y el ingreso es 1.000.000 o más, muestra "Tributa". En otro caso, "No tributa".',
-        starter: 'edad = int(input("Edad: "))\ningreso = int(input("Ingreso: "))\n# Usa AND para combinar las dos condiciones\n___',
+        title: '¿Puede acceder a la beta?',
+        statement: 'Una beta cerrada de un videojuego requiere edad mínima de 16 años Y nivel de cuenta de al menos 50. Pide ambos datos y muestra "Acceso a la beta" si cumple ambos; si no, "Acceso denegado".',
+        starter: 'edad = int(input("Edad: "))\nnivel = int(input("Nivel: "))\n# Usa AND para combinar las dos condiciones\n___',
         tests: [
-          { inputs: ['25', '1500000'], expected: 'Tributa' },
-          { inputs: ['25', '800000'], expected: 'No tributa' },
-          { inputs: ['15', '2000000'], expected: 'No tributa' },
+          { inputs: ['20', '75'], expected: 'Acceso a la beta' },
+          { inputs: ['20', '30'], expected: 'Acceso denegado' },
+          { inputs: ['14', '90'], expected: 'Acceso denegado' },
         ],
         hints: [
           'Combina dos condiciones con "and".',
-          'if edad >= 18 and ingreso >= 1000000:',
-          'Recuerda incluir el else para mostrar "No tributa".'
+          'if edad >= 16 and nivel >= 50:',
+          'Recuerda incluir el else para mostrar "Acceso denegado".'
         ]
       },
       {
         kind: 'free',
-        title: 'Tramos impositivos',
-        statement: 'Pide la renta anual y calcula el impuesto según: <500000 → 5%, [500000, 1000000) → 15%, [1000000, 1500000) → 20%, [1500000, 2500000) → 30%, >=2500000 → 35%. Muestra el impuesto.',
-        starter: 'renta = float(input("Renta: "))\n# Usa if/elif para cada tramo\n___',
+        title: 'Tarifa de envío por peso',
+        statement: 'Una empresa de envíos cobra según el peso del paquete: <1 kg → $2500; [1, 3) → $4500; [3, 10) → $7500; [10, 25) → $14000; ≥25 → $25000. Pide el peso (decimal) y muestra el costo.',
+        starter: 'peso = float(input("Peso (kg): "))\n# Usa if/elif para cada tramo\n___',
         tests: [
-          { inputs: ['400000'], expected: '20000.0' },
-          { inputs: ['800000'], expected: '120000.0' },
-          { inputs: ['1200000'], expected: '240000.0' },
-          { inputs: ['2000000'], expected: '600000.0' },
-          { inputs: ['3000000'], expected: '1050000.0' },
+          { inputs: ['0.5'], expected: '2500' },
+          { inputs: ['2'], expected: '4500' },
+          { inputs: ['5'], expected: '7500' },
+          { inputs: ['15'], expected: '14000' },
+          { inputs: ['30'], expected: '25000' },
         ],
         hints: [
           'Encadena con elif desde el tramo más bajo al más alto.',
-          'Multiplica la renta por el porcentaje (0.05, 0.15, etc.).',
-          'if renta < 500000: impuesto = renta * 0.05 ...'
+          'Cada tramo tiene un costo fijo (no se multiplica).',
+          'if peso < 1: print(2500) ; elif peso < 3: print(4500) ...'
         ]
       },
       {
         kind: 'free',
-        title: 'Signos vitales — autorización',
-        statement: 'Pide temperatura (entre 36.1 y 37.2 OK) y frecuencia respiratoria (entre 12 y 20 OK). Si ambos están en rango muestra "Ingreso autorizado". Si la temperatura está mal muestra "Temperatura fuera de rango". Si solo la frecuencia falla muestra "Frecuencia fuera de rango".',
-        starter: 't = float(input("Temp: "))\nf = int(input("Resp: "))\n___',
+        title: 'Invernadero inteligente — autorización',
+        statement: 'Un invernadero monitorea humedad (óptima entre 60% y 80% inclusive) y temperatura (óptima entre 18 y 26°C inclusive). Si ambas están en rango muestra "Condiciones óptimas". Si la humedad está mal muestra "Humedad fuera de rango". Si solo la temperatura falla muestra "Temperatura fuera de rango".',
+        starter: 'h = float(input("Humedad: "))\nt = float(input("Temp: "))\n___',
         tests: [
-          { inputs: ['36.5', '15'], expected: 'Ingreso autorizado' },
-          { inputs: ['38', '15'], expected: 'Temperatura fuera de rango' },
-          { inputs: ['36.5', '25'], expected: 'Frecuencia fuera de rango' },
+          { inputs: ['70', '22'], expected: 'Condiciones óptimas' },
+          { inputs: ['50', '22'], expected: 'Humedad fuera de rango' },
+          { inputs: ['70', '30'], expected: 'Temperatura fuera de rango' },
         ],
         hints: [
-          'Primero valida la temperatura con un if/else externo.',
-          'Adentro del if de temperatura OK, valida la frecuencia.',
-          'if 36.1 <= t <= 37.2: if 12 <= f <= 20: ... else: ... else: ...'
+          'Primero valida la humedad con un if/else externo.',
+          'Adentro del if de humedad OK, valida la temperatura.',
+          'if 60 <= h <= 80: if 18 <= t <= 26: ... else: ... else: ...'
         ]
       },
       {
         kind: 'free',
-        title: 'Faena minera — 3 condiciones',
-        statement: 'Pide CO (≤25 ppm), oxígeno (entre 19.5 y 23.5%) y temperatura (<30°C). Si los tres son seguros muestra "Ingreso permitido"; en otro caso muestra "Ingreso denegado".',
-        starter: 'co = float(input("CO: "))\no2 = float(input("O2: "))\ntemp = float(input("Temp: "))\n___',
+        title: 'Acuario marino — 3 condiciones',
+        statement: 'Un acuario marino requiere: pH entre 7.8 y 8.4 (inclusive), temperatura entre 24 y 28°C (inclusive) y salinidad entre 32 y 35 ppt (inclusive). Si los tres están bien muestra "Acuario saludable"; en otro caso muestra "Acuario en riesgo".',
+        starter: 'ph = float(input("pH: "))\ntemp = float(input("Temp: "))\nsal = float(input("Salinidad: "))\n___',
         tests: [
-          { inputs: ['20', '21', '25'], expected: 'Ingreso permitido' },
-          { inputs: ['30', '21', '25'], expected: 'Ingreso denegado' },
-          { inputs: ['20', '18', '25'], expected: 'Ingreso denegado' },
-          { inputs: ['20', '21', '35'], expected: 'Ingreso denegado' },
+          { inputs: ['8.1', '26', '33'], expected: 'Acuario saludable' },
+          { inputs: ['7.0', '26', '33'], expected: 'Acuario en riesgo' },
+          { inputs: ['8.1', '30', '33'], expected: 'Acuario en riesgo' },
+          { inputs: ['8.1', '26', '40'], expected: 'Acuario en riesgo' },
         ],
         hints: [
           'Combina las tres condiciones con AND.',
-          'if co <= 25 and 19.5 <= o2 <= 23.5 and temp < 30:',
-          'else: print("Ingreso denegado")'
+          'if 7.8 <= ph <= 8.4 and 24 <= temp <= 28 and 32 <= sal <= 35:',
+          'else: print("Acuario en riesgo")'
         ]
       }
     ]
@@ -692,17 +702,17 @@ window.MODULES = [
       },
       {
         kind: 'free',
-        title: 'Validar número (1 a 9)',
-        statement: 'Pide al usuario un número entre 1 y 9. Si está fuera de rango, repite hasta que ingrese uno válido. Al final muestra "OK: <número>".',
-        starter: 'noValido = True\nwhile noValido:\n    num = int(input("Número 1-9: "))\n    if ___:\n        noValido = False\n    else:\n        print("Error: fuera de rango")\nprint(___)',
+        title: 'Validar puntaje (50 a 100)',
+        statement: 'Pide al usuario un puntaje entre 50 y 100. Si está fuera de rango, repite hasta que ingrese uno válido. Al final muestra "OK: <puntaje>".',
+        starter: 'noValido = True\nwhile noValido:\n    p = int(input("Puntaje 50-100: "))\n    if ___:\n        noValido = False\n    else:\n        print("Error: fuera de rango")\nprint(___)',
         tests: [
-          { inputs: ['15', '-5', '7'], expected: 'Error: fuera de rango\nError: fuera de rango\nOK: 7' },
-          { inputs: ['3'], expected: 'OK: 3' },
+          { inputs: ['30', '120', '75'], expected: 'Error: fuera de rango\nError: fuera de rango\nOK: 75' },
+          { inputs: ['80'], expected: 'OK: 80' },
         ],
         hints: [
-          'La condición de validez: num entre 1 y 9 inclusive.',
-          'if num >= 1 and num <= 9: noValido = False',
-          'print("OK:", num)'
+          'La condición de validez: p entre 50 y 100 inclusive.',
+          'if p >= 50 and p <= 100: noValido = False',
+          'print("OK:", p)'
         ]
       },
       {
@@ -738,8 +748,8 @@ window.MODULES = [
         body: [
           { type: 'p', text: 'Para procesar los dígitos de un número usamos dos operaciones:' },
           { type: 'digit-ops' },
-          { type: 'code', text: 'numero = 2083\ndigito = numero % 10    # 3  (último dígito)\nnumero = numero // 10   # 208 (descarté el último)' },
-          { type: 'analogy', icon: '🍞', title: 'Como cortar pan en rebanadas',
+          { type: 'code', text: 'numero = 3174\ndigito = numero % 10    # 4  (último dígito)\nnumero = numero // 10   # 317 (descarté el último)' },
+          { type: 'analogy', icon: '🍞', title: 'Como cortar una baguette',
             text: 'Cada vuelta del while sacas la rebanada de la derecha (% 10) y guardas el pan restante (// 10). Sigues hasta que no quede pan.' },
         ]
       },
@@ -754,14 +764,14 @@ window.MODULES = [
       {
         title: 'Traza paso a paso',
         body: [
-          { type: 'p', text: 'Veamos cómo se procesa el número **2083** en cada iteración:' },
+          { type: 'p', text: 'Veamos cómo se procesa el número **3174** en cada iteración:' },
           { type: 'tracetable',
             cols: ['Iter', 'numero antes', 'digito = numero % 10', 'numero // 10 (después)'],
             rows: [
-              ['1', '2083', '3', '208'],
-              ['2', '208', '8', '20'],
-              ['3', '20', '0', '2'],
-              ['4', '2', '2', '0 → termina'],
+              ['1', '3174', '4', '317'],
+              ['2', '317', '7', '31'],
+              ['3', '31', '1', '3'],
+              ['4', '3', '3', '0 → termina'],
             ] },
         ]
       }
@@ -770,24 +780,23 @@ window.MODULES = [
       {
         kind: 'predict',
         title: 'Predice la salida',
-        statement: '¿Qué imprime?\n  numero = 9012\n  suma = 0\n  while numero > 0:\n      digito = numero % 10\n      suma = suma + digito\n      numero = numero // 10\n  print(suma)',
-        choices: ['9', '12', '3', '0'],
+        statement: '¿Qué imprime?\n  numero = 5318\n  suma = 0\n  while numero > 0:\n      digito = numero % 10\n      suma = suma + digito\n      numero = numero // 10\n  print(suma)',
+        choices: ['8', '17', '13', '21'],
         correctIndex: 1,
-        explanation: '9 + 0 + 1 + 2 = 12. Suma todos los dígitos.',
-        hints: ['Suma los dígitos uno por uno.', '9 + 0 + 1 + 2.', 'Total: 12']
+        explanation: '5 + 3 + 1 + 8 = 17. Suma todos los dígitos.',
+        hints: ['Suma los dígitos uno por uno.', '5 + 3 + 1 + 8.', 'Total: 17']
       },
       {
         kind: 'predict',
         title: 'Contar dígitos pares',
-        statement: '¿Qué imprime?\n  numero = 84267\n  x = 0\n  while numero > 0:\n      r = numero % 10\n      r = r % 2\n      if r == 0:\n          x = x + 1\n      numero = numero // 10\n  print(x)',
+        statement: '¿Qué imprime?\n  numero = 53806\n  x = 0\n  while numero > 0:\n      r = numero % 10\n      r = r % 2\n      if r == 0:\n          x = x + 1\n      numero = numero // 10\n  print(x)',
         choices: ['2', '3', '4', '5'],
         correctIndex: 1,
-        explanation: 'Dígitos: 8, 4, 2, 6, 7. Pares: 8, 4, 2, 6 → 4 pares. Espera: ¡también el 7 falla! Cuenta: 8(✓), 4(✓), 2(✓), 6(✓), 7(✗). Son 4 pares… pero el código guarda en x = 0 y suma 1 por cada par. Recuento real: 8→x=1, 4→x=2, 2→x=3, 6→x=4, 7→ no. Respuesta: 4. (Si tu respuesta dice 3, vuelve a contar.)',
-        correctIndex_fix: 2,
+        explanation: 'Dígitos del número: 5, 3, 8, 0, 6. Los pares son 8, 0, 6 → 3 pares en total.',
         hints: [
-          'Encuentra los dígitos: 8, 4, 2, 6, 7.',
-          'Cuenta cuántos son pares (resto 0 al dividir por 2).',
-          '8, 4, 2, 6 son pares. El 7 no. Total: 4.'
+          'Encuentra los dígitos: 5, 3, 8, 0, 6.',
+          'Cuenta cuántos son pares (resto 0 al dividir por 2). Recuerda que 0 es par.',
+          '8, 0, 6 son pares. El 5 y el 3 no. Total: 3.'
         ]
       },
       {
@@ -808,16 +817,16 @@ window.MODULES = [
       },
       {
         kind: 'fill',
-        title: 'Contar ceros',
-        statement: 'Cuenta cuántos ceros tiene un número entero positivo.',
+        title: 'Contar cuántos 5 hay en un código',
+        statement: 'Cuenta cuántas veces aparece el dígito **5** en un número entero positivo.',
         template: 'numero = int(input())\ncont = 0\nwhile numero > 0:\n    r = numero % 10\n    if ___1___:\n        cont = cont + 1\n    numero = numero // 10\nprint(cont)',
-        blanks: [{ id: 1, solutions: ['r == 0'], hint: 'Compara r con 0.' }],
+        blanks: [{ id: 1, solutions: ['r == 5'], hint: 'Compara r con 5.' }],
         tests: [
-          { inputs: ['30102'], expected: '2' },
-          { inputs: ['1000'], expected: '3' },
-          { inputs: ['9999'], expected: '0' },
+          { inputs: ['52515'], expected: '3' },
+          { inputs: ['5555'], expected: '4' },
+          { inputs: ['1234'], expected: '0' },
         ],
-        hints: ['Cada vuelta, revisa si el dígito r es 0.', 'Si lo es, incrementa cont.', 'if r == 0:']
+        hints: ['Cada vuelta, revisa si el dígito r es 5.', 'Si lo es, incrementa cont.', 'if r == 5:']
       },
       {
         kind: 'free',
@@ -837,13 +846,13 @@ window.MODULES = [
       },
       {
         kind: 'free',
-        title: 'Total de emisiones (suma de dígitos)',
-        statement: 'Una planta industrial concatena en un entero las toneladas de CO₂ emitidas cada hora. Pide el número y muestra "Total emitido: X toneladas".',
-        starter: 'numero = int(input())\nsuma = 0\nwhile numero > 0:\n    ___\nprint("Total emitido:", suma, "toneladas")',
+        title: 'Total de likes en una racha',
+        statement: 'Un creador de contenido registra cada hora la cantidad de likes recibidos (entre 0 y 9) y los concatena en un único número. Pide el número y muestra el total acumulado del día con el formato "Likes del día: X".',
+        starter: 'numero = int(input())\nsuma = 0\nwhile numero > 0:\n    ___\nprint("Likes del día:", suma)',
         tests: [
-          { inputs: ['12345'], expected: 'Total emitido: 15 toneladas' },
-          { inputs: ['90909'], expected: 'Total emitido: 27 toneladas' },
-          { inputs: ['11111'], expected: 'Total emitido: 5 toneladas' },
+          { inputs: ['41238'], expected: 'Likes del día: 18' },
+          { inputs: ['70407'], expected: 'Likes del día: 18' },
+          { inputs: ['22222'], expected: 'Likes del día: 10' },
         ],
         hints: [
           'Es la suma de los dígitos.',
@@ -853,29 +862,29 @@ window.MODULES = [
       },
       {
         kind: 'free',
-        title: 'Sensores activos (cuenta dígitos == 1)',
-        statement: 'Cada dígito del número indica un sensor (1 = activo). Cuenta cuántos sensores activos hay. Muestra "Sensores activos: X".',
-        starter: 'numero = int(input())\ncont = 0\nwhile numero > 0:\n    ___\nprint("Sensores activos:", cont)',
+        title: 'Productos premium (cuenta cuántos 7)',
+        statement: 'En el inventario de una tienda, cada dígito del código de un lote indica el nivel de un producto. Los productos premium tienen nivel **7**. Cuenta cuántos productos premium hay y muestra "Productos premium: X".',
+        starter: 'numero = int(input())\ncont = 0\nwhile numero > 0:\n    ___\nprint("Productos premium:", cont)',
         tests: [
-          { inputs: ['10110101'], expected: 'Sensores activos: 5' },
-          { inputs: ['22221'], expected: 'Sensores activos: 1' },
-          { inputs: ['999'], expected: 'Sensores activos: 0' },
+          { inputs: ['72173707'], expected: 'Productos premium: 4' },
+          { inputs: ['12345'], expected: 'Productos premium: 0' },
+          { inputs: ['7777'], expected: 'Productos premium: 4' },
         ],
         hints: [
-          'Extrae cada dígito y compara con 1.',
-          'if digito == 1: cont = cont + 1.',
+          'Extrae cada dígito y compara con 7.',
+          'if digito == 7: cont = cont + 1.',
           'No olvides hacer numero //= 10 al final del while.'
         ]
       },
       {
         kind: 'free',
-        title: 'Carga máxima (dígito mayor)',
-        statement: 'Encuentra el mayor dígito del número ingresado y muestra "Carga máxima: X".',
-        starter: 'numero = int(input())\nmaximo = 0\nwhile numero > 0:\n    digito = numero % 10\n    if ___:\n        maximo = digito\n    numero = numero // 10\nprint("Carga máxima:", maximo)',
+        title: 'Mejor puntaje del torneo',
+        statement: 'Un equipo registra los puntajes obtenidos en cada partida concatenados como dígitos (0 a 9) de un número. Encuentra el mejor puntaje (dígito mayor) y muestra "Mejor puntaje: X".',
+        starter: 'numero = int(input())\nmaximo = 0\nwhile numero > 0:\n    digito = numero % 10\n    if ___:\n        maximo = digito\n    numero = numero // 10\nprint("Mejor puntaje:", maximo)',
         tests: [
-          { inputs: ['23741'], expected: 'Carga máxima: 7' },
-          { inputs: ['11111'], expected: 'Carga máxima: 1' },
-          { inputs: ['305'], expected: 'Carga máxima: 5' },
+          { inputs: ['41385'], expected: 'Mejor puntaje: 8' },
+          { inputs: ['22222'], expected: 'Mejor puntaje: 2' },
+          { inputs: ['604'], expected: 'Mejor puntaje: 6' },
         ],
         hints: [
           'Compara cada dígito con el máximo actual.',
@@ -885,13 +894,13 @@ window.MODULES = [
       },
       {
         kind: 'free',
-        title: 'Promedio de profundidades',
-        statement: 'Calcula el promedio (división entera) de los dígitos del número. Muestra "Promedio de profundidades: X".',
-        starter: 'numero = int(input())\nsuma = 0\ncont = 0\nwhile numero > 0:\n    ___\npromedio = suma // cont\nprint("Promedio de profundidades:", promedio)',
+        title: 'Promedio de goles por partido',
+        statement: 'Un equipo concatena en un único número los goles marcados en cada partido (un dígito por partido). Calcula el promedio (división entera) de goles y muestra "Promedio de goles: X".',
+        starter: 'numero = int(input())\nsuma = 0\ncont = 0\nwhile numero > 0:\n    ___\npromedio = suma // cont\nprint("Promedio de goles:", promedio)',
         tests: [
-          { inputs: ['24681'], expected: 'Promedio de profundidades: 4' },
-          { inputs: ['9999'], expected: 'Promedio de profundidades: 9' },
-          { inputs: ['135'], expected: 'Promedio de profundidades: 3' },
+          { inputs: ['13572'], expected: 'Promedio de goles: 3' },
+          { inputs: ['4444'], expected: 'Promedio de goles: 4' },
+          { inputs: ['285'], expected: 'Promedio de goles: 5' },
         ],
         hints: [
           'Necesitas la suma de los dígitos y la cantidad de dígitos.',
@@ -933,7 +942,7 @@ window.MODULES = [
         title: 'Anotaciones de tipo',
         body: [
           { type: 'p', text: 'Podemos indicar el tipo de cada parámetro y del valor de retorno (es opcional pero ayuda a leer el código):' },
-          { type: 'code', text: 'def calcular_imc(peso: float, altura: float) -> float:\n    return peso / (altura ** 2)\n\nimc = calcular_imc(70, 1.75)\nprint(imc)   # 22.857...' },
+          { type: 'code', text: 'def calcular_velocidad(distancia: float, tiempo: float) -> float:\n    return distancia / tiempo\n\nv = calcular_velocidad(120, 2)\nprint(v)   # 60.0  (km/h)' },
         ]
       }
     ],
@@ -949,41 +958,41 @@ window.MODULES = [
       },
       {
         kind: 'fill',
-        title: 'Calcular IMC',
-        statement: 'Completa la función que calcula el Índice de Masa Corporal: IMC = peso / altura².',
-        template: 'def calcular_imc(peso, altura):\n    return ___1___\n\nprint(calcular_imc(70, 1.75))',
-        blanks: [{ id: 1, solutions: ['peso / altura ** 2', 'peso/altura**2', 'peso / (altura ** 2)', 'peso / altura / altura', 'peso/(altura**2)'], hint: 'altura al cuadrado es altura ** 2.' }],
-        tests: [{ inputs: [], expected: '22.857142857142858' }],
-        hints: ['IMC = peso ÷ altura².', 'En Python: peso / altura ** 2.', 'return peso / altura ** 2']
+        title: 'Calcular velocidad media',
+        statement: 'Completa la función que calcula la velocidad media: v = distancia / tiempo.',
+        template: 'def calcular_velocidad(distancia, tiempo):\n    return ___1___\n\nprint(calcular_velocidad(120, 2))',
+        blanks: [{ id: 1, solutions: ['distancia / tiempo', 'distancia/tiempo'], hint: 'Dividir distancia entre tiempo.' }],
+        tests: [{ inputs: [], expected: '60.0' }],
+        hints: ['Velocidad = distancia ÷ tiempo.', 'En Python: distancia / tiempo.', 'return distancia / tiempo']
       },
       {
         kind: 'free',
-        title: 'Interés simple',
-        statement: 'Crea la función interes_simple(capital, tasa, tiempo) que devuelva el interés generado: Capital × Tasa × Tiempo. Prueba imprimiendo interes_simple(2000, 0.03, 4) — debe dar 240.0.',
-        starter: 'def interes_simple(capital, tasa, tiempo):\n    ___\n\nprint(interes_simple(2000, 0.03, 4))',
-        tests: [{ inputs: [], expected: '240.0' }],
+        title: 'Costo total de plan anual',
+        statement: 'Crea la función costo_plan(precio_mensual, dispositivos, meses) que devuelva el costo total de una suscripción: precio_mensual × dispositivos × meses. Prueba con costo_plan(1500, 2, 12) — debe dar 36000.',
+        starter: 'def costo_plan(precio_mensual, dispositivos, meses):\n    ___\n\nprint(costo_plan(1500, 2, 12))',
+        tests: [{ inputs: [], expected: '36000' }],
         hints: [
           'Multiplica los tres parámetros.',
-          'return capital * tasa * tiempo.',
+          'return precio_mensual * dispositivos * meses.',
           'No olvides el return.'
         ]
       },
       {
         kind: 'free',
-        title: 'Clasificar nota',
-        statement: 'Crea clasificar_nota(nota) que devuelva: "Reprobado" si nota < 4, "Aprobado" si entre 4 y 5.4 (incl.), "Aprobado con mérito" entre 5.5 y 6.4 (incl.), "Aprobado con distinción" si >= 6.5. Si fuera de [1, 7] devuelve "Nota inválida".',
-        starter: 'def clasificar_nota(nota):\n    ___\n\nprint(clasificar_nota(3.8))\nprint(clasificar_nota(5.7))\nprint(clasificar_nota(6.9))\nprint(clasificar_nota(8))',
-        tests: [{ inputs: [], expected: 'Reprobado\nAprobado con mérito\nAprobado con distinción\nNota inválida' }],
+        title: 'Clasificar rango en eSports',
+        statement: 'Crea clasificar_rango(puntos) que devuelva: "Bronce" si puntos < 500, "Plata" si 500-1499, "Oro" si 1500-2999, "Diamante" si >= 3000. Si puntos < 0 devuelve "Puntaje inválido".',
+        starter: 'def clasificar_rango(puntos):\n    ___\n\nprint(clasificar_rango(300))\nprint(clasificar_rango(1000))\nprint(clasificar_rango(2500))\nprint(clasificar_rango(4000))\nprint(clasificar_rango(-10))',
+        tests: [{ inputs: [], expected: 'Bronce\nPlata\nOro\nDiamante\nPuntaje inválido' }],
         hints: [
-          'Primero valida el rango [1, 7].',
-          'Encadena if/elif para cada clasificación.',
-          'if nota < 1 or nota > 7: return "Nota inválida" ; if nota < 4: return "Reprobado" ; elif nota <= 5.4: return "Aprobado" ; ...'
+          'Primero valida puntos < 0 y devuelve "Puntaje inválido".',
+          'Encadena if/elif para cada rango.',
+          'if puntos < 0: return "Puntaje inválido" ; if puntos < 500: return "Bronce" ; elif puntos < 1500: return "Plata" ; ...'
         ]
       },
       {
         kind: 'free',
-        title: 'Tarifa de estacionamiento',
-        statement: 'Crea calcular_tarifa(horas) que devuelva el monto a pagar: hasta 1h = 500; entre 1 y 3h = 500 + 300×(horas-1); entre 3 y 8h = 1100 + 200×(horas-3); más de 8h = 3000. Si horas ≤ 0 devuelve "Valor inválido".',
+        title: 'Tarifa de car-sharing',
+        statement: 'Crea calcular_tarifa(horas) para un servicio de auto compartido: hasta 1h → 500; entre 1 y 3h → 500 + 300×(horas-1); entre 3 y 8h → 1100 + 200×(horas-3); más de 8h → plan día completo $3000. Si horas ≤ 0 devuelve "Valor inválido".',
         starter: 'def calcular_tarifa(horas):\n    ___\n\nprint(calcular_tarifa(0.5))\nprint(calcular_tarifa(2))\nprint(calcular_tarifa(5))\nprint(calcular_tarifa(10))',
         tests: [{ inputs: [], expected: '500\n800\n1500\n3000' }],
         hints: [
@@ -1015,14 +1024,14 @@ window.MODULES = [
   // ========================================================
   {
     id: 'capstone',
-    name: 'Proyecto Final: Clínica HealthyLife',
-    emoji: '🏥',
+    name: 'Proyecto Final: Chasqui Express',
+    emoji: '📦',
     tagline: 'Construye un sistema completo paso a paso usando TODO lo aprendido',
     lessons: [
       {
         title: '🎯 El proyecto que vamos a construir',
         body: [
-          { type: 'p', text: 'Vas a desarrollar el **sistema de atención de pacientes** de la Clínica HealthyLife. El sistema permite atender a varios pacientes en una sesión, calcular su Índice de Masa Corporal (IMC), clasificarlo y validar su RUN.' },
+          { type: 'p', text: 'Vas a desarrollar el **sistema de envíos** de Chasqui Express, una empresa de delivery. El sistema permite procesar varios envíos en una jornada, calcular su tarifa según distancia y peso, clasificarlos y llevar registro.' },
           { type: 'analogy', icon: '🧩', title: 'Un programa = muchas piezas pequeñas',
             text: 'Igual que un auto se construye de motor + ruedas + asientos, un programa grande se construye con funciones pequeñas. Vamos a fabricar cada pieza por separado y al final ensamblarlas en el sistema completo.' },
           { type: 'p', text: '**El plan de construcción** (cada ejercicio fabrica una pieza):' },
@@ -1032,7 +1041,7 @@ window.MODULES = [
         title: '🗺️ Hoja de ruta',
         body: [
           { type: 'p', text: 'Estos son los pasos. Cada ejercicio aprovecha lo que construiste antes:' },
-          { type: 'code', text: '🔨 Paso 1 — Función calcular_imc(peso, altura)\n         (Variables · Operadores · Funciones)\n\n🔨 Paso 2 — Función clasificar_imc(imc)\n         (if/elif/else dentro de una función)\n\n🔨 Paso 3 — Función pedir_numero_positivo(mensaje)\n         (while · try/except · validación de entrada)\n\n🔨 Paso 4 — Función contar_digitos(n)\n         (while · operaciones con dígitos: % 10 y // 10)\n\n🔨 Paso 5 — Función atender_paciente()\n         (Integra TODAS las anteriores)\n\n🚀 Paso 6 — Programa principal con menú\n         (while con bandera · combina TODO el sistema)' },
+          { type: 'code', text: '🔨 Paso 1 — Función calcular_tarifa(km, peso)\n         (Variables · Operadores · Funciones)\n\n🔨 Paso 2 — Función clasificar_envio(tarifa)\n         (if/elif/else dentro de una función)\n\n🔨 Paso 3 — Función pedir_numero_positivo(mensaje)\n         (while · try/except · validación de entrada)\n\n🔨 Paso 4 — Función contar_envios(codigo)\n         (while · operaciones con dígitos: % 10 y // 10)\n\n🔨 Paso 5 — Función procesar_envio()\n         (Integra TODAS las anteriores)\n\n🚀 Paso 6 — Programa principal con bucle\n         (while con bandera · combina TODO el sistema)' },
           { type: 'note', text: '📦 En cada ejercicio, las funciones que ya creaste vienen incluidas en el código inicial — solo agregas la nueva pieza. ¡Tu sistema va creciendo paso a paso!' },
           { type: 'analogy', icon: '🏗️', title: 'Construcción modular',
             text: 'Así trabajan los programadores en la vida real: dividen un problema grande en piezas pequeñas, las prueban una por una, y al final las conectan.' },
@@ -1040,35 +1049,35 @@ window.MODULES = [
       }
     ],
     exercises: [
-      // ----- Paso 1: calcular_imc -----
+      // ----- Paso 1: calcular_tarifa -----
       {
         kind: 'free',
-        title: '🔨 Paso 1 — Función calcular_imc(peso, altura)',
-        statement: 'Crea la función calcular_imc(peso, altura) que reciba el peso (kg) y la altura (metros) y devuelva el IMC con la fórmula:\n\n    IMC = peso / altura²\n\nLa función NO debe imprimir nada — solo devolver el valor con return.',
-        starter: '# Paso 1 del proyecto: calcular el IMC\n\ndef calcular_imc(peso, altura):\n    # TODO: devuelve el peso dividido por la altura al cuadrado\n    ___\n\n# Pruebas (usamos round para mostrar solo 2 decimales)\nprint(round(calcular_imc(70, 1.75), 2))   # 22.86\nprint(round(calcular_imc(80, 1.80), 2))   # 24.69\nprint(round(calcular_imc(60, 1.60), 2))   # 23.44',
+        title: '🔨 Paso 1 — Función calcular_tarifa(km, peso)',
+        statement: 'Crea la función calcular_tarifa(km, peso) que reciba los kilómetros del recorrido y el peso del paquete (kg), y devuelva la tarifa con la fórmula:\n\n    tarifa = 1500 + km × 250 + peso × 100\n\nLa función NO debe imprimir nada — solo devolver el valor con return.',
+        starter: '# Paso 1 del proyecto: calcular la tarifa del envío\n\ndef calcular_tarifa(km, peso):\n    # TODO: aplica la fórmula y devuelve el resultado\n    ___\n\n# Pruebas\nprint(calcular_tarifa(5, 2))     # 2950\nprint(calcular_tarifa(10, 4))    # 4400\nprint(calcular_tarifa(3, 1))     # 2350',
         tests: [
-          { inputs: [], expected: '22.86\n24.69\n23.44' }
+          { inputs: [], expected: '2950\n4400\n2350' }
         ],
         hints: [
-          'Para "al cuadrado" usa el operador potencia: altura ** 2.',
+          'Aplica la fórmula tal cual: 1500 + km * 250 + peso * 100.',
           'La función debe usar return, no print.',
-          'return peso / altura ** 2'
+          'return 1500 + km * 250 + peso * 100'
         ]
       },
 
-      // ----- Paso 2: clasificar_imc -----
+      // ----- Paso 2: clasificar_envio -----
       {
         kind: 'free',
-        title: '🔨 Paso 2 — Función clasificar_imc(imc)',
-        statement: 'Ahora crea clasificar_imc(imc) que reciba un valor de IMC y devuelva un texto según esta tabla:\n\n  • IMC < 18.5         → "Bajo peso"\n  • 18.5 ≤ IMC < 25    → "Peso normal"\n  • 25 ≤ IMC < 30      → "Sobrepeso"\n  • IMC ≥ 30           → "Obesidad"\n\nUsa if/elif/else. Tu función calcular_imc anterior ya viene incluida.',
-        starter: '# Paso 1 (ya hecho) — viene incluida\ndef calcular_imc(peso, altura):\n    return peso / altura ** 2\n\n# Paso 2 — Nueva función a completar:\ndef clasificar_imc(imc):\n    # TODO: usa if/elif/else para devolver la categoría\n    ___\n\n# Pruebas combinando las dos funciones:\nprint(clasificar_imc(calcular_imc(50, 1.75)))   # Bajo peso\nprint(clasificar_imc(calcular_imc(70, 1.75)))   # Peso normal\nprint(clasificar_imc(calcular_imc(85, 1.75)))   # Sobrepeso\nprint(clasificar_imc(calcular_imc(100, 1.75)))  # Obesidad',
+        title: '🔨 Paso 2 — Función clasificar_envio(tarifa)',
+        statement: 'Ahora crea clasificar_envio(tarifa) que reciba el valor de la tarifa y devuelva una categoría según esta tabla:\n\n  • tarifa < 2500          → "Estándar"\n  • 2500 ≤ tarifa < 4000   → "Premium"\n  • 4000 ≤ tarifa < 6000   → "Express"\n  • tarifa ≥ 6000          → "Urgente"\n\nUsa if/elif/else. Tu función calcular_tarifa anterior ya viene incluida.',
+        starter: '# Paso 1 (ya hecho) — viene incluida\ndef calcular_tarifa(km, peso):\n    return 1500 + km * 250 + peso * 100\n\n# Paso 2 — Nueva función a completar:\ndef clasificar_envio(tarifa):\n    # TODO: usa if/elif/else para devolver la categoría\n    ___\n\n# Pruebas combinando las dos funciones:\nprint(clasificar_envio(calcular_tarifa(2, 1)))    # Estándar (2100)\nprint(clasificar_envio(calcular_tarifa(5, 2)))    # Premium  (2950)\nprint(clasificar_envio(calcular_tarifa(10, 4)))   # Express  (4400)\nprint(clasificar_envio(calcular_tarifa(20, 10)))  # Urgente  (7500)',
         tests: [
-          { inputs: [], expected: 'Bajo peso\nPeso normal\nSobrepeso\nObesidad' }
+          { inputs: [], expected: 'Estándar\nPremium\nExpress\nUrgente' }
         ],
         hints: [
-          'Empieza con el caso más bajo: if imc < 18.5: return "Bajo peso".',
+          'Empieza con el caso más bajo: if tarifa < 2500: return "Estándar".',
           'Encadena con elif para los rangos intermedios. Cada return termina la función.',
-          'if imc < 18.5: return "Bajo peso"\nelif imc < 25: return "Peso normal"\nelif imc < 30: return "Sobrepeso"\nelse: return "Obesidad"'
+          'if tarifa < 2500: return "Estándar"\nelif tarifa < 4000: return "Premium"\nelif tarifa < 6000: return "Express"\nelse: return "Urgente"'
         ]
       },
 
@@ -1077,10 +1086,10 @@ window.MODULES = [
         kind: 'free',
         title: '🔨 Paso 3 — Función pedir_numero_positivo(mensaje)',
         statement: 'Crea pedir_numero_positivo(mensaje) que muestre el mensaje, lea un número decimal del usuario y lo devuelva. Pero ojo:\n\n  • Si el usuario escribe algo que NO es número → muestra "Error: no es un número" y vuelve a pedir.\n  • Si ingresa un número ≤ 0 → muestra "Error: debe ser positivo" y vuelve a pedir.\n  • Solo termina cuando obtiene un número positivo válido.\n\nUsa while + try/except.',
-        starter: '# Funciones anteriores (ya hechas)\ndef calcular_imc(peso, altura):\n    return peso / altura ** 2\n\ndef clasificar_imc(imc):\n    if imc < 18.5: return "Bajo peso"\n    elif imc < 25: return "Peso normal"\n    elif imc < 30: return "Sobrepeso"\n    else: return "Obesidad"\n\n# Paso 3 — Nueva función a completar:\ndef pedir_numero_positivo(mensaje):\n    noValido = True\n    while noValido:\n        try:\n            n = float(input(mensaje))\n            if ___:\n                noValido = False\n            else:\n                print("Error: debe ser positivo")\n        except:\n            print("Error: no es un número")\n    return n\n\n# Prueba:\npeso = pedir_numero_positivo("Peso (kg): ")\nprint("Peso registrado:", peso)',
+        starter: '# Funciones anteriores (ya hechas)\ndef calcular_tarifa(km, peso):\n    return 1500 + km * 250 + peso * 100\n\ndef clasificar_envio(tarifa):\n    if tarifa < 2500: return "Estándar"\n    elif tarifa < 4000: return "Premium"\n    elif tarifa < 6000: return "Express"\n    else: return "Urgente"\n\n# Paso 3 — Nueva función a completar:\ndef pedir_numero_positivo(mensaje):\n    noValido = True\n    while noValido:\n        try:\n            n = float(input(mensaje))\n            if ___:\n                noValido = False\n            else:\n                print("Error: debe ser positivo")\n        except:\n            print("Error: no es un número")\n    return n\n\n# Prueba:\nkm = pedir_numero_positivo("Km del recorrido: ")\nprint("Km registrados:", km)',
         tests: [
-          { inputs: ['abc', '-5', '0', '70'], expected: 'Error: no es un número\nError: debe ser positivo\nError: debe ser positivo\nPeso registrado: 70.0' },
-          { inputs: ['65.5'], expected: 'Peso registrado: 65.5' }
+          { inputs: ['abc', '-5', '0', '8'], expected: 'Error: no es un número\nError: debe ser positivo\nError: debe ser positivo\nKm registrados: 8.0' },
+          { inputs: ['5.5'], expected: 'Km registrados: 5.5' }
         ],
         hints: [
           'La condición para que sea válido: n > 0.',
@@ -1089,36 +1098,36 @@ window.MODULES = [
         ]
       },
 
-      // ----- Paso 4: contar_digitos -----
+      // ----- Paso 4: contar_envios -----
       {
         kind: 'free',
-        title: '🔨 Paso 4 — Función contar_digitos(n)',
-        statement: 'Crea contar_digitos(n) que reciba un entero positivo y devuelva cuántos dígitos tiene. Ejemplo: 12345 → 5; 8 → 1; 12345678 → 8.\n\nUsa el patrón del while con dígitos: en cada vuelta descartas el último dígito con // 10 y cuentas una vuelta más.',
-        starter: '# Funciones anteriores (ya hechas) — no las edites\ndef calcular_imc(peso, altura):\n    return peso / altura ** 2\n\ndef clasificar_imc(imc):\n    if imc < 18.5: return "Bajo peso"\n    elif imc < 25: return "Peso normal"\n    elif imc < 30: return "Sobrepeso"\n    else: return "Obesidad"\n\ndef pedir_numero_positivo(mensaje):\n    noValido = True\n    while noValido:\n        try:\n            n = float(input(mensaje))\n            if n > 0: noValido = False\n            else: print("Error: debe ser positivo")\n        except: print("Error: no es un número")\n    return n\n\n# Paso 4 — Nueva función:\ndef contar_digitos(n):\n    cont = 0\n    while ___:\n        cont = cont + 1\n        n = ___\n    return cont\n\n# Pruebas:\nprint(contar_digitos(12345))      # 5\nprint(contar_digitos(8))          # 1\nprint(contar_digitos(12345678))   # 8',
+        title: '🔨 Paso 4 — Función contar_envios(codigo)',
+        statement: 'En Chasqui Express, cada repartidor lleva un código numérico donde cada dígito representa un envío realizado en la jornada. Crea contar_envios(codigo) que reciba ese entero positivo y devuelva cuántos dígitos tiene (= cuántos envíos hizo).\n\nEjemplo: 12345 → 5 envíos; 8 → 1 envío; 12345678 → 8 envíos.\n\nUsa el patrón del while con dígitos: en cada vuelta descartas el último dígito con // 10 y cuentas una vuelta más.',
+        starter: '# Funciones anteriores (ya hechas) — no las edites\ndef calcular_tarifa(km, peso):\n    return 1500 + km * 250 + peso * 100\n\ndef clasificar_envio(tarifa):\n    if tarifa < 2500: return "Estándar"\n    elif tarifa < 4000: return "Premium"\n    elif tarifa < 6000: return "Express"\n    else: return "Urgente"\n\ndef pedir_numero_positivo(mensaje):\n    noValido = True\n    while noValido:\n        try:\n            n = float(input(mensaje))\n            if n > 0: noValido = False\n            else: print("Error: debe ser positivo")\n        except: print("Error: no es un número")\n    return n\n\n# Paso 4 — Nueva función:\ndef contar_envios(codigo):\n    cont = 0\n    while ___:\n        cont = cont + 1\n        codigo = ___\n    return cont\n\n# Pruebas:\nprint(contar_envios(12345))      # 5\nprint(contar_envios(8))          # 1\nprint(contar_envios(12345678))   # 8',
         tests: [
           { inputs: [], expected: '5\n1\n8' }
         ],
         hints: [
-          'El while sigue mientras n > 0.',
-          'Para "borrar" el último dígito de n: n = n // 10.',
-          'while n > 0: cont = cont + 1; n = n // 10'
+          'El while sigue mientras codigo > 0.',
+          'Para "borrar" el último dígito: codigo = codigo // 10.',
+          'while codigo > 0: cont = cont + 1; codigo = codigo // 10'
         ]
       },
 
-      // ----- Paso 5: atender_paciente -----
+      // ----- Paso 5: procesar_envio -----
       {
         kind: 'free',
-        title: '🔨 Paso 5 — Función atender_paciente()',
-        statement: 'Esta función NO recibe parámetros y NO devuelve nada (solo muestra cosas). Debe:\n\n  1. Pedir el peso usando pedir_numero_positivo("Peso (kg): ")\n  2. Pedir la altura usando pedir_numero_positivo("Altura (m): ")\n  3. Calcular el IMC con calcular_imc\n  4. Clasificarlo con clasificar_imc\n  5. Mostrar exactamente:\n     "IMC: <valor>"\n     "Categoría: <texto>"\n\nPara el valor numérico del IMC, usa round(imc, 2) y luego conviértelo con str() o úsalo directo.',
-        starter: '# Funciones de los pasos anteriores (NO editar)\ndef calcular_imc(peso, altura):\n    return peso / altura ** 2\n\ndef clasificar_imc(imc):\n    if imc < 18.5: return "Bajo peso"\n    elif imc < 25: return "Peso normal"\n    elif imc < 30: return "Sobrepeso"\n    else: return "Obesidad"\n\ndef pedir_numero_positivo(mensaje):\n    noValido = True\n    while noValido:\n        try:\n            n = float(input(mensaje))\n            if n > 0: noValido = False\n            else: print("Error: debe ser positivo")\n        except: print("Error: no es un número")\n    return n\n\ndef contar_digitos(n):\n    cont = 0\n    while n > 0:\n        cont = cont + 1\n        n = n // 10\n    return cont\n\n# Paso 5 — Nueva función:\ndef atender_paciente():\n    peso = ___\n    altura = ___\n    imc = ___\n    categoria = ___\n    print("IMC:", round(imc, 2))\n    print("Categoría:", categoria)\n\n# Prueba:\natender_paciente()',
+        title: '🔨 Paso 5 — Función procesar_envio()',
+        statement: 'Esta función NO recibe parámetros y NO devuelve nada (solo muestra cosas). Debe:\n\n  1. Pedir los km usando pedir_numero_positivo("Km del recorrido: ")\n  2. Pedir el peso usando pedir_numero_positivo("Peso del paquete (kg): ")\n  3. Calcular la tarifa con calcular_tarifa\n  4. Clasificarla con clasificar_envio\n  5. Mostrar exactamente:\n     "Tarifa: <valor>"\n     "Categoría: <texto>"\n\nPara el valor numérico de la tarifa, usa round(tarifa, 2).',
+        starter: '# Funciones de los pasos anteriores (NO editar)\ndef calcular_tarifa(km, peso):\n    return 1500 + km * 250 + peso * 100\n\ndef clasificar_envio(tarifa):\n    if tarifa < 2500: return "Estándar"\n    elif tarifa < 4000: return "Premium"\n    elif tarifa < 6000: return "Express"\n    else: return "Urgente"\n\ndef pedir_numero_positivo(mensaje):\n    noValido = True\n    while noValido:\n        try:\n            n = float(input(mensaje))\n            if n > 0: noValido = False\n            else: print("Error: debe ser positivo")\n        except: print("Error: no es un número")\n    return n\n\ndef contar_envios(codigo):\n    cont = 0\n    while codigo > 0:\n        cont = cont + 1\n        codigo = codigo // 10\n    return cont\n\n# Paso 5 — Nueva función:\ndef procesar_envio():\n    km = ___\n    peso = ___\n    tarifa = ___\n    categoria = ___\n    print("Tarifa:", round(tarifa, 2))\n    print("Categoría:", categoria)\n\n# Prueba:\nprocesar_envio()',
         tests: [
-          { inputs: ['70', '1.75'], expected: 'IMC: 22.86\nCategoría: Peso normal' },
-          { inputs: ['100', '1.75'], expected: 'IMC: 32.65\nCategoría: Obesidad' },
-          { inputs: ['abc', '60', '1.65'], expected: 'Error: no es un número\nIMC: 22.04\nCategoría: Peso normal' }
+          { inputs: ['5', '2'], expected: 'Tarifa: 2950.0\nCategoría: Premium' },
+          { inputs: ['20', '10'], expected: 'Tarifa: 7500.0\nCategoría: Urgente' },
+          { inputs: ['abc', '3', '1'], expected: 'Error: no es un número\nTarifa: 2350.0\nCategoría: Estándar' }
         ],
         hints: [
-          'No reescribas las funciones — solo úsalas. peso = pedir_numero_positivo("Peso (kg): ").',
-          'Para el IMC: imc = calcular_imc(peso, altura). Para la categoría: categoria = clasificar_imc(imc).',
+          'No reescribas las funciones — solo úsalas. km = pedir_numero_positivo("Km del recorrido: ").',
+          'Para la tarifa: tarifa = calcular_tarifa(km, peso). Para la categoría: categoria = clasificar_envio(tarifa).',
           'Ya está casi todo escrito; solo conecta las funciones que tú mismo construiste.'
         ]
       },
@@ -1127,26 +1136,26 @@ window.MODULES = [
       {
         kind: 'free',
         title: '🚀 Paso 6 — Programa Principal (¡el sistema completo!)',
-        statement: 'Construye el bucle principal del sistema. Debe:\n\n  1. Mostrar "=== Clínica HealthyLife ===" al inicio (una sola vez)\n  2. Repetir mientras el usuario quiera atender más pacientes:\n     • Mostrar "--- Nuevo paciente ---"\n     • Llamar a atender_paciente()\n     • Preguntar "¿Atender otro paciente? (s/n): "\n     • Si responde "s" o "S" → seguir. Cualquier otra cosa → terminar.\n  3. Al final, mostrar "Sesión finalizada".\n\nEste es un while con bandera (flag). Mismo patrón que la validación de números, pero ahora la bandera depende de la respuesta del usuario.',
-        starter: '# Sistema completo — Clínica HealthyLife\n# Todas las funciones anteriores YA están definidas\n\ndef calcular_imc(peso, altura):\n    return peso / altura ** 2\n\ndef clasificar_imc(imc):\n    if imc < 18.5: return "Bajo peso"\n    elif imc < 25: return "Peso normal"\n    elif imc < 30: return "Sobrepeso"\n    else: return "Obesidad"\n\ndef pedir_numero_positivo(mensaje):\n    noValido = True\n    while noValido:\n        try:\n            n = float(input(mensaje))\n            if n > 0: noValido = False\n            else: print("Error: debe ser positivo")\n        except: print("Error: no es un número")\n    return n\n\ndef atender_paciente():\n    peso = pedir_numero_positivo("Peso (kg): ")\n    altura = pedir_numero_positivo("Altura (m): ")\n    imc = calcular_imc(peso, altura)\n    print("IMC:", round(imc, 2))\n    print("Categoría:", clasificar_imc(imc))\n\n# === Paso 6: TU CÓDIGO va aquí ===\nprint("=== Clínica HealthyLife ===")\n\ncontinuar = True\nwhile continuar:\n    print("--- Nuevo paciente ---")\n    # 1) Atender un paciente\n    ___\n    # 2) Preguntar si seguimos\n    respuesta = input("¿Atender otro paciente? (s/n): ")\n    if ___:\n        continuar = False\n\nprint("Sesión finalizada")\n',
+        statement: 'Construye el bucle principal del sistema. Debe:\n\n  1. Mostrar "=== Chasqui Express ===" al inicio (una sola vez)\n  2. Repetir mientras el operador quiera procesar más envíos:\n     • Mostrar "--- Nuevo envío ---"\n     • Llamar a procesar_envio()\n     • Preguntar "¿Procesar otro envío? (s/n): "\n     • Si responde "s" o "S" → seguir. Cualquier otra cosa → terminar.\n  3. Al final, mostrar "Sesión finalizada".\n\nEste es un while con bandera (flag). Mismo patrón que la validación de números, pero ahora la bandera depende de la respuesta del usuario.',
+        starter: '# Sistema completo — Chasqui Express\n# Todas las funciones anteriores YA están definidas\n\ndef calcular_tarifa(km, peso):\n    return 1500 + km * 250 + peso * 100\n\ndef clasificar_envio(tarifa):\n    if tarifa < 2500: return "Estándar"\n    elif tarifa < 4000: return "Premium"\n    elif tarifa < 6000: return "Express"\n    else: return "Urgente"\n\ndef pedir_numero_positivo(mensaje):\n    noValido = True\n    while noValido:\n        try:\n            n = float(input(mensaje))\n            if n > 0: noValido = False\n            else: print("Error: debe ser positivo")\n        except: print("Error: no es un número")\n    return n\n\ndef procesar_envio():\n    km = pedir_numero_positivo("Km del recorrido: ")\n    peso = pedir_numero_positivo("Peso del paquete (kg): ")\n    tarifa = calcular_tarifa(km, peso)\n    print("Tarifa:", round(tarifa, 2))\n    print("Categoría:", clasificar_envio(tarifa))\n\n# === Paso 6: TU CÓDIGO va aquí ===\nprint("=== Chasqui Express ===")\n\ncontinuar = True\nwhile continuar:\n    print("--- Nuevo envío ---")\n    # 1) Procesar un envío\n    ___\n    # 2) Preguntar si seguimos\n    respuesta = input("¿Procesar otro envío? (s/n): ")\n    if ___:\n        continuar = False\n\nprint("Sesión finalizada")\n',
         tests: [
           {
-            inputs: ['70', '1.75', 'n'],
-            expected: '=== Clínica HealthyLife ===\n--- Nuevo paciente ---\nIMC: 22.86\nCategoría: Peso normal\nSesión finalizada'
+            inputs: ['5', '2', 'n'],
+            expected: '=== Chasqui Express ===\n--- Nuevo envío ---\nTarifa: 2950.0\nCategoría: Premium\nSesión finalizada'
           },
           {
-            inputs: ['70', '1.75', 's', '100', '1.75', 'n'],
-            expected: '=== Clínica HealthyLife ===\n--- Nuevo paciente ---\nIMC: 22.86\nCategoría: Peso normal\n--- Nuevo paciente ---\nIMC: 32.65\nCategoría: Obesidad\nSesión finalizada'
+            inputs: ['5', '2', 's', '20', '10', 'n'],
+            expected: '=== Chasqui Express ===\n--- Nuevo envío ---\nTarifa: 2950.0\nCategoría: Premium\n--- Nuevo envío ---\nTarifa: 7500.0\nCategoría: Urgente\nSesión finalizada'
           },
           {
-            inputs: ['50', '1.65', 's', '85', '1.80', 's', '60', '1.70', 'x'],
-            expected: '=== Clínica HealthyLife ===\n--- Nuevo paciente ---\nIMC: 18.37\nCategoría: Bajo peso\n--- Nuevo paciente ---\nIMC: 26.23\nCategoría: Sobrepeso\n--- Nuevo paciente ---\nIMC: 20.76\nCategoría: Peso normal\nSesión finalizada'
+            inputs: ['3', '1', 's', '10', '4', 's', '5', '2', 'x'],
+            expected: '=== Chasqui Express ===\n--- Nuevo envío ---\nTarifa: 2350.0\nCategoría: Estándar\n--- Nuevo envío ---\nTarifa: 4400.0\nCategoría: Express\n--- Nuevo envío ---\nTarifa: 2950.0\nCategoría: Premium\nSesión finalizada'
           }
         ],
         hints: [
-          'Adentro del while, llama a atender_paciente().',
+          'Adentro del while, llama a procesar_envio().',
           'Para terminar el bucle: si la respuesta NO es "s" ni "S", pon continuar = False. Es decir: if respuesta != "s" and respuesta != "S": continuar = False.',
-          'Solución resumida:\n  atender_paciente()\n  respuesta = input(...)\n  if respuesta != "s" and respuesta != "S":\n      continuar = False'
+          'Solución resumida:\n  procesar_envio()\n  respuesta = input(...)\n  if respuesta != "s" and respuesta != "S":\n      continuar = False'
         ]
       },
 
@@ -1154,7 +1163,7 @@ window.MODULES = [
       {
         kind: 'predict',
         title: '🎓 ¡Felicitaciones! Pregunta de reflexión',
-        statement: 'Acabas de construir un sistema real usando TODOS los conceptos del curso. Si quisieras agregar la validación del RUN del paciente al sistema, ¿qué módulos necesitarías combinar?',
+        statement: 'Acabas de construir un sistema real usando TODOS los conceptos del curso. Si quisieras agregar la validación del código postal del destinatario al sistema, ¿qué módulos necesitarías combinar?',
         choices: [
           'Solo variables y print',
           'Solo if/else',
@@ -1162,9 +1171,9 @@ window.MODULES = [
           'Funciones + while + manejo de dígitos + condicionales (todo combinado)'
         ],
         correctIndex: 3,
-        explanation: '¡Exacto! La validación de un RUN chileno requiere recorrer sus dígitos (while + %10 + //10), aplicar operaciones aritméticas, comparar con condicionales, y empaquetar todo en una función. Eso es precisamente lo que has aprendido: a combinar piezas pequeñas para resolver problemas grandes. 🎉',
+        explanation: '¡Exacto! Validar un código postal requiere recorrer sus dígitos (while + %10 + //10), aplicar operaciones aritméticas, comparar con condicionales, y empaquetar todo en una función. Eso es precisamente lo que has aprendido: a combinar piezas pequeñas para resolver problemas grandes. 🎉',
         hints: [
-          'Piensa: para extraer cada dígito del RUN necesitas...',
+          'Piensa: para extraer cada dígito del código postal necesitas...',
           'Y para validar si está dentro de un rango necesitas...',
           'Y para empaquetar todo eso de forma reutilizable necesitas...'
         ]
@@ -1172,6 +1181,3 @@ window.MODULES = [
     ]
   }
 ];
-
-// Fix: M8 predict#2 had wrong correctIndex placeholder
-window.MODULES.find(m => m.id === 'while-digits').exercises[1].correctIndex = 2;

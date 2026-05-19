@@ -50,7 +50,18 @@ a { color: inherit; text-decoration: none; }
 .brand {
   display: flex; align-items: center; gap: 10px;
   letter-spacing: -0.02em;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 6px;
+  margin: -4px -6px;
+  border-radius: 12px;
+  text-align: left;
+  font-family: inherit;
+  transition: background .12s;
 }
+.brand:hover { background: var(--bg-soft); }
+.brand:active { transform: translateY(1px); }
 .brand-logo {
   width: 42px; height: 42px;
   display: grid; place-items: center;
@@ -641,6 +652,7 @@ a { color: inherit; text-decoration: none; }
   line-height: 1.5;
   display: flex; gap: 12px;
   animation: slideIn .25s;
+  white-space: pre-line;
 }
 .hint .ico { font-size: 22px; }
 .hint .label {
